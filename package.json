@@ -1,0 +1,12 @@
+{
+  "name": "skill-value-eval",
+  "version": "1.0.0",
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=20" },
+  "bin": { "skill-value": "./bin/skill-value.mjs" },
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "eval": "node bin/skill-value.mjs eval"
+  }
+}

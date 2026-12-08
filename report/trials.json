@@ -1,0 +1,249 @@
+{
+  "schema": "skill-value-trials-1",
+  "tool": "skill-value-eval",
+  "version": "1.0.0",
+  "generatedAt": "2026-12-08T18:46:55.337Z",
+  "date": "2026-12-09",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "seed": 1,
+  "sample": 18,
+  "agentCmd": "[本机路径已隐藏]",
+  "trials": [
+    {
+      "skill": "tidy",
+      "paraphrase": "项目越做越大以后，agent 老是改一个地方忘另一个地方。帮我把散落的规矩都归拢到一处，把没用的代码和啰嗦注释清掉，再想办法让它以后别继续膨胀。",
+      "picks": [
+        "tidy",
+        "ai-native-dev-habits",
+        "karpathy-guidelines"
+      ],
+      "hit1": true,
+      "hit3": true,
+      "invalid": false,
+      "latencyMs": 14499
+    },
+    {
+      "skill": "wecom-unified",
+      "paraphrase": "帮我在企业微信里查一下张伟的联系方式，再看看他上周共享的那份在线表格的最新数据",
+      "picks": [
+        "wecom-unified"
+      ],
+      "hit1": true,
+      "hit3": true,
+      "invalid": false,
+      "latencyMs": 20912
+    },
+    {
+      "skill": "companion-memory-perception",
+      "paraphrase": "我在做桌宠的长期陪伴功能，想评估冷热记忆加看屏幕陪我看的方案能不能接进现在的插件，再确认音乐情绪分析和乐器识别到底能做到什么程度。",
+      "picks": [
+        "companion-memory-perception",
+        "memory-systems",
+        "architect"
+      ],
+      "hit1": true,
+      "hit3": true,
+      "invalid": false,
+      "latencyMs": 17942
+    },
+    {
+      "skill": "ai-image-watermark-removal",
+      "paraphrase": "扫描的合同每页都有半透明“样本”字样，帮我清理干净，别把红色印章和纸张纹路弄糊，处理前后各出一版给我对比。",
+      "picks": [
+        "ai-image-watermark-removal",
+        "imagegen",
+        "pdf"
+      ],
+      "hit1": true,
+      "hit3": true,
+      "invalid": false,
+      "latencyMs": 18569
+    },
+    {
+      "skill": "gamestudio",
+      "paraphrase": "帮我用 Godot 从零做一个塔防小游戏：先完成可玩的原型，再调整平衡、补上 UI、音效和存档，最后整理发布前的检查清单。",
+      "picks": [
+        "gamestudio",
+        "superpowers-开发流程",
+        "verification-before-completion"
+      ],
+      "hit1": true,
+      "hit3": true,
+      "invalid": false,
+      "latencyMs": 14590
+    },
+    {
+      "skill": "external-project-toolkit",
+      "paraphrase": "我最近在做个本地小工具，想从收藏的开源资源里挑一套合适的工程流程和界面设计做法，还想看看浏览器验收和自动化这块该怎么落地，麻烦帮我按工具类型筛一下。",
+      "picks": [
+        "external-project-toolkit",
+        "agent-browser",
+        "frontend-craft"
+      ],
+      "hit1": true,
+      "hit3": true,
+      "invalid": false,
+      "latencyMs": 23598
+    },
+    {
+      "skill": "windows-tkinter-desktop-tool",
+      "paraphrase": "帮我把这个 tkinter 小工具打磨到能直接发出去：高分屏下字和控件都糊成一团，还想支持把文件拖进来，另外启动时界面别像卡死一样没反应",
+      "picks": [
+        "windows-tkinter-desktop-tool",
+        "tkinter-gui-headless-e2e-qa",
+        "verification-before-completion"
+      ],
+      "hit1": true,
+      "hit3": true,
+      "invalid": false,
+      "latencyMs": 26319
+    },
+    {
+      "skill": "offline-single-file-benchmark-loop",
+      "paraphrase": "我想做一个双击就能打开的离线单文件网页工具，功能要追平几款商业软件，每个数字都得可复现，能不能按对标差距一轮轮做到交付？",
+      "picks": [
+        "offline-single-file-benchmark-loop",
+        "offline-web-tool-fixture-regression",
+        "win-offline-web-tool-regression-package"
+      ],
+      "hit1": true,
+      "hit3": true,
+      "invalid": false,
+      "latencyMs": 23119
+    },
+    {
+      "skill": "wechat-miniprogram-privacy-audit",
+      "paraphrase": "提审前帮我扫一遍小程序的代码，把可能涉及隐私的接口、组件和声明找出来，按文件位置整理成一份清单，我好逐条核对。",
+      "picks": [
+        "wechat-miniprogram-privacy-audit",
+        "wechat-miniapp-engineering-skill",
+        "security-audit"
+      ],
+      "hit1": true,
+      "hit3": true,
+      "invalid": false,
+      "latencyMs": 19534
+    },
+    {
+      "skill": "miora-creative-core",
+      "paraphrase": "帮我用 Miora 做一段产品短视频，先告诉我有哪些参数能调、预算大概多少，做好后把成片交付给我。",
+      "picks": [
+        "miora-creative-core",
+        "miora-image-generation",
+        "design-router"
+      ],
+      "hit1": true,
+      "hit3": true,
+      "invalid": false,
+      "latencyMs": 21508
+    },
+    {
+      "skill": "seo-geo",
+      "paraphrase": "我们站的文章在 ChatGPT 和 Perplexity 的回答里几乎没被引用过，想请你看看内容结构、实体写法和爬虫抓取上该怎么改，才能更容易被 AI 搜索引用",
+      "picks": [
+        "seo-geo",
+        "seo-content",
+        "seo-technical"
+      ],
+      "hit1": true,
+      "hit3": true,
+      "invalid": false,
+      "latencyMs": 18195
+    },
+    {
+      "skill": "bilingual-word-pdf-layout",
+      "paraphrase": "我手头有一份扫描版合同和一份文字稿，想做成一页页对齐的中英对照 Word，再导出 PDF，别改坏原件。",
+      "picks": [
+        "bilingual-word-pdf-layout",
+        "pdf",
+        "html-to-docx"
+      ],
+      "hit1": true,
+      "hit3": true,
+      "invalid": false,
+      "latencyMs": 22091
+    },
+    {
+      "skill": "agent-browser",
+      "paraphrase": "帮我用浏览器把公司后台的登录流程完整跑一遍：打开页面、自动填好测试账号表单提交、进入首页后截图保存，顺便确认下有没有报错弹窗。",
+      "picks": [
+        "agent-browser",
+        "qoder-inapp-browser-ui-qa"
+      ],
+      "hit1": true,
+      "hit3": true,
+      "invalid": false,
+      "latencyMs": 19276
+    },
+    {
+      "skill": "plain-language",
+      "paraphrase": "这篇讲大模型注意力机制的文章我看懵了，能用人话给我讲一遍吗？最好说到我上小学的妹妹也能听明白。",
+      "picks": [
+        "plain-language",
+        "plain-language-rewrite",
+        "visualize"
+      ],
+      "hit1": true,
+      "hit3": true,
+      "invalid": false,
+      "latencyMs": 22613
+    },
+    {
+      "skill": "template-creator",
+      "paraphrase": "我有一份上周做的季度汇报幻灯片，想把它整理成一个能反复套用的模板，以后再遇到同类汇报就直接复用，不用每次从头做。",
+      "picks": [
+        "template-creator",
+        "ppt-master",
+        "workbuddy-pptx"
+      ],
+      "hit1": true,
+      "hit3": true,
+      "invalid": false,
+      "latencyMs": 17518
+    },
+    {
+      "skill": "legal-contract-expert",
+      "paraphrase": "帮我看看这份软件外包合同的违约金条款和知识产权归属有没有坑，甲方一直催着签，帮我挑出高风险的地方。",
+      "picks": [
+        "legal-contract-expert"
+      ],
+      "hit1": true,
+      "hit3": true,
+      "invalid": false,
+      "latencyMs": 21892
+    },
+    {
+      "skill": "seo-page",
+      "paraphrase": "这个页面 https://example.com 的 SEO 怎么样？帮我检查标题、结构化数据、图片和加载速度，有问题直接说。",
+      "picks": [
+        "seo-page",
+        "seo-schema",
+        "seo-images"
+      ],
+      "hit1": true,
+      "hit3": true,
+      "invalid": false,
+      "latencyMs": 24737
+    },
+    {
+      "skill": "requesting-code-review",
+      "paraphrase": "功能分支要合并进主干前，帮我安排一次代码评审，只提供改动内容，不带上聊天记录。",
+      "picks": [
+        "requesting-code-review",
+        "review-agent",
+        "finishing-a-development-branch"
+      ],
+      "hit1": true,
+      "hit3": true,
+      "invalid": false,
+      "latencyMs": 19327
+    }
+  ],
+  "summary": {
+    "count": 18,
+    "hit1": 1,
+    "hit3": 1,
+    "invalid": 0,
+    "avgLatencyMs": 20347
+  }
+}

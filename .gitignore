@@ -1,0 +1,5 @@
+﻿node_modules/
+report2/
+report/.skill-value-*/
+report/.chrome-qa-*/
+*.log
