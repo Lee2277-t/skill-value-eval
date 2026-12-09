@@ -2,15 +2,15 @@
   "schema": "skill-value-1",
   "tool": "skill-value-eval",
   "version": "1.1.0",
-  "generatedAt": "2026-12-09T04:46:06.337Z",
+  "generatedAt": "2026-12-09T13:16:12.737Z",
   "date": "2026-12-09",
   "root": ".",
   "counts": {
-    "skills": 179,
-    "categories": 14,
+    "skills": 203,
+    "categories": 15,
     "gradeA": 150,
-    "gradeB": 29,
-    "gradeC": 0,
+    "gradeB": 52,
+    "gradeC": 1,
     "gradeD": 0
   },
   "weights": {
@@ -21,8 +21,8 @@
     "uniqueness": 15
   },
   "summary": {
-    "average": 89.7,
-    "median": 90,
+    "average": 88.3,
+    "median": 89.5,
     "top": [
       {
         "name": "electron-web-preview-qa",
@@ -54,7 +54,7 @@
       },
       {
         "name": "round-based-hardening",
-        "total": 96
+        "total": 95.9
       },
       {
         "name": "doc-typeset",
@@ -85,10 +85,6 @@
         "total": 95.7
       },
       {
-        "name": "repo-publish",
-        "total": 95.6
-      },
-      {
         "name": "qmind",
         "total": 95.6
       },
@@ -103,9 +99,85 @@
       {
         "name": "js-module-split-verification",
         "total": 95.2
+      },
+      {
+        "name": "receiving-code-review",
+        "total": 95.2
       }
     ],
     "bottom": [
+      {
+        "name": "proj-zjgsu-campus",
+        "total": 68.8
+      },
+      {
+        "name": "proj-miniapp-engineering",
+        "total": 72.4
+      },
+      {
+        "name": "proj-project-archive",
+        "total": 73.1
+      },
+      {
+        "name": "proj-psych-c-quiz",
+        "total": 75.9
+      },
+      {
+        "name": "proj-dsh-ocr-light",
+        "total": 76
+      },
+      {
+        "name": "proj-dsh-aigc-label",
+        "total": 76.1
+      },
+      {
+        "name": "proj-dsh-repo-audit",
+        "total": 76.1
+      },
+      {
+        "name": "proj-skill-hub",
+        "total": 76.3
+      },
+      {
+        "name": "proj-dsh-plugins",
+        "total": 77.1
+      },
+      {
+        "name": "proj-miniapps",
+        "total": 77.1
+      },
+      {
+        "name": "proj-dsh-miniapp-audit",
+        "total": 77.2
+      },
+      {
+        "name": "proj-deskbox",
+        "total": 77.5
+      },
+      {
+        "name": "proj-dsh-resolve",
+        "total": 77.6
+      },
+      {
+        "name": "proj-pbip-forge",
+        "total": 77.6
+      },
+      {
+        "name": "proj-audit-recon",
+        "total": 77.8
+      },
+      {
+        "name": "proj-audit-suite",
+        "total": 77.9
+      },
+      {
+        "name": "proj-dingtalk-grabber",
+        "total": 78.4
+      },
+      {
+        "name": "proj-ai-flavor-lab",
+        "total": 79.6
+      },
       {
         "name": "security-audit",
         "total": 79.7
@@ -113,85 +185,13 @@
       {
         "name": "interface-review",
         "total": 80
-      },
-      {
-        "name": "qoder-helper",
-        "total": 80.1
-      },
-      {
-        "name": "workbuddy-pptx",
-        "total": 80.6
-      },
-      {
-        "name": "grill-me",
-        "total": 80.7
-      },
-      {
-        "name": "seo-backlinks",
-        "total": 80.8
-      },
-      {
-        "name": "create-statusline",
-        "total": 80.9
-      },
-      {
-        "name": "superpowers-开发流程",
-        "total": 81.6
-      },
-      {
-        "name": "executing-plans",
-        "total": 81.7
-      },
-      {
-        "name": "better-interface",
-        "total": 82
-      },
-      {
-        "name": "seo-images",
-        "total": 82.2
-      },
-      {
-        "name": "video-shotcraft",
-        "total": 82.5
-      },
-      {
-        "name": "break",
-        "total": 82.6
-      },
-      {
-        "name": "state-machine",
-        "total": 82.6
-      },
-      {
-        "name": "canvas",
-        "total": 82.8
-      },
-      {
-        "name": "tencent-docx",
-        "total": 82.9
-      },
-      {
-        "name": "knowledge-edit",
-        "total": 83
-      },
-      {
-        "name": "design-taste-frontend",
-        "total": 83.3
-      },
-      {
-        "name": "template-creator",
-        "total": 83.6
-      },
-      {
-        "name": "workbuddy-sheet-generation",
-        "total": 83.6
       }
     ],
     "categories": [
       {
         "category": "00-通用技能",
         "skills": 38,
-        "average": 90.5
+        "average": 90.6
       },
       {
         "category": "01-图片与游戏素材",
@@ -201,17 +201,17 @@
       {
         "category": "02-微信小程序",
         "skills": 4,
-        "average": 90.6
+        "average": 90.5
       },
       {
         "category": "03-桌面应用与桌宠",
         "skills": 5,
-        "average": 92.6
+        "average": 92.5
       },
       {
         "category": "04-本地网页工具交付",
         "skills": 6,
-        "average": 86.2
+        "average": 86.1
       },
       {
         "category": "05-Windows桌面工具",
@@ -246,7 +246,7 @@
       {
         "category": "11-开发辅助",
         "skills": 9,
-        "average": 90.1
+        "average": 90
       },
       {
         "category": "12-平台集成",
@@ -257,6 +257,11 @@
         "category": "13-外部开源资源",
         "skills": 1,
         "average": 93.3
+      },
+      {
+        "category": "14-本机项目",
+        "skills": 24,
+        "average": 77.7
       }
     ]
   },
@@ -1883,9 +1888,9 @@
         "documentation": 85,
         "executability": 80,
         "maintainability": 100,
-        "uniqueness": 93.79310344827586
+        "uniqueness": 93.17073170731707
       },
-      "total": 91.1,
+      "total": 91,
       "grade": "A",
       "evidence": {
         "discoverability": [
@@ -1919,7 +1924,7 @@
           "目录 1 个文件"
         ],
         "uniqueness": [
-          "描述最大相似度 0.052，对应 00-通用技能/代码审查"
+          "描述最大相似度 0.057，对应 14-本机项目/codex-dsh"
         ]
       },
       "issues": [
@@ -1948,12 +1953,12 @@
       "dir": "00-通用技能/grill-me",
       "scores": {
         "discoverability": 70,
-        "documentation": 48,
+        "documentation": 69,
         "executability": 100,
         "maintainability": 100,
         "uniqueness": 90.76923076923077
       },
-      "total": 80.7,
+      "total": 84.9,
       "grade": "B",
       "evidence": {
         "discoverability": [
@@ -1966,12 +1971,12 @@
         "documentation": [
           "frontmatter 含 name 和 description，20/20 分",
           "有一级标题，10/10 分",
-          "正文标题少于三个，0/15 分",
+          "正文有 4 个标题，15/15 分",
           "缺少代码围栏，0/15 分",
           "缺少使用章节，0/10 分",
           "有排除场景，10/10 分",
           "有许可证声明，5/5 分",
-          "正文 361 字节，3/15 分"
+          "正文 1218 字节，9/15 分"
         ],
         "executability": [
           "脚本通过 0、失败 0、跳过 5，45/45 分",
@@ -1984,7 +1989,7 @@
           "未发现本机绝对路径，20/20 分"
         ],
         "maintainability": [
-          "Git 最近提交 2026-12-08，距评测日期 1 天，时效 100 分",
+          "Git 最近提交 2026-12-09，距评测日期 0 天，时效 100 分",
           "目录 5 个文件",
           "非空 _来源.md，出处加 5 分"
         ],
@@ -1995,7 +2000,6 @@
       "issues": [
         "描述长度扣分",
         "描述缺少触发语",
-        "正文标题少于三个",
         "缺少代码围栏",
         "缺少使用章节",
         "正文长度扣分",
@@ -2887,9 +2891,9 @@
         "documentation": 85,
         "executability": 100,
         "maintainability": 100,
-        "uniqueness": 98
+        "uniqueness": 97.91304347826087
       },
-      "total": 96,
+      "total": 95.9,
       "grade": "A",
       "evidence": {
         "discoverability": [
@@ -2925,7 +2929,7 @@
           "非空 _来源.md，出处加 5 分"
         ],
         "uniqueness": [
-          "描述最大相似度 0.017，对应 09-设计与创意/去网页AI味"
+          "描述最大相似度 0.017，对应 14-本机项目/ai-flavor-lab"
         ]
       },
       "issues": [
@@ -3615,9 +3619,9 @@
         "documentation": 70,
         "executability": 100,
         "maintainability": 100,
-        "uniqueness": 99.14285714285714
+        "uniqueness": 97.04433497536945
       },
-      "total": 93.1,
+      "total": 92.8,
       "grade": "A",
       "evidence": {
         "discoverability": [
@@ -3650,7 +3654,7 @@
           "非空 _来源.md，出处加 5 分"
         ],
         "uniqueness": [
-          "描述最大相似度 0.007，对应 02-微信小程序/小程序静默失败排查"
+          "描述最大相似度 0.025，对应 14-本机项目/dsh-miniapp-audit"
         ]
       },
       "issues": [
@@ -4148,9 +4152,9 @@
         "documentation": 70,
         "executability": 100,
         "maintainability": 100,
-        "uniqueness": 98.27338129496403
+        "uniqueness": 96.18181818181819
       },
-      "total": 93,
+      "total": 92.7,
       "grade": "A",
       "evidence": {
         "discoverability": [
@@ -4186,7 +4190,7 @@
           "目录 6 个文件"
         ],
         "uniqueness": [
-          "描述最大相似度 0.014，对应 09-设计与创意/去网页AI味"
+          "描述最大相似度 0.032，对应 14-本机项目/dsh-aigc-label"
         ]
       },
       "issues": [
@@ -4371,10 +4375,10 @@
         "documentation": 85,
         "executability": 80,
         "maintainability": 100,
-        "uniqueness": 92.44755244755245
+        "uniqueness": 91.08571428571429
       },
-      "total": 85.1,
-      "grade": "A",
+      "total": 84.9,
+      "grade": "B",
       "evidence": {
         "discoverability": [
           "描述 83 字符，40/40 分",
@@ -4409,7 +4413,7 @@
           "非空 _来源.md，出处加 5 分"
         ],
         "uniqueness": [
-          "描述最大相似度 0.063，对应 05-Windows桌面工具/Tkinter桌面工具成品化"
+          "描述最大相似度 0.074，对应 14-本机项目/deskbox"
         ]
       },
       "issues": [
@@ -4887,9 +4891,9 @@
         "documentation": 85,
         "executability": 80,
         "maintainability": 100,
-        "uniqueness": 97.53424657534246
+        "uniqueness": 96.95431472081218
       },
-      "total": 86.6,
+      "total": 86.5,
       "grade": "A",
       "evidence": {
         "discoverability": [
@@ -4930,7 +4934,7 @@
           "非空 _来源.md，出处加 5 分"
         ],
         "uniqueness": [
-          "描述最大相似度 0.021，对应 08-办公文档/Word文档生成与排版"
+          "描述最大相似度 0.025，对应 14-本机项目/pdf-fenye"
         ]
       },
       "issues": [
@@ -5312,7 +5316,7 @@
           "缺少使用章节，0/10 分",
           "有排除场景，10/10 分",
           "缺少许可证声明，0/5 分",
-          "正文 5519 字节，15/15 分"
+          "正文 5597 字节，15/15 分"
         ],
         "executability": [
           "脚本通过 0、失败 0、跳过 5，45/45 分",
@@ -5325,7 +5329,7 @@
           "未发现本机绝对路径，20/20 分"
         ],
         "maintainability": [
-          "Git 最近提交 2026-12-08，距评测日期 1 天，时效 100 分",
+          "Git 最近提交 2026-12-09，距评测日期 0 天，时效 100 分",
           "目录 5 个文件",
           "非空 _来源.md，出处加 5 分"
         ],
@@ -8162,7 +8166,7 @@
           "未发现本机绝对路径，20/20 分"
         ],
         "maintainability": [
-          "Git 最近提交 2026-12-08，距评测日期 1 天，时效 100 分",
+          "Git 最近提交 2026-12-09，距评测日期 0 天，时效 100 分",
           "目录 44 个文件",
           "非空 _来源.md，出处加 5 分"
         ],
@@ -9786,7 +9790,7 @@
           "未发现本机绝对路径，20/20 分"
         ],
         "maintainability": [
-          "Git 最近提交 2026-11-22，距评测日期 17 天，时效 100 分",
+          "Git 最近提交 2026-12-09，距评测日期 0 天，时效 100 分",
           "目录 4 个文件",
           "非空 _来源.md，出处加 5 分"
         ],
@@ -12040,7 +12044,7 @@
           "本机路径卫生，0/20 分"
         ],
         "maintainability": [
-          "Git 最近提交 2026-12-06，距评测日期 3 天，时效 100 分",
+          "Git 最近提交 2026-12-09，距评测日期 0 天，时效 100 分",
           "目录 257 个文件，超过 120 个扣 20 分",
           "非空 _来源.md，出处加 5 分"
         ],
@@ -14412,9 +14416,9 @@
         "documentation": 85,
         "executability": 100,
         "maintainability": 100,
-        "uniqueness": 95.57603686635944
+        "uniqueness": 90.86294416243655
       },
-      "total": 95.6,
+      "total": 94.9,
       "grade": "A",
       "evidence": {
         "discoverability": [
@@ -14459,7 +14463,7 @@
           "非空 _来源.md，出处加 5 分"
         ],
         "uniqueness": [
-          "描述最大相似度 0.037，对应 00-通用技能/技能安装"
+          "描述最大相似度 0.076，对应 14-本机项目/gh-playbook"
         ]
       },
       "issues": [
@@ -14759,7 +14763,7 @@
           "本机路径卫生，0/20 分"
         ],
         "maintainability": [
-          "Git 最近提交 2026-11-22，距评测日期 17 天，时效 100 分",
+          "Git 最近提交 2026-12-09，距评测日期 0 天，时效 100 分",
           "目录 23 个文件",
           "非空 _来源.md，出处加 5 分"
         ],
@@ -15930,6 +15934,1801 @@
         "hit1": true,
         "invalid": false
       }
+    },
+    {
+      "name": "proj-ai-flavor-lab",
+      "folder": "ai-flavor-lab",
+      "category": "14-本机项目",
+      "dir": "14-本机项目/ai-flavor-lab",
+      "scores": {
+        "discoverability": 80,
+        "documentation": 80,
+        "executability": 80,
+        "maintainability": 60,
+        "uniqueness": 97.25714285714285
+      },
+      "total": 79.6,
+      "grade": "B",
+      "evidence": {
+        "discoverability": [
+          "描述 142 字符，40/40 分",
+          "描述缺少触发语，0/20 分",
+          "frontmatter 有 when-not-to-use，20/20 分",
+          "名称与目录匹配，10/10 分",
+          "分类有效，10/10 分"
+        ],
+        "documentation": [
+          "frontmatter 含 name 和 description，20/20 分",
+          "有一级标题，10/10 分",
+          "正文有 6 个标题，15/15 分",
+          "缺少代码围栏，0/15 分",
+          "有使用章节，10/10 分",
+          "有排除场景，10/10 分",
+          "缺少许可证声明，0/5 分",
+          "正文 1905 字节，15/15 分"
+        ],
+        "executability": [
+          "脚本通过 0、失败 0、跳过 1，45/45 分",
+          "跳过 14-本机项目/ai-flavor-lab/SKILL.md（后缀无语法检查器）",
+          "引用存在 0/0，35/35 分",
+          "SKILL.md 第 3 行有本机绝对路径（已隐藏）",
+          "SKILL.md 第 8 行有本机绝对路径（已隐藏）",
+          "SKILL.md 第 23 行有本机绝对路径（已隐藏）",
+          "SKILL.md 第 25 行有本机绝对路径（已隐藏）",
+          "SKILL.md 第 43 行有本机绝对路径（已隐藏）",
+          "本机路径卫生，0/20 分"
+        ],
+        "maintainability": [
+          "Git 不可用或无提交记录，维护时效记中性 60 分",
+          "目录 1 个文件"
+        ],
+        "uniqueness": [
+          "描述最大相似度 0.023，对应 09-设计与创意/去网页AI味"
+        ]
+      },
+      "issues": [
+        "描述缺少触发语",
+        "缺少代码围栏",
+        "缺少许可证声明",
+        "SKILL.md 含本机绝对路径",
+        "Git 无维护记录",
+        "描述相似度扣分"
+      ],
+      "checks": {
+        "scripts": {
+          "total": 1,
+          "passed": 0,
+          "failed": 0,
+          "skipped": 1
+        },
+        "refs": {
+          "total": 0,
+          "missing": 0
+        }
+      }
+    },
+    {
+      "name": "proj-audit-recon",
+      "folder": "audit-recon",
+      "category": "14-本机项目",
+      "dir": "14-本机项目/audit-recon",
+      "scores": {
+        "discoverability": 80,
+        "documentation": 74,
+        "executability": 80,
+        "maintainability": 60,
+        "uniqueness": 93.24675324675324
+      },
+      "total": 77.8,
+      "grade": "B",
+      "evidence": {
+        "discoverability": [
+          "描述 139 字符，40/40 分",
+          "描述缺少触发语，0/20 分",
+          "frontmatter 有 when-not-to-use，20/20 分",
+          "名称与目录匹配，10/10 分",
+          "分类有效，10/10 分"
+        ],
+        "documentation": [
+          "frontmatter 含 name 和 description，20/20 分",
+          "有一级标题，10/10 分",
+          "正文有 5 个标题，15/15 分",
+          "缺少代码围栏，0/15 分",
+          "有使用章节，10/10 分",
+          "有排除场景，10/10 分",
+          "缺少许可证声明，0/5 分",
+          "正文 1364 字节，9/15 分"
+        ],
+        "executability": [
+          "脚本通过 0、失败 0、跳过 1，45/45 分",
+          "跳过 14-本机项目/audit-recon/SKILL.md（后缀无语法检查器）",
+          "引用存在 0/0，35/35 分",
+          "SKILL.md 第 3 行有本机绝对路径（已隐藏）",
+          "SKILL.md 第 8 行有本机绝对路径（已隐藏）",
+          "SKILL.md 第 14 行有本机绝对路径（已隐藏）",
+          "SKILL.md 第 24 行有本机绝对路径（已隐藏）",
+          "SKILL.md 第 30 行有本机绝对路径（已隐藏）",
+          "SKILL.md 第 34 行有本机绝对路径（已隐藏）",
+          "SKILL.md 第 34 行有本机绝对路径（已隐藏）",
+          "本机路径卫生，0/20 分"
+        ],
+        "maintainability": [
+          "Git 不可用或无提交记录，维护时效记中性 60 分",
+          "目录 1 个文件"
+        ],
+        "uniqueness": [
+          "描述最大相似度 0.056，对应 14-本机项目/pdf-fenye"
+        ]
+      },
+      "issues": [
+        "描述缺少触发语",
+        "缺少代码围栏",
+        "缺少许可证声明",
+        "正文长度扣分",
+        "SKILL.md 含本机绝对路径",
+        "Git 无维护记录",
+        "描述相似度扣分"
+      ],
+      "checks": {
+        "scripts": {
+          "total": 1,
+          "passed": 0,
+          "failed": 0,
+          "skipped": 1
+        },
+        "refs": {
+          "total": 0,
+          "missing": 0
+        }
+      }
+    },
+    {
+      "name": "proj-audit-suite",
+      "folder": "audit-suite",
+      "category": "14-本机项目",
+      "dir": "14-本机项目/audit-suite",
+      "scores": {
+        "discoverability": 80,
+        "documentation": 70,
+        "executability": 80,
+        "maintainability": 60,
+        "uniqueness": 99.42857142857143
+      },
+      "total": 77.9,
+      "grade": "B",
+      "evidence": {
+        "discoverability": [
+          "描述 169 字符，40/40 分",
+          "描述缺少触发语，0/20 分",
+          "frontmatter 有 when-not-to-use，20/20 分",
+          "名称与目录匹配，10/10 分",
+          "分类有效，10/10 分"
+        ],
+        "documentation": [
+          "frontmatter 含 name 和 description，20/20 分",
+          "有一级标题，10/10 分",
+          "正文有 5 个标题，15/15 分",
+          "缺少代码围栏，0/15 分",
+          "缺少使用章节，0/10 分",
+          "有排除场景，10/10 分",
+          "缺少许可证声明，0/5 分",
+          "正文 2542 字节，15/15 分"
+        ],
+        "executability": [
+          "脚本通过 0、失败 0、跳过 1，45/45 分",
+          "跳过 14-本机项目/audit-suite/SKILL.md（后缀无语法检查器）",
+          "引用存在 0/0，35/35 分",
+          "SKILL.md 第 3 行有本机绝对路径（已隐藏）",
+          "SKILL.md 第 8 行有本机绝对路径（已隐藏）",
+          "SKILL.md 第 16 行有本机绝对路径（已隐藏）",
+          "SKILL.md 第 17 行有本机绝对路径（已隐藏）",
+          "SKILL.md 第 19 行有本机绝对路径（已隐藏）",
+          "SKILL.md 第 20 行有本机绝对路径（已隐藏）",
+          "SKILL.md 第 22 行有本机绝对路径（已隐藏）",
+          "SKILL.md 第 41 行有本机绝对路径（已隐藏）",
+          "SKILL.md 第 45 行有本机绝对路径（已隐藏）",
+          "本机路径卫生，0/20 分"
+        ],
+        "maintainability": [
+          "Git 不可用或无提交记录，维护时效记中性 60 分",
+          "目录 1 个文件"
+        ],
+        "uniqueness": [
+          "描述最大相似度 0.005，对应 00-通用技能/grilling"
+        ]
+      },
+      "issues": [
+        "描述缺少触发语",
+        "缺少代码围栏",
+        "缺少使用章节",
+        "缺少许可证声明",
+        "SKILL.md 含本机绝对路径",
+        "Git 无维护记录",
+        "描述相似度扣分"
+      ],
+      "checks": {
+        "scripts": {
+          "total": 1,
+          "passed": 0,
+          "failed": 0,
+          "skipped": 1
+        },
+        "refs": {
+          "total": 0,
+          "missing": 0
+        }
+      }
+    },
+    {
+      "name": "proj-codex-dsh",
+      "folder": "codex-dsh",
+      "category": "14-本机项目",
+      "dir": "14-本机项目/codex-dsh",
+      "scores": {
+        "discoverability": 80,
+        "documentation": 95,
+        "executability": 80,
+        "maintainability": 60,
+        "uniqueness": 93.17073170731707
+      },
+      "total": 82,
+      "grade": "B",
+      "evidence": {
+        "discoverability": [
+          "描述 156 字符，40/40 分",
+          "描述缺少触发语，0/20 分",
+          "frontmatter 有 when-not-to-use，20/20 分",
+          "名称与目录匹配，10/10 分",
+          "分类有效，10/10 分"
+        ],
+        "documentation": [
+          "frontmatter 含 name 和 description，20/20 分",
+          "有一级标题，10/10 分",
+          "正文有 6 个标题，15/15 分",
+          "有代码围栏，15/15 分",
+          "有使用章节，10/10 分",
+          "有排除场景，10/10 分",
+          "缺少许可证声明，0/5 分",
+          "正文 1744 字节，15/15 分"
+        ],
+        "executability": [
+          "脚本通过 0、失败 0、跳过 1，45/45 分",
+          "跳过 14-本机项目/codex-dsh/SKILL.md（后缀无语法检查器）",
+          "引用存在 0/0，35/35 分",
+          "SKILL.md 第 3 行有本机绝对路径（已隐藏）",
+          "SKILL.md 第 8 行有本机绝对路径（已隐藏）",
+          "SKILL.md 第 22 行有本机绝对路径（已隐藏）",
+          "SKILL.md 第 29 行有本机绝对路径（已隐藏）",
+          "SKILL.md 第 47 行有本机绝对路径（已隐藏）",
+          "本机路径卫生，0/20 分"
+        ],
+        "maintainability": [
+          "Git 不可用或无提交记录，维护时效记中性 60 分",
+          "目录 1 个文件"
+        ],
+        "uniqueness": [
+          "描述最大相似度 0.057，对应 00-通用技能/delegate-to-external-agent"
+        ]
+      },
+      "issues": [
+        "描述缺少触发语",
+        "缺少许可证声明",
+        "SKILL.md 含本机绝对路径",
+        "Git 无维护记录",
+        "描述相似度扣分"
+      ],
+      "checks": {
+        "scripts": {
+          "total": 1,
+          "passed": 0,
+          "failed": 0,
+          "skipped": 1
+        },
+        "refs": {
+          "total": 0,
+          "missing": 0
+        }
+      }
+    },
+    {
+      "name": "proj-deskbox",
+      "folder": "deskbox",
+      "category": "14-本机项目",
+      "dir": "14-本机项目/deskbox",
+      "scores": {
+        "discoverability": 80,
+        "documentation": 74,
+        "executability": 80,
+        "maintainability": 60,
+        "uniqueness": 91.08571428571429
+      },
+      "total": 77.5,
+      "grade": "B",
+      "evidence": {
+        "discoverability": [
+          "描述 142 字符，40/40 分",
+          "描述缺少触发语，0/20 分",
+          "frontmatter 有 when-not-to-use，20/20 分",
+          "名称与目录匹配，10/10 分",
+          "分类有效，10/10 分"
+        ],
+        "documentation": [
+          "frontmatter 含 name 和 description，20/20 分",
+          "有一级标题，10/10 分",
+          "正文有 6 个标题，15/15 分",
+          "缺少代码围栏，0/15 分",
+          "有使用章节，10/10 分",
+          "有排除场景，10/10 分",
+          "缺少许可证声明，0/5 分",
+          "正文 1465 字节，9/15 分"
+        ],
+        "executability": [
+          "脚本通过 0、失败 0、跳过 1，45/45 分",
+          "跳过 14-本机项目/deskbox/SKILL.md（后缀无语法检查器）",
+          "引用存在 0/0，35/35 分",
+          "SKILL.md 第 3 行有本机绝对路径（已隐藏）",
+          "SKILL.md 第 8 行有本机绝对路径（已隐藏）",
+          "SKILL.md 第 21 行有本机绝对路径（已隐藏）",
+          "SKILL.md 第 39 行有本机绝对路径（已隐藏）",
+          "本机路径卫生，0/20 分"
+        ],
+        "maintainability": [
+          "Git 不可用或无提交记录，维护时效记中性 60 分",
+          "目录 1 个文件"
+        ],
+        "uniqueness": [
+          "描述最大相似度 0.074，对应 04-本地网页工具交付/本地网页工具双击交付骨架"
+        ]
+      },
+      "issues": [
+        "描述缺少触发语",
+        "缺少代码围栏",
+        "缺少许可证声明",
+        "正文长度扣分",
+        "SKILL.md 含本机绝对路径",
+        "Git 无维护记录",
+        "描述相似度扣分"
+      ],
+      "checks": {
+        "scripts": {
+          "total": 1,
+          "passed": 0,
+          "failed": 0,
+          "skipped": 1
+        },
+        "refs": {
+          "total": 0,
+          "missing": 0
+        }
+      }
+    },
+    {
+      "name": "proj-dingtalk-grabber",
+      "folder": "dingtalk-grabber",
+      "category": "14-本机项目",
+      "dir": "14-本机项目/dingtalk-grabber",
+      "scores": {
+        "discoverability": 80,
+        "documentation": 74,
+        "executability": 80,
+        "maintainability": 60,
+        "uniqueness": 97.42489270386267
+      },
+      "total": 78.4,
+      "grade": "B",
+      "evidence": {
+        "discoverability": [
+          "描述 143 字符，40/40 分",
+          "描述缺少触发语，0/20 分",
+          "frontmatter 有 when-not-to-use，20/20 分",
+          "名称与目录匹配，10/10 分",
+          "分类有效，10/10 分"
+        ],
+        "documentation": [
+          "frontmatter 含 name 和 description，20/20 分",
+          "有一级标题，10/10 分",
+          "正文有 6 个标题，15/15 分",
+          "缺少代码围栏，0/15 分",
+          "有使用章节，10/10 分",
+          "有排除场景，10/10 分",
+          "缺少许可证声明，0/5 分",
+          "正文 1307 字节，9/15 分"
+        ],
+        "executability": [
+          "脚本通过 0、失败 0、跳过 1，45/45 分",
+          "跳过 14-本机项目/dingtalk-grabber/SKILL.md（后缀无语法检查器）",
+          "引用存在 0/0，35/35 分",
+          "SKILL.md 第 3 行有本机绝对路径（已隐藏）",
+          "SKILL.md 第 8 行有本机绝对路径（已隐藏）",
+          "SKILL.md 第 20 行有本机绝对路径（已隐藏）",
+          "SKILL.md 第 22 行有本机绝对路径（已隐藏）",
+          "SKILL.md 第 22 行有本机绝对路径（已隐藏）",
+          "SKILL.md 第 35 行有本机绝对路径（已隐藏）",
+          "本机路径卫生，0/20 分"
+        ],
+        "maintainability": [
+          "Git 不可用或无提交记录，维护时效记中性 60 分",
+          "目录 1 个文件"
+        ],
+        "uniqueness": [
+          "描述最大相似度 0.021，对应 14-本机项目/zjgsu-campus"
+        ]
+      },
+      "issues": [
+        "描述缺少触发语",
+        "缺少代码围栏",
+        "缺少许可证声明",
+        "正文长度扣分",
+        "SKILL.md 含本机绝对路径",
+        "Git 无维护记录",
+        "描述相似度扣分"
+      ],
+      "checks": {
+        "scripts": {
+          "total": 1,
+          "passed": 0,
+          "failed": 0,
+          "skipped": 1
+        },
+        "refs": {
+          "total": 0,
+          "missing": 0
+        }
+      }
+    },
+    {
+      "name": "proj-dsh-aigc-label",
+      "folder": "dsh-aigc-label",
+      "category": "14-本机项目",
+      "dir": "14-本机项目/dsh-aigc-label",
+      "scores": {
+        "discoverability": 80,
+        "documentation": 64,
+        "executability": 80,
+        "maintainability": 60,
+        "uniqueness": 95.65217391304348
+      },
+      "total": 76.1,
+      "grade": "B",
+      "evidence": {
+        "discoverability": [
+          "描述 183 字符，40/40 分",
+          "描述缺少触发语，0/20 分",
+          "frontmatter 有 when-not-to-use，20/20 分",
+          "名称与目录匹配，10/10 分",
+          "分类有效，10/10 分"
+        ],
+        "documentation": [
+          "frontmatter 含 name 和 description，20/20 分",
+          "有一级标题，10/10 分",
+          "正文有 6 个标题，15/15 分",
+          "缺少代码围栏，0/15 分",
+          "缺少使用章节，0/10 分",
+          "有排除场景，10/10 分",
+          "缺少许可证声明，0/5 分",
+          "正文 1463 字节，9/15 分"
+        ],
+        "executability": [
+          "脚本通过 0、失败 0、跳过 1，45/45 分",
+          "跳过 14-本机项目/dsh-aigc-label/SKILL.md（后缀无语法检查器）",
+          "引用存在 0/0，35/35 分",
+          "SKILL.md 第 3 行有本机绝对路径（已隐藏）",
+          "SKILL.md 第 8 行有本机绝对路径（已隐藏）",
+          "SKILL.md 第 20 行有本机绝对路径（已隐藏）",
+          "SKILL.md 第 43 行有本机绝对路径（已隐藏）",
+          "本机路径卫生，0/20 分"
+        ],
+        "maintainability": [
+          "Git 不可用或无提交记录，维护时效记中性 60 分",
+          "目录 1 个文件"
+        ],
+        "uniqueness": [
+          "描述最大相似度 0.036，对应 14-本机项目/dsh-miniapp-audit"
+        ]
+      },
+      "issues": [
+        "描述缺少触发语",
+        "缺少代码围栏",
+        "缺少使用章节",
+        "缺少许可证声明",
+        "正文长度扣分",
+        "SKILL.md 含本机绝对路径",
+        "Git 无维护记录",
+        "描述相似度扣分"
+      ],
+      "checks": {
+        "scripts": {
+          "total": 1,
+          "passed": 0,
+          "failed": 0,
+          "skipped": 1
+        },
+        "refs": {
+          "total": 0,
+          "missing": 0
+        }
+      }
+    },
+    {
+      "name": "proj-dsh-miniapp-audit",
+      "folder": "dsh-miniapp-audit",
+      "category": "14-本机项目",
+      "dir": "14-本机项目/dsh-miniapp-audit",
+      "scores": {
+        "discoverability": 80,
+        "documentation": 70,
+        "executability": 80,
+        "maintainability": 60,
+        "uniqueness": 94.61224489795919
+      },
+      "total": 77.2,
+      "grade": "B",
+      "evidence": {
+        "discoverability": [
+          "描述 164 字符，40/40 分",
+          "描述缺少触发语，0/20 分",
+          "frontmatter 有 when-not-to-use，20/20 分",
+          "名称与目录匹配，10/10 分",
+          "分类有效，10/10 分"
+        ],
+        "documentation": [
+          "frontmatter 含 name 和 description，20/20 分",
+          "有一级标题，10/10 分",
+          "正文有 7 个标题，15/15 分",
+          "缺少代码围栏，0/15 分",
+          "缺少使用章节，0/10 分",
+          "有排除场景，10/10 分",
+          "缺少许可证声明，0/5 分",
+          "正文 1577 字节，15/15 分"
+        ],
+        "executability": [
+          "脚本通过 0、失败 0、跳过 1，45/45 分",
+          "跳过 14-本机项目/dsh-miniapp-audit/SKILL.md（后缀无语法检查器）",
+          "引用存在 0/0，35/35 分",
+          "SKILL.md 第 3 行有本机绝对路径（已隐藏）",
+          "SKILL.md 第 8 行有本机绝对路径（已隐藏）",
+          "SKILL.md 第 14 行有本机绝对路径（已隐藏）",
+          "SKILL.md 第 44 行有本机绝对路径（已隐藏）",
+          "本机路径卫生，0/20 分"
+        ],
+        "maintainability": [
+          "Git 不可用或无提交记录，维护时效记中性 60 分",
+          "目录 1 个文件"
+        ],
+        "uniqueness": [
+          "描述最大相似度 0.045，对应 00-通用技能/Superpowers 开发流程/skills/using-superpowers"
+        ]
+      },
+      "issues": [
+        "描述缺少触发语",
+        "缺少代码围栏",
+        "缺少使用章节",
+        "缺少许可证声明",
+        "SKILL.md 含本机绝对路径",
+        "Git 无维护记录",
+        "描述相似度扣分"
+      ],
+      "checks": {
+        "scripts": {
+          "total": 1,
+          "passed": 0,
+          "failed": 0,
+          "skipped": 1
+        },
+        "refs": {
+          "total": 0,
+          "missing": 0
+        }
+      }
+    },
+    {
+      "name": "proj-dsh-ocr-light",
+      "folder": "dsh-ocr-light",
+      "category": "14-本机项目",
+      "dir": "14-本机项目/dsh-ocr-light",
+      "scores": {
+        "discoverability": 80,
+        "documentation": 64,
+        "executability": 80,
+        "maintainability": 60,
+        "uniqueness": 94.47698744769875
+      },
+      "total": 76,
+      "grade": "B",
+      "evidence": {
+        "discoverability": [
+          "描述 160 字符，40/40 分",
+          "描述缺少触发语，0/20 分",
+          "frontmatter 有 when-not-to-use，20/20 分",
+          "名称与目录匹配，10/10 分",
+          "分类有效，10/10 分"
+        ],
+        "documentation": [
+          "frontmatter 含 name 和 description，20/20 分",
+          "有一级标题，10/10 分",
+          "正文有 6 个标题，15/15 分",
+          "缺少代码围栏，0/15 分",
+          "缺少使用章节，0/10 分",
+          "有排除场景，10/10 分",
+          "缺少许可证声明，0/5 分",
+          "正文 1416 字节，9/15 分"
+        ],
+        "executability": [
+          "脚本通过 0、失败 0、跳过 1，45/45 分",
+          "跳过 14-本机项目/dsh-ocr-light/SKILL.md（后缀无语法检查器）",
+          "引用存在 0/0，35/35 分",
+          "SKILL.md 第 3 行有本机绝对路径（已隐藏）",
+          "SKILL.md 第 8 行有本机绝对路径（已隐藏）",
+          "SKILL.md 第 35 行有本机绝对路径（已隐藏）",
+          "SKILL.md 第 39 行有本机绝对路径（已隐藏）",
+          "本机路径卫生，0/20 分"
+        ],
+        "maintainability": [
+          "Git 不可用或无提交记录，维护时效记中性 60 分",
+          "目录 1 个文件"
+        ],
+        "uniqueness": [
+          "描述最大相似度 0.046，对应 14-本机项目/pdf-fenye"
+        ]
+      },
+      "issues": [
+        "描述缺少触发语",
+        "缺少代码围栏",
+        "缺少使用章节",
+        "缺少许可证声明",
+        "正文长度扣分",
+        "SKILL.md 含本机绝对路径",
+        "Git 无维护记录",
+        "描述相似度扣分"
+      ],
+      "checks": {
+        "scripts": {
+          "total": 1,
+          "passed": 0,
+          "failed": 0,
+          "skipped": 1
+        },
+        "refs": {
+          "total": 0,
+          "missing": 0
+        }
+      }
+    },
+    {
+      "name": "proj-dsh-plugins",
+      "folder": "dsh-plugins",
+      "category": "14-本机项目",
+      "dir": "14-本机项目/dsh-plugins",
+      "scores": {
+        "discoverability": 80,
+        "documentation": 70,
+        "executability": 80,
+        "maintainability": 60,
+        "uniqueness": 93.81443298969072
+      },
+      "total": 77.1,
+      "grade": "B",
+      "evidence": {
+        "discoverability": [
+          "描述 171 字符，40/40 分",
+          "描述缺少触发语，0/20 分",
+          "frontmatter 有 when-not-to-use，20/20 分",
+          "名称与目录匹配，10/10 分",
+          "分类有效，10/10 分"
+        ],
+        "documentation": [
+          "frontmatter 含 name 和 description，20/20 分",
+          "有一级标题，10/10 分",
+          "正文有 6 个标题，15/15 分",
+          "缺少代码围栏，0/15 分",
+          "缺少使用章节，0/10 分",
+          "有排除场景，10/10 分",
+          "缺少许可证声明，0/5 分",
+          "正文 3071 字节，15/15 分"
+        ],
+        "executability": [
+          "脚本通过 0、失败 0、跳过 1，45/45 分",
+          "跳过 14-本机项目/dsh-plugins/SKILL.md（后缀无语法检查器）",
+          "引用存在 0/0，35/35 分",
+          "SKILL.md 第 3 行有本机绝对路径（已隐藏）",
+          "SKILL.md 第 8 行有本机绝对路径（已隐藏）",
+          "SKILL.md 第 30 行有本机绝对路径（已隐藏）",
+          "SKILL.md 第 31 行有本机绝对路径（已隐藏）",
+          "本机路径卫生，0/20 分"
+        ],
+        "maintainability": [
+          "Git 不可用或无提交记录，维护时效记中性 60 分",
+          "目录 1 个文件"
+        ],
+        "uniqueness": [
+          "描述最大相似度 0.052，对应 14-本机项目/skill-hub"
+        ]
+      },
+      "issues": [
+        "描述缺少触发语",
+        "缺少代码围栏",
+        "缺少使用章节",
+        "缺少许可证声明",
+        "SKILL.md 含本机绝对路径",
+        "Git 无维护记录",
+        "描述相似度扣分"
+      ],
+      "checks": {
+        "scripts": {
+          "total": 1,
+          "passed": 0,
+          "failed": 0,
+          "skipped": 1
+        },
+        "refs": {
+          "total": 0,
+          "missing": 0
+        }
+      }
+    },
+    {
+      "name": "proj-dsh-repo-audit",
+      "folder": "dsh-repo-audit",
+      "category": "14-本机项目",
+      "dir": "14-本机项目/dsh-repo-audit",
+      "scores": {
+        "discoverability": 80,
+        "documentation": 64,
+        "executability": 80,
+        "maintainability": 60,
+        "uniqueness": 95.33568904593639
+      },
+      "total": 76.1,
+      "grade": "B",
+      "evidence": {
+        "discoverability": [
+          "描述 168 字符，40/40 分",
+          "描述缺少触发语，0/20 分",
+          "frontmatter 有 when-not-to-use，20/20 分",
+          "名称与目录匹配，10/10 分",
+          "分类有效，10/10 分"
+        ],
+        "documentation": [
+          "frontmatter 含 name 和 description，20/20 分",
+          "有一级标题，10/10 分",
+          "正文有 7 个标题，15/15 分",
+          "缺少代码围栏，0/15 分",
+          "缺少使用章节，0/10 分",
+          "有排除场景，10/10 分",
+          "缺少许可证声明，0/5 分",
+          "正文 1363 字节，9/15 分"
+        ],
+        "executability": [
+          "脚本通过 0、失败 0、跳过 1，45/45 分",
+          "跳过 14-本机项目/dsh-repo-audit/SKILL.md（后缀无语法检查器）",
+          "引用存在 0/0，35/35 分",
+          "SKILL.md 第 3 行有本机绝对路径（已隐藏）",
+          "SKILL.md 第 8 行有本机绝对路径（已隐藏）",
+          "SKILL.md 第 39 行有本机绝对路径（已隐藏）",
+          "SKILL.md 第 43 行有本机绝对路径（已隐藏）",
+          "本机路径卫生，0/20 分"
+        ],
+        "maintainability": [
+          "Git 不可用或无提交记录，维护时效记中性 60 分",
+          "目录 1 个文件"
+        ],
+        "uniqueness": [
+          "描述最大相似度 0.039，对应 00-通用技能/Superpowers 开发流程/skills/using-git-worktrees"
+        ]
+      },
+      "issues": [
+        "描述缺少触发语",
+        "缺少代码围栏",
+        "缺少使用章节",
+        "缺少许可证声明",
+        "正文长度扣分",
+        "SKILL.md 含本机绝对路径",
+        "Git 无维护记录",
+        "描述相似度扣分"
+      ],
+      "checks": {
+        "scripts": {
+          "total": 1,
+          "passed": 0,
+          "failed": 0,
+          "skipped": 1
+        },
+        "refs": {
+          "total": 0,
+          "missing": 0
+        }
+      }
+    },
+    {
+      "name": "proj-dsh-resolve",
+      "folder": "dsh-resolve",
+      "category": "14-本机项目",
+      "dir": "14-本机项目/dsh-resolve",
+      "scores": {
+        "discoverability": 80,
+        "documentation": 74,
+        "executability": 80,
+        "maintainability": 60,
+        "uniqueness": 92.03539823008849
+      },
+      "total": 77.6,
+      "grade": "B",
+      "evidence": {
+        "discoverability": [
+          "描述 145 字符，40/40 分",
+          "描述缺少触发语，0/20 分",
+          "frontmatter 有 when-not-to-use，20/20 分",
+          "名称与目录匹配，10/10 分",
+          "分类有效，10/10 分"
+        ],
+        "documentation": [
+          "frontmatter 含 name 和 description，20/20 分",
+          "有一级标题，10/10 分",
+          "正文有 5 个标题，15/15 分",
+          "缺少代码围栏，0/15 分",
+          "有使用章节，10/10 分",
+          "有排除场景，10/10 分",
+          "缺少许可证声明，0/5 分",
+          "正文 1183 字节，9/15 分"
+        ],
+        "executability": [
+          "脚本通过 0、失败 0、跳过 1，45/45 分",
+          "跳过 14-本机项目/dsh-resolve/SKILL.md（后缀无语法检查器）",
+          "引用存在 0/0，35/35 分",
+          "SKILL.md 第 3 行有本机绝对路径（已隐藏）",
+          "SKILL.md 第 5 行有本机绝对路径（已隐藏）",
+          "SKILL.md 第 8 行有本机绝对路径（已隐藏）",
+          "SKILL.md 第 28 行有本机绝对路径（已隐藏）",
+          "SKILL.md 第 33 行有本机绝对路径（已隐藏）",
+          "本机路径卫生，0/20 分"
+        ],
+        "maintainability": [
+          "Git 不可用或无提交记录，维护时效记中性 60 分",
+          "目录 1 个文件"
+        ],
+        "uniqueness": [
+          "描述最大相似度 0.066，对应 14-本机项目/pbip-forge"
+        ]
+      },
+      "issues": [
+        "描述缺少触发语",
+        "缺少代码围栏",
+        "缺少许可证声明",
+        "正文长度扣分",
+        "SKILL.md 含本机绝对路径",
+        "Git 无维护记录",
+        "描述相似度扣分"
+      ],
+      "checks": {
+        "scripts": {
+          "total": 1,
+          "passed": 0,
+          "failed": 0,
+          "skipped": 1
+        },
+        "refs": {
+          "total": 0,
+          "missing": 0
+        }
+      }
+    },
+    {
+      "name": "proj-gh-playbook",
+      "folder": "gh-playbook",
+      "category": "14-本机项目",
+      "dir": "14-本机项目/gh-playbook",
+      "scores": {
+        "discoverability": 80,
+        "documentation": 89,
+        "executability": 80,
+        "maintainability": 60,
+        "uniqueness": 90.86294416243655
+      },
+      "total": 80.4,
+      "grade": "B",
+      "evidence": {
+        "discoverability": [
+          "描述 150 字符，40/40 分",
+          "描述缺少触发语，0/20 分",
+          "frontmatter 有 when-not-to-use，20/20 分",
+          "名称与目录匹配，10/10 分",
+          "分类有效，10/10 分"
+        ],
+        "documentation": [
+          "frontmatter 含 name 和 description，20/20 分",
+          "有一级标题，10/10 分",
+          "正文有 6 个标题，15/15 分",
+          "有代码围栏，15/15 分",
+          "有使用章节，10/10 分",
+          "有排除场景，10/10 分",
+          "缺少许可证声明，0/5 分",
+          "正文 1247 字节，9/15 分"
+        ],
+        "executability": [
+          "脚本通过 0、失败 0、跳过 1，45/45 分",
+          "跳过 14-本机项目/gh-playbook/SKILL.md（后缀无语法检查器）",
+          "引用存在 0/0，35/35 分",
+          "SKILL.md 第 3 行有本机绝对路径（已隐藏）",
+          "SKILL.md 第 8 行有本机绝对路径（已隐藏）",
+          "SKILL.md 第 16 行有本机绝对路径（已隐藏）",
+          "SKILL.md 第 41 行有本机绝对路径（已隐藏）",
+          "本机路径卫生，0/20 分"
+        ],
+        "maintainability": [
+          "Git 不可用或无提交记录，维护时效记中性 60 分",
+          "目录 1 个文件"
+        ],
+        "uniqueness": [
+          "描述最大相似度 0.076，对应 11-开发辅助/GitHub发布前审计"
+        ]
+      },
+      "issues": [
+        "描述缺少触发语",
+        "缺少许可证声明",
+        "正文长度扣分",
+        "SKILL.md 含本机绝对路径",
+        "Git 无维护记录",
+        "描述相似度扣分"
+      ],
+      "checks": {
+        "scripts": {
+          "total": 1,
+          "passed": 0,
+          "failed": 0,
+          "skipped": 1
+        },
+        "refs": {
+          "total": 0,
+          "missing": 0
+        }
+      }
+    },
+    {
+      "name": "proj-mediakit",
+      "folder": "mediakit",
+      "category": "14-本机项目",
+      "dir": "14-本机项目/mediakit",
+      "scores": {
+        "discoverability": 80,
+        "documentation": 89,
+        "executability": 80,
+        "maintainability": 60,
+        "uniqueness": 93.28467153284672
+      },
+      "total": 80.8,
+      "grade": "B",
+      "evidence": {
+        "discoverability": [
+          "描述 239 字符，40/40 分",
+          "描述缺少触发语，0/20 分",
+          "frontmatter 有 when-not-to-use，20/20 分",
+          "名称与目录匹配，10/10 分",
+          "分类有效，10/10 分"
+        ],
+        "documentation": [
+          "frontmatter 含 name 和 description，20/20 分",
+          "有一级标题，10/10 分",
+          "正文有 5 个标题，15/15 分",
+          "有代码围栏，15/15 分",
+          "有使用章节，10/10 分",
+          "有排除场景，10/10 分",
+          "缺少许可证声明，0/5 分",
+          "正文 1426 字节，9/15 分"
+        ],
+        "executability": [
+          "脚本通过 0、失败 0、跳过 1，45/45 分",
+          "跳过 14-本机项目/mediakit/SKILL.md（后缀无语法检查器）",
+          "引用存在 0/0，35/35 分",
+          "SKILL.md 第 3 行有本机绝对路径（已隐藏）",
+          "SKILL.md 第 8 行有本机绝对路径（已隐藏）",
+          "SKILL.md 第 15 行有本机绝对路径（已隐藏）",
+          "SKILL.md 第 16 行有本机绝对路径（已隐藏）",
+          "SKILL.md 第 17 行有本机绝对路径（已隐藏）",
+          "SKILL.md 第 18 行有本机绝对路径（已隐藏）",
+          "SKILL.md 第 19 行有本机绝对路径（已隐藏）",
+          "SKILL.md 第 22 行有本机绝对路径（已隐藏）",
+          "SKILL.md 第 33 行有本机绝对路径（已隐藏）",
+          "SKILL.md 第 33 行有本机绝对路径（已隐藏）",
+          "SKILL.md 第 39 行有本机绝对路径（已隐藏）",
+          "本机路径卫生，0/20 分"
+        ],
+        "maintainability": [
+          "Git 不可用或无提交记录，维护时效记中性 60 分",
+          "目录 1 个文件"
+        ],
+        "uniqueness": [
+          "描述最大相似度 0.056，对应 00-通用技能/AI看视频"
+        ]
+      },
+      "issues": [
+        "描述缺少触发语",
+        "缺少许可证声明",
+        "正文长度扣分",
+        "SKILL.md 含本机绝对路径",
+        "Git 无维护记录",
+        "描述相似度扣分"
+      ],
+      "checks": {
+        "scripts": {
+          "total": 1,
+          "passed": 0,
+          "failed": 0,
+          "skipped": 1
+        },
+        "refs": {
+          "total": 0,
+          "missing": 0
+        }
+      }
+    },
+    {
+      "name": "proj-miniapp-engineering",
+      "folder": "miniapp-engineering",
+      "category": "14-本机项目",
+      "dir": "14-本机项目/miniapp-engineering",
+      "scores": {
+        "discoverability": 80,
+        "documentation": 89,
+        "executability": 45,
+        "maintainability": 60,
+        "uniqueness": 95.59183673469387
+      },
+      "total": 72.4,
+      "grade": "B",
+      "evidence": {
+        "discoverability": [
+          "描述 160 字符，40/40 分",
+          "描述缺少触发语，0/20 分",
+          "frontmatter 有 when-not-to-use，20/20 分",
+          "名称与目录匹配，10/10 分",
+          "分类有效，10/10 分"
+        ],
+        "documentation": [
+          "frontmatter 含 name 和 description，20/20 分",
+          "有一级标题，10/10 分",
+          "正文有 5 个标题，15/15 分",
+          "有代码围栏，15/15 分",
+          "有使用章节，10/10 分",
+          "有排除场景，10/10 分",
+          "缺少许可证声明，0/5 分",
+          "正文 1405 字节，9/15 分"
+        ],
+        "executability": [
+          "脚本通过 0、失败 0、跳过 1，45/45 分",
+          "跳过 14-本机项目/miniapp-engineering/SKILL.md（后缀无语法检查器）",
+          "引用存在 0/1，0/35 分",
+          "缺失引用 14-本机项目/miniapp-engineering/references/capability-index.md",
+          "SKILL.md 第 3 行有本机绝对路径（已隐藏）",
+          "SKILL.md 第 8 行有本机绝对路径（已隐藏）",
+          "SKILL.md 第 15 行有本机绝对路径（已隐藏）",
+          "SKILL.md 第 17 行有本机绝对路径（已隐藏）",
+          "SKILL.md 第 38 行有本机绝对路径（已隐藏）",
+          "本机路径卫生，0/20 分"
+        ],
+        "maintainability": [
+          "Git 不可用或无提交记录，维护时效记中性 60 分",
+          "目录 1 个文件"
+        ],
+        "uniqueness": [
+          "描述最大相似度 0.037，对应 14-本机项目/miniapps"
+        ]
+      },
+      "issues": [
+        "描述缺少触发语",
+        "缺少许可证声明",
+        "正文长度扣分",
+        "缺失引用",
+        "SKILL.md 含本机绝对路径",
+        "Git 无维护记录",
+        "描述相似度扣分"
+      ],
+      "checks": {
+        "scripts": {
+          "total": 1,
+          "passed": 0,
+          "failed": 0,
+          "skipped": 1
+        },
+        "refs": {
+          "total": 1,
+          "missing": 1
+        }
+      }
+    },
+    {
+      "name": "proj-miniapps",
+      "folder": "miniapps",
+      "category": "14-本机项目",
+      "dir": "14-本机项目/miniapps",
+      "scores": {
+        "discoverability": 80,
+        "documentation": 70,
+        "executability": 80,
+        "maintainability": 60,
+        "uniqueness": 94.21052631578948
+      },
+      "total": 77.1,
+      "grade": "B",
+      "evidence": {
+        "discoverability": [
+          "描述 165 字符，40/40 分",
+          "描述缺少触发语，0/20 分",
+          "frontmatter 有 when-not-to-use，20/20 分",
+          "名称与目录匹配，10/10 分",
+          "分类有效，10/10 分"
+        ],
+        "documentation": [
+          "frontmatter 含 name 和 description，20/20 分",
+          "有一级标题，10/10 分",
+          "正文有 5 个标题，15/15 分",
+          "缺少代码围栏，0/15 分",
+          "缺少使用章节，0/10 分",
+          "有排除场景，10/10 分",
+          "缺少许可证声明，0/5 分",
+          "正文 2176 字节，15/15 分"
+        ],
+        "executability": [
+          "脚本通过 0、失败 0、跳过 1，45/45 分",
+          "跳过 14-本机项目/miniapps/SKILL.md（后缀无语法检查器）",
+          "引用存在 0/0，35/35 分",
+          "SKILL.md 第 3 行有本机绝对路径（已隐藏）",
+          "SKILL.md 第 8 行有本机绝对路径（已隐藏）",
+          "SKILL.md 第 16 行有本机绝对路径（已隐藏）",
+          "SKILL.md 第 17 行有本机绝对路径（已隐藏）",
+          "SKILL.md 第 18 行有本机绝对路径（已隐藏）",
+          "SKILL.md 第 19 行有本机绝对路径（已隐藏）",
+          "SKILL.md 第 20 行有本机绝对路径（已隐藏）",
+          "SKILL.md 第 21 行有本机绝对路径（已隐藏）",
+          "SKILL.md 第 35 行有本机绝对路径（已隐藏）",
+          "SKILL.md 第 35 行有本机绝对路径（已隐藏）",
+          "本机路径卫生，0/20 分"
+        ],
+        "maintainability": [
+          "Git 不可用或无提交记录，维护时效记中性 60 分",
+          "目录 1 个文件"
+        ],
+        "uniqueness": [
+          "描述最大相似度 0.048，对应 14-本机项目/psych-c-quiz"
+        ]
+      },
+      "issues": [
+        "描述缺少触发语",
+        "缺少代码围栏",
+        "缺少使用章节",
+        "缺少许可证声明",
+        "SKILL.md 含本机绝对路径",
+        "Git 无维护记录",
+        "描述相似度扣分"
+      ],
+      "checks": {
+        "scripts": {
+          "total": 1,
+          "passed": 0,
+          "failed": 0,
+          "skipped": 1
+        },
+        "refs": {
+          "total": 0,
+          "missing": 0
+        }
+      }
+    },
+    {
+      "name": "proj-overview",
+      "folder": "overview",
+      "category": "14-本机项目",
+      "dir": "14-本机项目/overview",
+      "scores": {
+        "discoverability": 100,
+        "documentation": 85,
+        "executability": 80,
+        "maintainability": 60,
+        "uniqueness": 94.92063492063492
+      },
+      "total": 85.2,
+      "grade": "A",
+      "evidence": {
+        "discoverability": [
+          "描述 146 字符，40/40 分",
+          "描述有触发语，20/20 分",
+          "frontmatter 有 when-not-to-use，20/20 分",
+          "名称与目录匹配，10/10 分",
+          "分类有效，10/10 分"
+        ],
+        "documentation": [
+          "frontmatter 含 name 和 description，20/20 分",
+          "有一级标题，10/10 分",
+          "正文有 9 个标题，15/15 分",
+          "有代码围栏，15/15 分",
+          "缺少使用章节，0/10 分",
+          "有排除场景，10/10 分",
+          "缺少许可证声明，0/5 分",
+          "正文 3564 字节，15/15 分"
+        ],
+        "executability": [
+          "脚本通过 0、失败 0、跳过 1，45/45 分",
+          "跳过 14-本机项目/overview/SKILL.md（后缀无语法检查器）",
+          "引用存在 0/0，35/35 分",
+          "SKILL.md 第 3 行有本机绝对路径（已隐藏）",
+          "SKILL.md 第 12 行有本机绝对路径（已隐藏）",
+          "SKILL.md 第 70 行有本机绝对路径（已隐藏）",
+          "SKILL.md 第 72 行有本机绝对路径（已隐藏）",
+          "SKILL.md 第 77 行有本机绝对路径（已隐藏）",
+          "SKILL.md 第 80 行有本机绝对路径（已隐藏）",
+          "本机路径卫生，0/20 分"
+        ],
+        "maintainability": [
+          "Git 不可用或无提交记录，维护时效记中性 60 分",
+          "目录 1 个文件"
+        ],
+        "uniqueness": [
+          "描述最大相似度 0.042，对应 05-Windows桌面工具/Tkinter桌面工具成品化"
+        ]
+      },
+      "issues": [
+        "缺少使用章节",
+        "缺少许可证声明",
+        "SKILL.md 含本机绝对路径",
+        "Git 无维护记录",
+        "描述相似度扣分"
+      ],
+      "checks": {
+        "scripts": {
+          "total": 1,
+          "passed": 0,
+          "failed": 0,
+          "skipped": 1
+        },
+        "refs": {
+          "total": 0,
+          "missing": 0
+        }
+      }
+    },
+    {
+      "name": "proj-pbip-forge",
+      "folder": "pbip-forge",
+      "category": "14-本机项目",
+      "dir": "14-本机项目/pbip-forge",
+      "scores": {
+        "discoverability": 80,
+        "documentation": 74,
+        "executability": 80,
+        "maintainability": 60,
+        "uniqueness": 92.03539823008849
+      },
+      "total": 77.6,
+      "grade": "B",
+      "evidence": {
+        "discoverability": [
+          "描述 178 字符，40/40 分",
+          "描述缺少触发语，0/20 分",
+          "frontmatter 有 when-not-to-use，20/20 分",
+          "名称与目录匹配，10/10 分",
+          "分类有效，10/10 分"
+        ],
+        "documentation": [
+          "frontmatter 含 name 和 description，20/20 分",
+          "有一级标题，10/10 分",
+          "正文有 5 个标题，15/15 分",
+          "缺少代码围栏，0/15 分",
+          "有使用章节，10/10 分",
+          "有排除场景，10/10 分",
+          "缺少许可证声明，0/5 分",
+          "正文 1111 字节，9/15 分"
+        ],
+        "executability": [
+          "脚本通过 0、失败 0、跳过 1，45/45 分",
+          "跳过 14-本机项目/pbip-forge/SKILL.md（后缀无语法检查器）",
+          "引用存在 0/0，35/35 分",
+          "SKILL.md 第 3 行有本机绝对路径（已隐藏）",
+          "SKILL.md 第 5 行有本机绝对路径（已隐藏）",
+          "SKILL.md 第 8 行有本机绝对路径（已隐藏）",
+          "SKILL.md 第 30 行有本机绝对路径（已隐藏）",
+          "SKILL.md 第 34 行有本机绝对路径（已隐藏）",
+          "本机路径卫生，0/20 分"
+        ],
+        "maintainability": [
+          "Git 不可用或无提交记录，维护时效记中性 60 分",
+          "目录 1 个文件"
+        ],
+        "uniqueness": [
+          "描述最大相似度 0.066，对应 14-本机项目/dsh-resolve"
+        ]
+      },
+      "issues": [
+        "描述缺少触发语",
+        "缺少代码围栏",
+        "缺少许可证声明",
+        "正文长度扣分",
+        "SKILL.md 含本机绝对路径",
+        "Git 无维护记录",
+        "描述相似度扣分"
+      ],
+      "checks": {
+        "scripts": {
+          "total": 1,
+          "passed": 0,
+          "failed": 0,
+          "skipped": 1
+        },
+        "refs": {
+          "total": 0,
+          "missing": 0
+        }
+      }
+    },
+    {
+      "name": "proj-pdf-fenye",
+      "folder": "pdf-fenye",
+      "category": "14-本机项目",
+      "dir": "14-本机项目/pdf-fenye",
+      "scores": {
+        "discoverability": 80,
+        "documentation": 95,
+        "executability": 80,
+        "maintainability": 60,
+        "uniqueness": 93.24675324675324
+      },
+      "total": 82,
+      "grade": "B",
+      "evidence": {
+        "discoverability": [
+          "描述 168 字符，40/40 分",
+          "描述缺少触发语，0/20 分",
+          "frontmatter 有 when-not-to-use，20/20 分",
+          "名称与目录匹配，10/10 分",
+          "分类有效，10/10 分"
+        ],
+        "documentation": [
+          "frontmatter 含 name 和 description，20/20 分",
+          "有一级标题，10/10 分",
+          "正文有 7 个标题，15/15 分",
+          "有代码围栏，15/15 分",
+          "有使用章节，10/10 分",
+          "有排除场景，10/10 分",
+          "缺少许可证声明，0/5 分",
+          "正文 2793 字节，15/15 分"
+        ],
+        "executability": [
+          "脚本通过 0、失败 0、跳过 1，45/45 分",
+          "跳过 14-本机项目/pdf-fenye/SKILL.md（后缀无语法检查器）",
+          "引用存在 0/0，35/35 分",
+          "SKILL.md 第 3 行有本机绝对路径（已隐藏）",
+          "SKILL.md 第 8 行有本机绝对路径（已隐藏）",
+          "SKILL.md 第 24 行有本机绝对路径（已隐藏）",
+          "SKILL.md 第 24 行有本机绝对路径（已隐藏）",
+          "SKILL.md 第 25 行有本机绝对路径（已隐藏）",
+          "SKILL.md 第 31 行有本机绝对路径（已隐藏）",
+          "SKILL.md 第 31 行有本机绝对路径（已隐藏）",
+          "SKILL.md 第 31 行有本机绝对路径（已隐藏）",
+          "SKILL.md 第 34 行有本机绝对路径（已隐藏）",
+          "SKILL.md 第 38 行有本机绝对路径（已隐藏）",
+          "SKILL.md 第 39 行有本机绝对路径（已隐藏）",
+          "SKILL.md 第 42 行有本机绝对路径（已隐藏）",
+          "SKILL.md 第 61 行有本机绝对路径（已隐藏）",
+          "本机路径卫生，0/20 分"
+        ],
+        "maintainability": [
+          "Git 不可用或无提交记录，维护时效记中性 60 分",
+          "目录 1 个文件"
+        ],
+        "uniqueness": [
+          "描述最大相似度 0.056，对应 14-本机项目/audit-recon"
+        ]
+      },
+      "issues": [
+        "描述缺少触发语",
+        "缺少许可证声明",
+        "SKILL.md 含本机绝对路径",
+        "Git 无维护记录",
+        "描述相似度扣分"
+      ],
+      "checks": {
+        "scripts": {
+          "total": 1,
+          "passed": 0,
+          "failed": 0,
+          "skipped": 1
+        },
+        "refs": {
+          "total": 0,
+          "missing": 0
+        }
+      }
+    },
+    {
+      "name": "proj-project-archive",
+      "folder": "project-archive",
+      "category": "14-本机项目",
+      "dir": "14-本机项目/project-archive",
+      "scores": {
+        "discoverability": 65,
+        "documentation": 70,
+        "executability": 80,
+        "maintainability": 60,
+        "uniqueness": 92.13793103448276
+      },
+      "total": 73.1,
+      "grade": "B",
+      "evidence": {
+        "discoverability": [
+          "描述 230 字符，40/40 分",
+          "描述缺少触发语，0/20 分",
+          "frontmatter 有 when-not-to-use，20/20 分",
+          "名称与目录匹配，10/10 分",
+          "分类有效，10/10 分",
+          "描述含 1 处本机绝对路径（已隐藏），扣 15 分"
+        ],
+        "documentation": [
+          "frontmatter 含 name 和 description，20/20 分",
+          "有一级标题，10/10 分",
+          "正文有 5 个标题，15/15 分",
+          "缺少代码围栏，0/15 分",
+          "缺少使用章节，0/10 分",
+          "有排除场景，10/10 分",
+          "缺少许可证声明，0/5 分",
+          "正文 2199 字节，15/15 分"
+        ],
+        "executability": [
+          "脚本通过 0、失败 0、跳过 1，45/45 分",
+          "跳过 14-本机项目/project-archive/SKILL.md（后缀无语法检查器）",
+          "引用存在 0/0，35/35 分",
+          "SKILL.md 第 3 行有本机绝对路径（已隐藏）",
+          "SKILL.md 第 4 行有本机绝对路径（已隐藏）",
+          "SKILL.md 第 8 行有本机绝对路径（已隐藏）",
+          "SKILL.md 第 16 行有本机绝对路径（已隐藏）",
+          "SKILL.md 第 17 行有本机绝对路径（已隐藏）",
+          "SKILL.md 第 34 行有本机绝对路径（已隐藏）",
+          "SKILL.md 第 34 行有本机绝对路径（已隐藏）",
+          "SKILL.md 第 35 行有本机绝对路径（已隐藏）",
+          "SKILL.md 第 39 行有本机绝对路径（已隐藏）",
+          "SKILL.md 第 39 行有本机绝对路径（已隐藏）",
+          "本机路径卫生，0/20 分"
+        ],
+        "maintainability": [
+          "Git 不可用或无提交记录，维护时效记中性 60 分",
+          "目录 1 个文件"
+        ],
+        "uniqueness": [
+          "描述最大相似度 0.066，对应 14-本机项目/pbip-forge"
+        ]
+      },
+      "issues": [
+        "描述缺少触发语",
+        "描述含本机绝对路径",
+        "缺少代码围栏",
+        "缺少使用章节",
+        "缺少许可证声明",
+        "SKILL.md 含本机绝对路径",
+        "Git 无维护记录",
+        "描述相似度扣分"
+      ],
+      "checks": {
+        "scripts": {
+          "total": 1,
+          "passed": 0,
+          "failed": 0,
+          "skipped": 1
+        },
+        "refs": {
+          "total": 0,
+          "missing": 0
+        }
+      }
+    },
+    {
+      "name": "proj-psych-c-quiz",
+      "folder": "psych-c-quiz",
+      "category": "14-本机项目",
+      "dir": "14-本机项目/psych-c-quiz",
+      "scores": {
+        "discoverability": 80,
+        "documentation": 64,
+        "executability": 80,
+        "maintainability": 60,
+        "uniqueness": 94.21052631578948
+      },
+      "total": 75.9,
+      "grade": "B",
+      "evidence": {
+        "discoverability": [
+          "描述 136 字符，40/40 分",
+          "描述缺少触发语，0/20 分",
+          "frontmatter 有 when-not-to-use，20/20 分",
+          "名称与目录匹配，10/10 分",
+          "分类有效，10/10 分"
+        ],
+        "documentation": [
+          "frontmatter 含 name 和 description，20/20 分",
+          "有一级标题，10/10 分",
+          "正文有 5 个标题，15/15 分",
+          "缺少代码围栏，0/15 分",
+          "缺少使用章节，0/10 分",
+          "有排除场景，10/10 分",
+          "缺少许可证声明，0/5 分",
+          "正文 1343 字节，9/15 分"
+        ],
+        "executability": [
+          "脚本通过 0、失败 0、跳过 1，45/45 分",
+          "跳过 14-本机项目/psych-c-quiz/SKILL.md（后缀无语法检查器）",
+          "引用存在 0/0，35/35 分",
+          "SKILL.md 第 3 行有本机绝对路径（已隐藏）",
+          "SKILL.md 第 8 行有本机绝对路径（已隐藏）",
+          "SKILL.md 第 34 行有本机绝对路径（已隐藏）",
+          "本机路径卫生，0/20 分"
+        ],
+        "maintainability": [
+          "Git 不可用或无提交记录，维护时效记中性 60 分",
+          "目录 1 个文件"
+        ],
+        "uniqueness": [
+          "描述最大相似度 0.048，对应 14-本机项目/miniapps"
+        ]
+      },
+      "issues": [
+        "描述缺少触发语",
+        "缺少代码围栏",
+        "缺少使用章节",
+        "缺少许可证声明",
+        "正文长度扣分",
+        "SKILL.md 含本机绝对路径",
+        "Git 无维护记录",
+        "描述相似度扣分"
+      ],
+      "checks": {
+        "scripts": {
+          "total": 1,
+          "passed": 0,
+          "failed": 0,
+          "skipped": 1
+        },
+        "refs": {
+          "total": 0,
+          "missing": 0
+        }
+      }
+    },
+    {
+      "name": "proj-skill-hub",
+      "folder": "skill-hub",
+      "category": "14-本机项目",
+      "dir": "14-本机项目/skill-hub",
+      "scores": {
+        "discoverability": 65,
+        "documentation": 85,
+        "executability": 80,
+        "maintainability": 60,
+        "uniqueness": 93.81443298969072
+      },
+      "total": 76.3,
+      "grade": "B",
+      "evidence": {
+        "discoverability": [
+          "描述 212 字符，40/40 分",
+          "描述缺少触发语，0/20 分",
+          "frontmatter 有 when-not-to-use，20/20 分",
+          "名称与目录匹配，10/10 分",
+          "分类有效，10/10 分",
+          "描述含 1 处本机绝对路径（已隐藏），扣 15 分"
+        ],
+        "documentation": [
+          "frontmatter 含 name 和 description，20/20 分",
+          "有一级标题，10/10 分",
+          "正文有 6 个标题，15/15 分",
+          "有代码围栏，15/15 分",
+          "缺少使用章节，0/10 分",
+          "有排除场景，10/10 分",
+          "缺少许可证声明，0/5 分",
+          "正文 2685 字节，15/15 分"
+        ],
+        "executability": [
+          "脚本通过 0、失败 0、跳过 1，45/45 分",
+          "跳过 14-本机项目/skill-hub/SKILL.md（后缀无语法检查器）",
+          "引用存在 0/0，35/35 分",
+          "SKILL.md 第 3 行有本机绝对路径（已隐藏）",
+          "SKILL.md 第 4 行有本机绝对路径（已隐藏）",
+          "SKILL.md 第 16 行有本机绝对路径（已隐藏）",
+          "SKILL.md 第 17 行有本机绝对路径（已隐藏）",
+          "SKILL.md 第 18 行有本机绝对路径（已隐藏）",
+          "SKILL.md 第 18 行有本机绝对路径（已隐藏）",
+          "SKILL.md 第 18 行有本机绝对路径（已隐藏）",
+          "SKILL.md 第 19 行有本机绝对路径（已隐藏）",
+          "SKILL.md 第 20 行有本机绝对路径（已隐藏）",
+          "SKILL.md 第 21 行有本机绝对路径（已隐藏）",
+          "SKILL.md 第 21 行有本机绝对路径（已隐藏）",
+          "SKILL.md 第 27 行有本机绝对路径（已隐藏）",
+          "SKILL.md 第 28 行有本机绝对路径（已隐藏）",
+          "SKILL.md 第 29 行有本机绝对路径（已隐藏）",
+          "SKILL.md 第 30 行有本机绝对路径（已隐藏）",
+          "SKILL.md 第 31 行有本机绝对路径（已隐藏）",
+          "SKILL.md 第 32 行有本机绝对路径（已隐藏）",
+          "SKILL.md 第 39 行有本机绝对路径（已隐藏）",
+          "SKILL.md 第 52 行有本机绝对路径（已隐藏）",
+          "SKILL.md 第 52 行有本机绝对路径（已隐藏）",
+          "SKILL.md 第 52 行有本机绝对路径（已隐藏）",
+          "本机路径卫生，0/20 分"
+        ],
+        "maintainability": [
+          "Git 不可用或无提交记录，维护时效记中性 60 分",
+          "目录 1 个文件"
+        ],
+        "uniqueness": [
+          "描述最大相似度 0.052，对应 14-本机项目/dsh-plugins"
+        ]
+      },
+      "issues": [
+        "描述缺少触发语",
+        "描述含本机绝对路径",
+        "缺少使用章节",
+        "缺少许可证声明",
+        "SKILL.md 含本机绝对路径",
+        "Git 无维护记录",
+        "描述相似度扣分"
+      ],
+      "checks": {
+        "scripts": {
+          "total": 1,
+          "passed": 0,
+          "failed": 0,
+          "skipped": 1
+        },
+        "refs": {
+          "total": 0,
+          "missing": 0
+        }
+      }
+    },
+    {
+      "name": "proj-win-cache-relocator",
+      "folder": "win-cache-relocator",
+      "category": "14-本机项目",
+      "dir": "14-本机项目/win-cache-relocator",
+      "scores": {
+        "discoverability": 80,
+        "documentation": 89,
+        "executability": 80,
+        "maintainability": 60,
+        "uniqueness": 96.69291338582677
+      },
+      "total": 81.3,
+      "grade": "B",
+      "evidence": {
+        "discoverability": [
+          "描述 147 字符，40/40 分",
+          "描述缺少触发语，0/20 分",
+          "frontmatter 有 when-not-to-use，20/20 分",
+          "名称与目录匹配，10/10 分",
+          "分类有效，10/10 分"
+        ],
+        "documentation": [
+          "frontmatter 含 name 和 description，20/20 分",
+          "有一级标题，10/10 分",
+          "正文有 5 个标题，15/15 分",
+          "有代码围栏，15/15 分",
+          "有使用章节，10/10 分",
+          "有排除场景，10/10 分",
+          "缺少许可证声明，0/5 分",
+          "正文 1178 字节，9/15 分"
+        ],
+        "executability": [
+          "脚本通过 0、失败 0、跳过 1，45/45 分",
+          "跳过 14-本机项目/win-cache-relocator/SKILL.md（后缀无语法检查器）",
+          "引用存在 0/0，35/35 分",
+          "SKILL.md 第 3 行有本机绝对路径（已隐藏）",
+          "SKILL.md 第 8 行有本机绝对路径（已隐藏）",
+          "SKILL.md 第 15 行有本机绝对路径（已隐藏）",
+          "SKILL.md 第 17 行有本机绝对路径（已隐藏）",
+          "SKILL.md 第 36 行有本机绝对路径（已隐藏）",
+          "本机路径卫生，0/20 分"
+        ],
+        "maintainability": [
+          "Git 不可用或无提交记录，维护时效记中性 60 分",
+          "目录 1 个文件"
+        ],
+        "uniqueness": [
+          "描述最大相似度 0.028，对应 14-本机项目/dsh-repo-audit"
+        ]
+      },
+      "issues": [
+        "描述缺少触发语",
+        "缺少许可证声明",
+        "正文长度扣分",
+        "SKILL.md 含本机绝对路径",
+        "Git 无维护记录",
+        "描述相似度扣分"
+      ],
+      "checks": {
+        "scripts": {
+          "total": 1,
+          "passed": 0,
+          "failed": 0,
+          "skipped": 1
+        },
+        "refs": {
+          "total": 0,
+          "missing": 0
+        }
+      }
+    },
+    {
+      "name": "proj-zjgsu-campus",
+      "folder": "zjgsu-campus",
+      "category": "14-本机项目",
+      "dir": "14-本机项目/zjgsu-campus",
+      "scores": {
+        "discoverability": 80,
+        "documentation": 70,
+        "executability": 45,
+        "maintainability": 60,
+        "uniqueness": 97.07317073170732
+      },
+      "total": 68.8,
+      "grade": "C",
+      "evidence": {
+        "discoverability": [
+          "描述 160 字符，40/40 分",
+          "描述缺少触发语，0/20 分",
+          "frontmatter 有 when-not-to-use，20/20 分",
+          "名称与目录匹配，10/10 分",
+          "分类有效，10/10 分"
+        ],
+        "documentation": [
+          "frontmatter 含 name 和 description，20/20 分",
+          "有一级标题，10/10 分",
+          "正文有 6 个标题，15/15 分",
+          "缺少代码围栏，0/15 分",
+          "缺少使用章节，0/10 分",
+          "有排除场景，10/10 分",
+          "缺少许可证声明，0/5 分",
+          "正文 1962 字节，15/15 分"
+        ],
+        "executability": [
+          "脚本通过 0、失败 0、跳过 1，45/45 分",
+          "跳过 14-本机项目/zjgsu-campus/SKILL.md（后缀无语法检查器）",
+          "引用存在 0/1，0/35 分",
+          "缺失引用 14-本机项目/zjgsu-campus/scripts/check-all.cjs",
+          "SKILL.md 第 3 行有本机绝对路径（已隐藏）",
+          "SKILL.md 第 8 行有本机绝对路径（已隐藏）",
+          "SKILL.md 第 14 行有本机绝对路径（已隐藏）",
+          "SKILL.md 第 16 行有本机绝对路径（已隐藏）",
+          "SKILL.md 第 20 行有本机绝对路径（已隐藏）",
+          "SKILL.md 第 21 行有本机绝对路径（已隐藏）",
+          "SKILL.md 第 36 行有本机绝对路径（已隐藏）",
+          "SKILL.md 第 36 行有本机绝对路径（已隐藏）",
+          "SKILL.md 第 36 行有本机绝对路径（已隐藏）",
+          "本机路径卫生，0/20 分"
+        ],
+        "maintainability": [
+          "Git 不可用或无提交记录，维护时效记中性 60 分",
+          "目录 1 个文件"
+        ],
+        "uniqueness": [
+          "描述最大相似度 0.024，对应 14-本机项目/miniapps"
+        ]
+      },
+      "issues": [
+        "描述缺少触发语",
+        "缺少代码围栏",
+        "缺少使用章节",
+        "缺少许可证声明",
+        "缺失引用",
+        "SKILL.md 含本机绝对路径",
+        "Git 无维护记录",
+        "描述相似度扣分"
+      ],
+      "checks": {
+        "scripts": {
+          "total": 1,
+          "passed": 0,
+          "failed": 0,
+          "skipped": 1
+        },
+        "refs": {
+          "total": 1,
+          "missing": 1
+        }
+      }
     }
   ],
   "trials": {
@@ -16120,297 +17919,5 @@
       "invalid": 0.1111111111111111,
       "avgLatencyMs": 17534
     }
-  },
-  "compare": {
-    "average": {
-      "before": 89.7,
-      "after": 89.7,
-      "delta": 0
-    },
-    "grades": [
-      {
-        "grade": "A",
-        "before": 150,
-        "after": 150,
-        "delta": 0
-      },
-      {
-        "grade": "B",
-        "before": 29,
-        "after": 29,
-        "delta": 0
-      },
-      {
-        "grade": "C",
-        "before": 0,
-        "after": 0,
-        "delta": 0
-      },
-      {
-        "grade": "D",
-        "before": 0,
-        "after": 0,
-        "delta": 0
-      }
-    ],
-    "categories": [
-      {
-        "category": "00-通用技能",
-        "before": 90.5,
-        "after": 90.5,
-        "delta": 0
-      },
-      {
-        "category": "01-图片与游戏素材",
-        "before": 89.6,
-        "after": 89.6,
-        "delta": 0
-      },
-      {
-        "category": "02-微信小程序",
-        "before": 90.6,
-        "after": 90.6,
-        "delta": 0
-      },
-      {
-        "category": "03-桌面应用与桌宠",
-        "before": 92.6,
-        "after": 92.6,
-        "delta": 0
-      },
-      {
-        "category": "04-本地网页工具交付",
-        "before": 86.2,
-        "after": 86.2,
-        "delta": 0
-      },
-      {
-        "category": "05-Windows桌面工具",
-        "before": 87.4,
-        "after": 87.4,
-        "delta": 0
-      },
-      {
-        "category": "06-翻译与双语文档",
-        "before": 89.4,
-        "after": 89.4,
-        "delta": 0
-      },
-      {
-        "category": "07-游戏开发",
-        "before": 87.2,
-        "after": 87.2,
-        "delta": 0
-      },
-      {
-        "category": "08-办公文档",
-        "before": 90.7,
-        "after": 90.7,
-        "delta": 0
-      },
-      {
-        "category": "09-设计与创意",
-        "before": 88.1,
-        "after": 88.2,
-        "delta": 0.1
-      },
-      {
-        "category": "10-网站与部署",
-        "before": 90.1,
-        "after": 90.1,
-        "delta": 0
-      },
-      {
-        "category": "11-开发辅助",
-        "before": 89.4,
-        "after": 90.1,
-        "delta": 0.7
-      },
-      {
-        "category": "12-平台集成",
-        "before": 87.8,
-        "after": 87.8,
-        "delta": 0
-      },
-      {
-        "category": "13-外部开源资源",
-        "before": 93.3,
-        "after": 93.3,
-        "delta": 0
-      }
-    ],
-    "top": {
-      "count": 20,
-      "entered": [
-        {
-          "name": "ai-native-dev-habits",
-          "dir": "11-开发辅助/AI原生开发习惯",
-          "before": null,
-          "after": 3,
-          "delta": null
-        }
-      ],
-      "left": [
-        {
-          "name": "receiving-code-review",
-          "dir": "00-通用技能/Superpowers 开发流程/skills/receiving-code-review",
-          "before": 20,
-          "after": null,
-          "delta": null
-        }
-      ],
-      "retained": [
-        {
-          "name": "electron-web-preview-qa",
-          "dir": "03-桌面应用与桌宠/Electron网页预览截图质检",
-          "before": 1,
-          "after": 1,
-          "delta": 0
-        },
-        {
-          "name": "plain-language",
-          "dir": "08-办公文档/plain-language",
-          "before": 2,
-          "after": 2,
-          "delta": 0
-        },
-        {
-          "name": "html-review",
-          "dir": "08-办公文档/Word文档生成与排版/skills/html-review",
-          "before": 3,
-          "after": 4,
-          "delta": 1
-        },
-        {
-          "name": "ppt-master",
-          "dir": "08-办公文档/PPT原生生成与改稿",
-          "before": 4,
-          "after": 5,
-          "delta": 1
-        },
-        {
-          "name": "cover-mv-subtitles",
-          "dir": "09-设计与创意/cover-mv-subtitles",
-          "before": 5,
-          "after": 6,
-          "delta": 1
-        },
-        {
-          "name": "skill-router",
-          "dir": "00-通用技能/按任务选择技能",
-          "before": 6,
-          "after": 7,
-          "delta": 1
-        },
-        {
-          "name": "round-based-hardening",
-          "dir": "00-通用技能/逐轮加固流水线",
-          "before": 7,
-          "after": 8,
-          "delta": 1
-        },
-        {
-          "name": "doc-typeset",
-          "dir": "08-办公文档/Word文档生成与排版/skills/doc-typeset",
-          "before": 8,
-          "after": 9,
-          "delta": 1
-        },
-        {
-          "name": "frontend-craft",
-          "dir": "09-设计与创意/前端视觉打磨",
-          "before": 9,
-          "after": 10,
-          "delta": 1
-        },
-        {
-          "name": "academic-paper-expert",
-          "dir": "08-办公文档/Word文档生成与排版/experts/academic-paper-expert",
-          "before": 10,
-          "after": 11,
-          "delta": 1
-        },
-        {
-          "name": "poetry-prose-expert",
-          "dir": "08-办公文档/Word文档生成与排版/experts/poetry-prose-expert",
-          "before": 11,
-          "after": 12,
-          "delta": 1
-        },
-        {
-          "name": "science-writing-expert",
-          "dir": "08-办公文档/Word文档生成与排版/experts/science-writing-expert",
-          "before": 12,
-          "after": 13,
-          "delta": 1
-        },
-        {
-          "name": "work-report-expert",
-          "dir": "08-办公文档/Word文档生成与排版/experts/work-report-expert",
-          "before": 13,
-          "after": 14,
-          "delta": 1
-        },
-        {
-          "name": "format-extract",
-          "dir": "08-办公文档/Word文档生成与排版/skills/format-extract",
-          "before": 14,
-          "after": 15,
-          "delta": 1
-        },
-        {
-          "name": "repo-publish",
-          "dir": "11-开发辅助/GitHub发布前审计",
-          "before": 15,
-          "after": 16,
-          "delta": 1
-        },
-        {
-          "name": "qmind",
-          "dir": "12-平台集成/QMind知识库检索",
-          "before": 16,
-          "after": 17,
-          "delta": 1
-        },
-        {
-          "name": "workbuddy-token-usage",
-          "dir": "12-平台集成/WorkBuddy Token用量统计",
-          "before": 17,
-          "after": 18,
-          "delta": 1
-        },
-        {
-          "name": "change-impact-verification",
-          "dir": "00-通用技能/增量验证",
-          "before": 18,
-          "after": 19,
-          "delta": 1
-        },
-        {
-          "name": "js-module-split-verification",
-          "dir": "00-通用技能/JS单文件拆模块验证",
-          "before": 19,
-          "after": 20,
-          "delta": 1
-        }
-      ]
-    },
-    "risers": [
-      {
-        "name": "ai-native-dev-habits",
-        "dir": "11-开发辅助/AI原生开发习惯",
-        "before": 91.5,
-        "after": 97.5,
-        "delta": 6
-      },
-      {
-        "name": "video-shotcraft",
-        "dir": "09-设计与创意/video-shotcraft",
-        "before": 79.5,
-        "after": 82.5,
-        "delta": 3
-      }
-    ],
-    "fallers": []
   }
 }
