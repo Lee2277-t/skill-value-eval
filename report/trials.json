@@ -1,249 +1,353 @@
 {
-  "schema": "skill-value-trials-1",
+  "schema": "skill-value-trials-2",
   "tool": "skill-value-eval",
-  "version": "1.0.0",
-  "generatedAt": "2026-12-08T18:46:55.337Z",
+  "version": "1.1.0",
+  "generatedAt": "2026-12-09T04:41:27.144Z",
   "date": "2026-12-09",
   "model": "opencode-go/deepseek-v4.1-flash",
   "seed": 1,
   "sample": 18,
-  "agentCmd": "[本机路径已隐藏]",
+  "mode": "catalog",
+  "candidates": 179,
+  "byCategory": [
+    {
+      "category": "00-通用技能",
+      "count": 2,
+      "hit1": 0.5,
+      "invalid": 0
+    },
+    {
+      "category": "01-图片与游戏素材",
+      "count": 1,
+      "hit1": 1,
+      "invalid": 0
+    },
+    {
+      "category": "02-微信小程序",
+      "count": 1,
+      "hit1": 1,
+      "invalid": 0
+    },
+    {
+      "category": "03-桌面应用与桌宠",
+      "count": 1,
+      "hit1": 1,
+      "invalid": 0
+    },
+    {
+      "category": "04-本地网页工具交付",
+      "count": 1,
+      "hit1": 1,
+      "invalid": 0
+    },
+    {
+      "category": "05-Windows桌面工具",
+      "count": 1,
+      "hit1": 1,
+      "invalid": 0
+    },
+    {
+      "category": "06-翻译与双语文档",
+      "count": 1,
+      "hit1": 1,
+      "invalid": 0
+    },
+    {
+      "category": "07-游戏开发",
+      "count": 1,
+      "hit1": 1,
+      "invalid": 0
+    },
+    {
+      "category": "08-办公文档",
+      "count": 3,
+      "hit1": 1,
+      "invalid": 0
+    },
+    {
+      "category": "09-设计与创意",
+      "count": 1,
+      "hit1": 1,
+      "invalid": 0
+    },
+    {
+      "category": "10-网站与部署",
+      "count": 2,
+      "hit1": 1,
+      "invalid": 0
+    },
+    {
+      "category": "11-开发辅助",
+      "count": 1,
+      "hit1": 1,
+      "invalid": 0
+    },
+    {
+      "category": "12-平台集成",
+      "count": 1,
+      "hit1": 1,
+      "invalid": 0
+    },
+    {
+      "category": "13-外部开源资源",
+      "count": 1,
+      "hit1": 1,
+      "invalid": 0
+    }
+  ],
+  "agentCmd": "\"[本机路径已隐藏]\" run --auto --format json -m opencode-go/deepseek-v4.1-flash --file \"{promptFile}\" \"{message}\"",
   "trials": [
     {
       "skill": "tidy",
-      "paraphrase": "项目越做越大以后，agent 老是改一个地方忘另一个地方。帮我把散落的规矩都归拢到一处，把没用的代码和啰嗦注释清掉，再想办法让它以后别继续膨胀。",
+      "category": "11-开发辅助",
+      "paraphrase": "项目越做越乱，AGENTS.md 和规则文件一堆重复，agent 老是改东忘西，帮我做次大扫除。",
       "picks": [
         "tidy",
         "ai-native-dev-habits",
-        "karpathy-guidelines"
+        "skill-router"
       ],
-      "hit1": true,
       "hit3": true,
+      "hit1": true,
       "invalid": false,
-      "latencyMs": 14499
+      "latencyMs": 38086
     },
     {
       "skill": "wecom-unified",
-      "paraphrase": "帮我在企业微信里查一下张伟的联系方式，再看看他上周共享的那份在线表格的最新数据",
+      "category": "12-平台集成",
+      "paraphrase": "帮我在企微里翻一下张伟上周发的那份在线表格，看看这周的填写情况，整理成几句说明再发回给他。",
       "picks": [
         "wecom-unified"
       ],
-      "hit1": true,
       "hit3": true,
+      "hit1": true,
       "invalid": false,
-      "latencyMs": 20912
+      "latencyMs": 29508
     },
     {
       "skill": "companion-memory-perception",
-      "paraphrase": "我在做桌宠的长期陪伴功能，想评估冷热记忆加看屏幕陪我看的方案能不能接进现在的插件，再确认音乐情绪分析和乐器识别到底能做到什么程度。",
+      "category": "03-桌面应用与桌宠",
+      "paraphrase": "我想给桌宠加个记性：常用的记牢、久远的冷存，听歌时能判断情绪和乐器，还能陪我一起看屏幕上的内容，帮我理一下这套技术方案怎么选。",
       "picks": [
         "companion-memory-perception",
         "memory-systems",
         "architect"
       ],
-      "hit1": true,
       "hit3": true,
+      "hit1": true,
       "invalid": false,
-      "latencyMs": 17942
+      "latencyMs": 16089
     },
     {
       "skill": "ai-image-watermark-removal",
-      "paraphrase": "扫描的合同每页都有半透明“样本”字样，帮我清理干净，别把红色印章和纸张纹路弄糊，处理前后各出一版给我对比。",
+      "category": "01-图片与游戏素材",
+      "paraphrase": "我有一张扫描的老照片，角落里有网站水印，帮我处理掉，但别把人物和纸张纹理弄糊了。",
       "picks": [
         "ai-image-watermark-removal",
         "imagegen",
-        "pdf"
+        "assetelier"
       ],
-      "hit1": true,
       "hit3": true,
+      "hit1": true,
       "invalid": false,
-      "latencyMs": 18569
+      "latencyMs": 25639
     },
     {
       "skill": "gamestudio",
-      "paraphrase": "帮我用 Godot 从零做一个塔防小游戏：先完成可玩的原型，再调整平衡、补上 UI、音效和存档，最后整理发布前的检查清单。",
+      "category": "07-游戏开发",
+      "paraphrase": "帮我用 Godot 做一个能玩的小游戏原型：先定玩法和关卡，再把战斗、存档、UI 和数值平衡做出来，最后自测性能和手感再打包发布。",
       "picks": [
         "gamestudio",
         "superpowers-开发流程",
-        "verification-before-completion"
+        "writing-plans"
       ],
-      "hit1": true,
       "hit3": true,
+      "hit1": true,
       "invalid": false,
-      "latencyMs": 14590
+      "latencyMs": 22269
     },
     {
       "skill": "external-project-toolkit",
-      "paraphrase": "我最近在做个本地小工具，想从收藏的开源资源里挑一套合适的工程流程和界面设计做法，还想看看浏览器验收和自动化这块该怎么落地，麻烦帮我按工具类型筛一下。",
+      "category": "13-外部开源资源",
+      "paraphrase": "我准备做个本地小工具，帮我从收藏的开源资源里挑合适的工程流程、界面和浏览器验收方案",
       "picks": [
-        "external-project-toolkit",
-        "agent-browser",
-        "frontend-craft"
+        "external-project-toolkit"
       ],
-      "hit1": true,
       "hit3": true,
+      "hit1": true,
       "invalid": false,
-      "latencyMs": 23598
+      "latencyMs": 33491
     },
     {
       "skill": "windows-tkinter-desktop-tool",
-      "paraphrase": "帮我把这个 tkinter 小工具打磨到能直接发出去：高分屏下字和控件都糊成一团，还想支持把文件拖进来，另外启动时界面别像卡死一样没反应",
+      "category": "05-Windows桌面工具",
+      "paraphrase": "帮我把这个 tkinter 工具收个尾：高分屏别发虚，后台任务更新界面别卡死，拖放做成可选，启动时给点反馈，界面和打包方式保持不变。",
       "picks": [
         "windows-tkinter-desktop-tool",
         "tkinter-gui-headless-e2e-qa",
-        "verification-before-completion"
+        "change-impact-verification"
       ],
-      "hit1": true,
       "hit3": true,
+      "hit1": true,
       "invalid": false,
-      "latencyMs": 26319
+      "latencyMs": 26835
     },
     {
       "skill": "offline-single-file-benchmark-loop",
-      "paraphrase": "我想做一个双击就能打开的离线单文件网页工具，功能要追平几款商业软件，每个数字都得可复现，能不能按对标差距一轮轮做到交付？",
+      "category": "04-本地网页工具交付",
+      "paraphrase": "帮我用对标思路做一个双击即开的离线单文件网页工具，功能要追平商业工具，每一轮改进的数字都得能复现，先定对标对象和验收标准。",
       "picks": [
         "offline-single-file-benchmark-loop",
         "offline-web-tool-fixture-regression",
         "win-offline-web-tool-regression-package"
       ],
-      "hit1": true,
       "hit3": true,
+      "hit1": true,
       "invalid": false,
-      "latencyMs": 23119
+      "latencyMs": 18301
     },
     {
       "skill": "wechat-miniprogram-privacy-audit",
-      "paraphrase": "提审前帮我扫一遍小程序的代码，把可能涉及隐私的接口、组件和声明找出来，按文件位置整理成一份清单，我好逐条核对。",
+      "category": "02-微信小程序",
+      "paraphrase": "小程序马上要提审了，帮我把项目里可能涉及隐私的接口、组件和声明扫一遍，列成清单并标明代码位置，方便我逐条核对。",
       "picks": [
         "wechat-miniprogram-privacy-audit",
         "wechat-miniapp-engineering-skill",
         "security-audit"
       ],
-      "hit1": true,
       "hit3": true,
+      "hit1": true,
       "invalid": false,
-      "latencyMs": 19534
+      "latencyMs": 18435
     },
     {
       "skill": "miora-creative-core",
-      "paraphrase": "帮我用 Miora 做一段产品短视频，先告诉我有哪些参数能调、预算大概多少，做好后把成片交付给我。",
+      "category": "09-设计与创意",
+      "paraphrase": "用 Miora 生成一张产品主图：先告诉我可选参数和大概的费用区间，等我确认后再生成，并把成品链接发给我。",
       "picks": [
         "miora-creative-core",
-        "miora-image-generation",
-        "design-router"
+        "miora-image-generation"
       ],
-      "hit1": true,
       "hit3": true,
+      "hit1": true,
       "invalid": false,
-      "latencyMs": 21508
+      "latencyMs": 20670
     },
     {
       "skill": "seo-geo",
-      "paraphrase": "我们站的文章在 ChatGPT 和 Perplexity 的回答里几乎没被引用过，想请你看看内容结构、实体写法和爬虫抓取上该怎么改，才能更容易被 AI 搜索引用",
+      "category": "10-网站与部署",
+      "paraphrase": "我们网站的文章在 ChatGPT 和 Perplexity 里基本搜不到，想请你看看内容结构和品牌信息要怎么调整，才能更容易被 AI 搜索引用。",
       "picks": [
         "seo-geo",
         "seo-content",
-        "seo-technical"
+        "seo-plan"
       ],
-      "hit1": true,
       "hit3": true,
+      "hit1": true,
       "invalid": false,
-      "latencyMs": 18195
+      "latencyMs": 24562
     },
     {
       "skill": "bilingual-word-pdf-layout",
-      "paraphrase": "我手头有一份扫描版合同和一份文字稿，想做成一页页对齐的中英对照 Word，再导出 PDF，别改坏原件。",
+      "category": "06-翻译与双语文档",
+      "paraphrase": "帮我把这份扫描的中英对照手册做成 Word 再导出 PDF，段落要一一对应，排版别乱，原件保留着，每页都核对一遍。",
       "picks": [
         "bilingual-word-pdf-layout",
         "pdf",
         "html-to-docx"
       ],
-      "hit1": true,
       "hit3": true,
+      "hit1": true,
       "invalid": false,
-      "latencyMs": 22091
+      "latencyMs": 28682
     },
     {
       "skill": "agent-browser",
-      "paraphrase": "帮我用浏览器把公司后台的登录流程完整跑一遍：打开页面、自动填好测试账号表单提交、进入首页后截图保存，顺便确认下有没有报错弹窗。",
+      "category": "00-通用技能",
+      "paraphrase": "帮我写个脚本，自动打开公司后台的登录页，填好账号密码点登录，进去以后把首页截个图存到本地。",
       "picks": [
-        "agent-browser",
-        "qoder-inapp-browser-ui-qa"
+        "agent-browser"
       ],
-      "hit1": true,
       "hit3": true,
+      "hit1": true,
       "invalid": false,
-      "latencyMs": 19276
+      "latencyMs": 26040
     },
     {
       "skill": "plain-language",
-      "paraphrase": "这篇讲大模型注意力机制的文章我看懵了，能用人话给我讲一遍吗？最好说到我上小学的妹妹也能听明白。",
+      "category": "08-办公文档",
+      "paraphrase": "帮我把这篇讲量子纠缠的论文用大白话讲一遍，最好我读完能自己跟朋友复述出来。",
       "picks": [
         "plain-language",
         "plain-language-rewrite",
-        "visualize"
+        "academic-paper-expert"
       ],
-      "hit1": true,
       "hit3": true,
+      "hit1": true,
       "invalid": false,
-      "latencyMs": 22613
+      "latencyMs": 21472
     },
     {
       "skill": "template-creator",
-      "paraphrase": "我有一份上周做的季度汇报幻灯片，想把它整理成一个能反复套用的模板，以后再遇到同类汇报就直接复用，不用每次从头做。",
+      "category": "08-办公文档",
+      "paraphrase": "帮我把这份品牌方案 PPT 整理成一份以后能直接套用的个人模板，下次做同类方案时按它的版式和风格出新内容。",
       "picks": [
         "template-creator",
         "ppt-master",
         "workbuddy-pptx"
       ],
-      "hit1": true,
       "hit3": true,
+      "hit1": true,
       "invalid": false,
-      "latencyMs": 17518
+      "latencyMs": 17551
     },
     {
       "skill": "legal-contract-expert",
-      "paraphrase": "帮我看看这份软件外包合同的违约金条款和知识产权归属有没有坑，甲方一直催着签，帮我挑出高风险的地方。",
+      "category": "08-办公文档",
+      "paraphrase": "帮我看看这份劳务外包协议，重点查违约和争议解决条款有没有坑，缺的必备条款也一并给我列出来。",
       "picks": [
-        "legal-contract-expert"
+        "legal-contract-expert",
+        "general-writer",
+        "plain-language"
       ],
-      "hit1": true,
       "hit3": true,
+      "hit1": true,
       "invalid": false,
-      "latencyMs": 21892
+      "latencyMs": 19952
     },
     {
       "skill": "seo-page",
-      "paraphrase": "这个页面 https://example.com 的 SEO 怎么样？帮我检查标题、结构化数据、图片和加载速度，有问题直接说。",
+      "category": "10-网站与部署",
+      "paraphrase": "帮我把 https://example.com/product/42 这一个页面的 SEO 检查一遍，看看标题、正文和图片有没有问题，哪些地方会拖累排名。",
       "picks": [
         "seo-page",
-        "seo-schema",
+        "seo-content",
         "seo-images"
       ],
-      "hit1": true,
       "hit3": true,
+      "hit1": true,
       "invalid": false,
-      "latencyMs": 24737
+      "latencyMs": 29536
     },
     {
       "skill": "requesting-code-review",
-      "paraphrase": "功能分支要合并进主干前，帮我安排一次代码评审，只提供改动内容，不带上聊天记录。",
+      "category": "00-通用技能",
+      "paraphrase": "这个功能刚写完，帮我派个独立的评审看看这次改动有没有漏掉需求，只给它 diff 和变更说明，不用带我们的聊天记录。",
       "picks": [
-        "requesting-code-review",
         "review-agent",
-        "finishing-a-development-branch"
+        "requesting-code-review",
+        "change-impact-verification"
       ],
-      "hit1": true,
       "hit3": true,
+      "hit1": false,
       "invalid": false,
-      "latencyMs": 19327
+      "latencyMs": 23740
     }
   ],
   "summary": {
     "count": 18,
-    "hit1": 1,
-    "hit3": 1,
+    "hit1": 0.9444444444444444,
     "invalid": 0,
-    "avgLatencyMs": 20347
+    "hit3": 1,
+    "avgLatencyMs": 24492
   }
 }

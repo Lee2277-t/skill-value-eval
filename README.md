@@ -13,13 +13,13 @@
 | 指标 | 结果 |
 | --- | --- |
 | 均分 / 中位数 | **89.7 / 90.0** |
-| 最低 / 最高 | 79.5 / 98.2 |
+| 最低 / 最高 | 79.7 / 98.2 |
 | 等级分布 | A 150 · B 29 · C 0 · D 0 |
-| 语法检查 | 4,213 个脚本中 374 个可检查，全部通过；其余后缀没有检查器，记为跳过 |
-| 引用完整性 | 474 条相对引用中 26 条缺失 |
-| 最常见问题 | 描述相似度扣分 179、缺少使用章节 153、缺少许可证声明 129、SKILL.md 含本机绝对路径 66、描述缺少触发语 64 |
+| 语法检查 | 4,211 个脚本中 374 个可检查，全部通过。其余后缀没有检查器，记为跳过 |
+| 引用完整性 | 473 条相对引用中 26 条缺失 |
+| 最常见问题 | 描述相似度扣分 179、缺少使用章节 153、缺少许可证声明 129、描述缺少触发语 64、名称与目录映射扣分 63 |
 
-Top 5：`electron-web-preview-qa` 98.2、`plain-language` 97.7、`html-review` 96.5、`ppt-master` 96.2、`cover-mv-subtitles` 96.1。Bottom 5：`video-shotcraft` 79.5、`security-audit` 79.7、`interface-review` 80.0、`qoder-helper` 80.1、`workbuddy-pptx` 80.6；扣分点和逐条证据见 `report/report.json`。
+Top 5 依次为 `electron-web-preview-qa` 98.2、`plain-language` 97.7、`ai-native-dev-habits` 97.5、`html-review` 96.5、`ppt-master` 96.2。Bottom 5 依次为 `security-audit` 79.7、`interface-review` 80.0、`qoder-helper` 80.1、`workbuddy-pptx` 80.6、`grill-me` 80.7。扣分点和逐条证据见 `report/report.json`。
 
 分数分布偏高且没有 C/D：这份库的 178/179 个技能近 30 天有提交，frontmatter 和 `when-not-to-use` 覆盖率也很高，绝对分说明「基础面健康」，不说明技能执行质量。真正有区分度的是底线附近那几十个技能的扣分原因，以及引用缺失和本机路径这类可以直接修的问题。
 
@@ -32,7 +32,7 @@ node bin/skill-value.mjs eval --root ./skills --index ./index.json --out report 
 node --test
 ```
 
-`--root` 指向技能目录树，`--index` 指向描述该目录树的 JSON 索引（本机技能库用 `D:\技能中心\index.json`）。`--out` 默认为 `report`。省略 `--site` 时只生成 JSON 和 Markdown。加上 `--json` 可同时将报告 JSON 写到标准输出。固定 `--date` 可稳定 Git 时效分。命令成功时退出码为 `0`，参数或路径错误时为 `2`。
+`--root` 指向技能目录树，`--index` 指向描述该目录树的 JSON 索引。`--out` 默认为 `report`。省略 `--site` 时只生成 JSON 和 Markdown。加上 `--json` 可同时将报告 JSON 写到标准输出。固定 `--date` 可稳定 Git 时效分。命令成功时退出码为 `0`，参数或路径错误时为 `2`。
 
 ## 评分和报告
 
@@ -50,21 +50,35 @@ node --test
 - `report/REPORT.md` 是给人看的汇总：等级分布、分类均分、Top/Bottom 20、常见问题统计和试验摘要。逐技能证据只保留在 JSON 里，避免在仓库里重复一份大文件。
 - `docs/index.html` 可直接由浏览器打开，包含分布图、分类榜、技能榜和已合并的召回摘要。CSS 与图形都内置于单个文件，不请求任何外部资源。
 
+`eval --baseline ./previous-report.json` 可以对比两次报告的均分、等级分布、分类分差、Top 20 名次和升降幅最大的技能。JSON、Markdown 和页面均展示对比。基线使用先前生成的 `report.json`，与本次输出放在不同路径。
+
 ## 召回试验
 
-`trials` 使用外部 agent，先生成一句用户请求，再给 agent 完整目录，请它从中选择技能，统计 hit@1 / hit@3。命令模板里 `{promptFile}` 和 `{message}` 会被替换成临时提示文件路径与一句短消息，长目录不必塞进命令行。
+`trials` 使用外部 agent，先根据目标技能生成一句用户请求，再按所选档位召回技能。两档均汇总各分类的样本量、hit@1 和无效率。
+
+- `--mode catalog` 是默认全目录档，使用名称和描述选出最多三个技能，统计 hit@1 和 hit@3。
+- `--mode hard` 从目标和相似干扰项中单选，默认 8 个候选。同分类优先，数量不足时从其他分类补足。`--candidates`（或 `--hard-candidates`）设置包含目标在内的候选数量，每个干扰项的描述相似度保存在明细中。
 
 ```powershell
-node bin/skill-value.mjs trials --root ./skills --index ./index.json --sample 18 --seed 1 --date 2026-12-09 `
-  --agent-cmd 'opencode run --auto --format json -m opencode-go/deepseek-v4.1-flash --file "{promptFile}" "{message}"' `
-  --out report/trials.json
+$agent = 'opencode run --auto --format json -m opencode-go/deepseek-v4.1-flash --file "{promptFile}" "{message}"'
+node bin/skill-value.mjs trials --root ./skills --index ./index.json --mode catalog --sample 18 --seed 1 `
+  --agent-cmd $agent --out report/trials.json --date 2026-12-09
+node bin/skill-value.mjs trials --root ./skills --index ./index.json --mode hard --candidates 8 --sample 18 --seed 1 `
+  --agent-cmd $agent --out report/trials-hard.json --date 2026-12-09
 node bin/skill-value.mjs eval --root ./skills --index ./index.json --trials report/trials.json `
-  --site docs/index.html --date 2026-12-09
+  --trials-hard report/trials-hard.json --site docs/index.html --date 2026-12-09
 ```
 
 本机模型可以通过 `--agent-cmd 'node ./local-agent.mjs "{promptFile}"'` 接入。包装器负责把文件里的提示传给已下载的模型并将回复写到标准输出，详见[试验协议与本机模型示例](docs/trials.md)。
 
-本机实测（2026-12-09，`opencode-go/deepseek-v4.1-flash`，18 个样本、seed 1）：**hit@1 100%、hit@3 100%、无效率 0%**，平均每次 20.3 秒，结果存在 `report/trials.json`。这个结果说明这批技能的「名称 + description」足以把一句真实请求找回来，同时也说明实验存在天花板：18 个样本全部命中时，试验只能验证目录可检索，区分不出技能之间的质量差异。要拉开差距，需要更难的请求（同义改写、跨技能混合任务）或更大的样本，这一点写在[试验协议](docs/trials.md)的局限里。
+2026-12-09 用 `opencode-go/deepseek-v4.1-flash` 和 seed 1 实测，两档使用相同的 18 个目标，各自生成请求。
+
+| 档位 | hit@1 | hit@3 | 无效 | 平均每题耗时 |
+| --- | --- | --- | --- | --- |
+| catalog | 17/18（94.4%） | 18/18（100%） | 0/18 | 24.492 秒 |
+| hard（8 选 1） | 16/18（88.9%） | — | 2/18（11.1%） | 17.534 秒 |
+
+catalog 在通用技能类命中 1/2，有一题把 `review-agent` 排在目标 `requesting-code-review` 之前，前者未进入该题的 hard 候选集。hard 命中最低的是翻译与双语文档（0/1）和办公文档（2/3）。两个未命中都发生在请求生成阶段，输出未通过 20–80 字单行检查。进入 hard 单选阶段的 16 题全部命中，现有样本尚未验证相似候选间的区分度。干扰项 trigram 相似度均值为 0.068，最高 0.308。原始结果见 `report/trials.json` 和 `report/trials-hard.json`。
 
 ## 边界
 

@@ -2,6 +2,7 @@ import assert from 'node:assert/strict';
 import { existsSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { test } from 'node:test';
+import { compareReports } from '../src/compare.mjs';
 import { fixture, write } from './support.mjs';
 
 test('破损的 index JSON 返回参数错误', t => {
@@ -85,7 +86,7 @@ test('报告 schema、权重、分类和技能字段完整，目录统一相对 
   const report = f.evaluate();
   assert.equal(report.schema, 'skill-value-1');
   assert.equal(report.tool, 'skill-value-eval');
-  assert.equal(report.version, '1.0.0');
+  assert.equal(report.version, '1.1.0');
   assert.equal(new Date(report.generatedAt).toISOString(), report.generatedAt);
   assert.equal(report.date, '2026-12-09');
   assert.equal(report.root, '.');
@@ -159,4 +160,91 @@ test('固定 date 两次静态评测的完整报告在 generatedAt 外完全一�
   assert.deepEqual({ ...first, generatedAt: '' }, { ...second, generatedAt: '' });
   assert.deepEqual(first, f.json('one/report.json'));
   assert.deepEqual(second, f.json('two/report.json'));
+});
+
+function snapshot(entries, categories, average) {
+  const skills = entries.map(([dir, name, total, grade]) => ({ dir, name, total, grade, category: dir.split('/')[0] }));
+  return {
+    schema: 'skill-value-1', tool: 'skill-value-eval', version: '1.0.0', date: '2026-12-09', root: '.', skills,
+    counts: { skills: skills.length, categories: categories.length, ...Object.fromEntries(['A', 'B', 'C', 'D']
+      .map(grade => [`grade${grade}`, skills.filter(row => row.grade === grade).length])) },
+    summary: {
+      average,
+      top: [...skills].sort((a, b) => b.total - a.total).map(({ name, total }) => ({ name, total })),
+      categories: categories.map(([category, count, value]) => ({ category, skills: count, average: value })),
+    },
+  };
+}
+
+test('基线对比返回静态均分、各等级和分类差值，缺侧分类给 null', () => {
+  const baseline = snapshot([['A/common', 'common', 84, 'B'], ['C/old', 'old', 76, 'B']], [['A', 1, 84], ['C', 1, 76]], 80);
+  const current = snapshot([['A/common', 'common', 86, 'A'], ['B/new', 'new', 58, 'C']], [['A', 1, 86], ['B', 1, 58]], 72);
+  const compare = compareReports(current, baseline);
+  assert.deepEqual(compare.average, { before: 80, after: 72, delta: -8 });
+  assert.deepEqual(compare.grades, [
+    { grade: 'A', before: 0, after: 1, delta: 1 },
+    { grade: 'B', before: 2, after: 0, delta: -2 },
+    { grade: 'C', before: 0, after: 1, delta: 1 },
+    { grade: 'D', before: 0, after: 0, delta: 0 },
+  ]);
+  assert.deepEqual(compare.categories, [
+    { category: 'A', before: 84, after: 86, delta: 2 },
+    { category: 'B', before: null, after: 58, delta: null },
+    { category: 'C', before: 76, after: null, delta: null },
+  ]);
+});
+
+test('基线 Top N 区分进入、退出与留榜，重名技能按目录配对', () => {
+  const baseline = snapshot([['A/first', 'same', 97, 'A'], ['B/other', 'same', 95, 'A'], ['A/stay', 'stay', 99, 'A']], [['A', 2, 98], ['B', 1, 95]], 97);
+  const current = snapshot([['A/first', 'renamed', 94, 'A'], ['B/other', 'same', 98, 'A'], ['A/stay', 'stay', 99, 'A']], [['A', 2, 96.5], ['B', 1, 98]], 97);
+  const compare = compareReports(current, baseline, 2);
+  assert.equal(compare.top.count, 2);
+  assert.deepEqual(compare.top.entered, [{ name: 'same', dir: 'B/other', before: null, after: 2, delta: null }]);
+  assert.deepEqual(compare.top.left, [{ name: 'same', dir: 'A/first', before: 2, after: null, delta: null }]);
+  assert.deepEqual(compare.top.retained, [{ name: 'stay', dir: 'A/stay', before: 1, after: 1, delta: 0 }]);
+  assert.deepEqual(compare.risers.map(row => [row.name, row.delta]), [['same', 3]]);
+  assert.deepEqual(compare.fallers.map(row => [row.name, row.delta]), [['renamed', -3]]);
+});
+
+test('基线最大分差按方向各取五项，新增与移除技能不参与分差排名', () => {
+  const entries = Array.from({ length: 6 }, (_, i) => [
+    [`A/up${i}`, `up${i}`, 70, 'B'], [`A/down${i}`, `down${i}`, 84, 'B'],
+  ]).flat();
+  const changed = entries.map(([dir, name, total, grade]) => {
+    const amount = Number(name.at(-1)) + 1;
+    return [dir, name, total + (name.startsWith('up') ? amount : -amount), grade];
+  });
+  const baseline = snapshot([...entries, ['A/old', 'old', 0, 'D']], [['A', 13, 71.1]], 71.1);
+  const current = snapshot([...changed, ['A/new', 'new', 100, 'A']], [['A', 13, 78.8]], 78.8);
+  const compare = compareReports(current, baseline);
+  assert.deepEqual(compare.risers.map(row => row.name), ['up5', 'up4', 'up3', 'up2', 'up1']);
+  assert.deepEqual(compare.fallers.map(row => row.name), ['down5', 'down4', 'down3', 'down2', 'down1']);
+});
+
+test('eval --baseline 读取 v1.0 报告并在 JSON、Markdown、HTML 发布对比', t => {
+  const f = fixture(t);
+  const skill = f.add({ name: 'stock-check', category: 'A' });
+  const baseline = { ...f.evaluate(), version: '1.0.0' };
+  write(join(f.cwd, 'previous.json'), JSON.stringify(baseline));
+  write(join(skill.path, 'SKILL.md'), '# 精简后的说明\n');
+  const report = f.evaluate('--baseline', 'previous.json', '--site', 'docs/index.html');
+  assert.equal(report.compare.average.before, baseline.summary.average);
+  assert.equal(report.compare.average.after, report.summary.average);
+  assert.ok(report.compare.average.delta < 0);
+  assert.ok(report.compare.fallers.some(row => row.name === 'stock-check'));
+  assert.deepEqual(f.json('report/report.json').compare, report.compare);
+  const markdown = readFileSync(join(f.cwd, 'report', 'REPORT.md'), 'utf8');
+  const html = readFileSync(join(f.cwd, 'docs', 'index.html'), 'utf8');
+  assert.match(markdown, /^## 基线对比/m);
+  assert.match(html, /<section\b[^>]*>\s*<h2\b[^>]*>基线对比<\/h2>/);
+});
+
+test('eval 拒绝用输出覆盖基线报告，已有文件内容完整', t => {
+  const f = fixture(t);
+  f.add();
+  const baseline = f.evaluate();
+  const result = f.run('eval', '--baseline', 'report/report.json');
+  assert.equal(result.status, 2);
+  assert.match(result.stderr, /基线|覆盖/u);
+  assert.deepEqual(f.json('report/report.json'), baseline);
 });

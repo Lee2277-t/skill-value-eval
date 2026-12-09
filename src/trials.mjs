@@ -1,10 +1,12 @@
 import { spawn } from 'node:child_process';
 import { mkdtempSync, rmSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
-import { readJson } from './load.mjs';
+import { compareText, readJson } from './load.mjs';
 import { redactPaths } from './refs.mjs';
+import { jaccard, trigrams } from './uniq.mjs';
 
 export const defaultAgentCmd = 'opencode run --auto --format json -m opencode-go/deepseek-v4-pro --file "{promptFile}" "{message}"';
+const trialSchema = 'skill-value-trials-2';
 
 function mulberry32(seed) {
   let state = seed >>> 0;
@@ -16,25 +18,47 @@ function mulberry32(seed) {
   };
 }
 
+function shuffle(items, random) {
+  const result = [...items];
+  for (let i = result.length - 1; i > 0; i -= 1) {
+    const j = Math.floor(random() * (i + 1));
+    [result[i], result[j]] = [result[j], result[i]];
+  }
+  return result;
+}
+
 export function sampleSkills(skills, count, seed) {
   const random = mulberry32(seed);
-  const shuffle = items => {
-    const result = [...items];
-    for (let i = result.length - 1; i > 0; i -= 1) {
-      const j = Math.floor(random() * (i + 1));
-      [result[i], result[j]] = [result[j], result[i]];
-    }
-    return result;
-  };
   const groups = new Map();
   for (const skill of skills) {
     if (!groups.has(skill.category)) groups.set(skill.category, []);
     groups.get(skill.category).push(skill);
   }
-  const shuffled = shuffle([...groups.values()]).map(shuffle);
+  const shuffled = shuffle([...groups.values()], random).map(group => shuffle(group, random));
   const first = shuffled.map(group => group[0]);
   const rest = shuffled.flatMap(group => group.slice(1));
-  return [...first, ...shuffle(rest)].slice(0, count);
+  return [...first, ...shuffle(rest, random)].slice(0, count);
+}
+
+const displayDescription = description => description.replace(/\s+/gu, ' ').trim();
+
+export function buildHardCandidates(skills, target, count, seed) {
+  const targetGrams = trigrams(target.description);
+  const ranked = skills.filter(skill => skill.name !== target.name).map(skill => ({ skill,
+    outside: Number(skill.category !== target.category), similarity: jaccard(targetGrams, trigrams(skill.description)) }));
+  // 小分类用其他分类补足，才能和全目录试验保留同一批目标。
+  ranked.sort((left, right) => left.outside - right.outside || right.similarity - left.similarity ||
+    compareText(left.skill.dir ?? left.skill.name, right.skill.dir ?? right.skill.name));
+  const names = new Set([target.name]);
+  const candidates = [{ name: target.name, description: displayDescription(target.description), similarity: null }];
+  for (const { skill, similarity } of ranked) {
+    if (candidates.length >= count) break;
+    // 召回按名称判分，同一个名称只能占一个候选位置。
+    if (names.has(skill.name)) continue;
+    names.add(skill.name);
+    candidates.push({ name: skill.name, description: displayDescription(skill.description), similarity });
+  }
+  return shuffle(candidates, mulberry32(seed));
 }
 
 function agentInvocation(template, promptFile, prompt) {
@@ -154,16 +178,42 @@ function paraphraseFrom(stdout, description) {
   return task;
 }
 
-export async function runTrials(library, { sample, seed, date, agentCmd = defaultAgentCmd, timeout, tempRoot = process.cwd() }) {
+export function scoreHardPick(stdout, targetName, candidates) {
+  const value = parsedOutput(stdout).value;
+  const pick = value?.pick;
+  const valid = typeof pick === 'string' && Object.keys(value).length === 1 && candidates.some(candidate => candidate.name === pick);
+  return { pick: valid ? pick : null, hit1: valid && pick === targetName, invalid: !valid };
+}
+
+const mean = (rows, key) => rows.length ? rows.reduce((sum, row) => sum + Number(row[key]), 0) / rows.length : 0;
+const rates = rows => ({ count: rows.length, hit1: mean(rows, 'hit1'), invalid: mean(rows, 'invalid') });
+
+export function summarizeByCategory(rows) {
+  const groups = new Map();
+  for (const row of rows) {
+    if (!groups.has(row.category)) groups.set(row.category, []);
+    groups.get(row.category).push(row);
+  }
+  return [...groups].sort(([left], [right]) => compareText(left, right))
+    .map(([category, group]) => ({ category, ...rates(group) }));
+}
+
+export async function runTrials(library, { sample = 18, seed = 1, date, mode = 'catalog', candidates = 8,
+  agentCmd = defaultAgentCmd, timeout = 120_000, tempRoot = process.cwd() }) {
+  const hard = mode === 'hard';
   const samples = sampleSkills(library.skills, sample, seed);
   const names = new Set(library.skills.map(skill => skill.name));
-  const catalog = library.skills.map(skill => `${skill.name} — ${skill.description.replace(/\s+/gu, ' ').trim()}`);
+  const catalog = library.skills.map(skill => `${skill.name} — ${displayDescription(skill.description)}`);
   const directory = mkdtempSync(path.join(tempRoot, '.skill-value-trials-'));
   const trials = [];
   try {
     for (const [index, skill] of samples.entries()) {
       const start = performance.now();
-      const row = { skill: redactPaths(skill.name), paraphrase: '', picks: [], hit1: false, hit3: false, invalid: false, latencyMs: 0 };
+      const choices = hard ? buildHardCandidates(library.skills, skill, candidates, (seed + index) >>> 0) : [];
+      const row = { skill: redactPaths(skill.name), category: redactPaths(skill.category), paraphrase: '',
+        ...(hard ? { pick: null, distractors: choices.filter(choice => choice.similarity !== null)
+          .map(({ name, similarity }) => ({ name: redactPaths(name), similarity })) } : { picks: [], hit3: false }),
+        hit1: false, invalid: false, latencyMs: 0 };
       const description = skill.attributes.description || skill.description;
       let phase = '生成任务';
       try {
@@ -174,19 +224,29 @@ export async function runTrials(library, { sample, seed, date, agentCmd = defaul
         const task = paraphraseFrom(output, description);
         row.paraphrase = redactPaths(task);
         phase = '召回';
-        const answer = await callAgent(agentCmd, path.join(directory, `${index}-recall.json`), {
-          phase: 'recall', instructions: '仅凭完整技能目录，按相关性降序选最多三个不同的名称，逐字匹配。只输出 JSON 对象 {"picks":["name1","name2","name3"]}。',
-          catalog, task,
-        }, timeout);
-        const picks = parsedOutput(answer).value?.picks;
-        if (!Array.isArray(picks) || picks.length < 1 || picks.length > 3 || picks.some(pick => typeof pick !== 'string')) {
-          throw new Error('输出不是含一到三个名称的 picks JSON');
+        const prompt = hard ? {
+          instructions: '只能从这些候选技能中选一个最合适的，名称必须逐字匹配。只输出 JSON 对象 {"pick":"<name>"}。',
+          candidates: choices.map(({ name, description }) => ({ name, description })),
+        } : {
+          instructions: '仅凭完整技能目录，按相关性降序选最多三个不同的名称，逐字匹配。只输出 JSON 对象 {"picks":["name1","name2","name3"]}。', catalog,
+        };
+        const answer = await callAgent(agentCmd, path.join(directory, `${index}-recall.json`), { phase: 'recall', ...prompt, task }, timeout);
+        if (hard) {
+          const score = scoreHardPick(answer, skill.name, choices);
+          if (score.invalid) throw new Error('需要只含 pick 的 JSON 对象，且名称必须来自候选集');
+          row.pick = redactPaths(score.pick);
+          row.hit1 = score.hit1;
+        } else {
+          const picks = parsedOutput(answer).value?.picks;
+          if (!Array.isArray(picks) || picks.length < 1 || picks.length > 3 || picks.some(pick => typeof pick !== 'string')) {
+            throw new Error('输出不是含一到三个名称的 picks JSON');
+          }
+          row.picks = picks.map(redactPaths);
+          row.hit1 = picks[0] === skill.name;
+          row.hit3 = picks.includes(skill.name);
+          row.invalid = picks.some(pick => !names.has(pick)) || new Set(picks).size !== picks.length;
+          if (row.invalid) row.error = '召回：存在未知名称或重复候选';
         }
-        row.picks = picks.map(redactPaths);
-        row.hit1 = picks[0] === skill.name;
-        row.hit3 = picks.includes(skill.name);
-        row.invalid = picks.some(pick => !names.has(pick)) || new Set(picks).size !== picks.length;
-        if (row.invalid) row.error = '召回：存在未知名称或重复候选';
       } catch (error) {
         row.invalid = true;
         row.error = `${phase}：${redactPaths(error.message)}`;
@@ -197,23 +257,41 @@ export async function runTrials(library, { sample, seed, date, agentCmd = defaul
   } finally {
     rmSync(directory, { recursive: true, force: true });
   }
-  const mean = key => trials.length ? trials.reduce((sum, row) => sum + Number(row[key]), 0) / trials.length : 0;
   const modelFlag = /(?:^|\s)(?:-m|--model)(?:\s+|=)(?:"([^"]+)"|'([^']+)'|([^\s]+))/u.exec(agentCmd);
-  return { schema: 'skill-value-trials-1', tool: 'skill-value-eval', version: '1.0.0', generatedAt: new Date().toISOString(),
-    date, model: redactPaths(modelFlag?.slice(1).find(Boolean) ?? '未指定'), seed, sample: trials.length, agentCmd: redactPaths(agentCmd), trials,
-    summary: { count: trials.length, hit1: mean('hit1'), hit3: mean('hit3'), invalid: mean('invalid'), avgLatencyMs: Math.round(mean('latencyMs')) } };
+  return { schema: trialSchema, tool: 'skill-value-eval', version: '1.1.0', generatedAt: new Date().toISOString(),
+    date, model: redactPaths(modelFlag?.slice(1).find(Boolean) ?? '未指定'), seed, sample: trials.length,
+    mode, candidates: hard ? candidates : catalog.length, byCategory: summarizeByCategory(trials), agentCmd: redactPaths(agentCmd), trials,
+    summary: { ...rates(trials), ...(!hard ? { hit3: mean(trials, 'hit3') } : {}), avgLatencyMs: Math.round(mean(trials, 'latencyMs')) } };
 }
 
-export function loadTrials(file) {
-  const input = readJson(file);
+export function loadTrials(file, skills = []) {
+  let input;
+  try { input = readJson(file); }
+  catch { throw new Error('无法读取试验文件，请检查路径和 UTF-8 JSON 格式'); }
   const { summary, trials } = input ?? {};
-  if (input?.schema !== 'skill-value-trials-1' || !Array.isArray(trials) || !summary ||
+  const legacy = input?.schema === 'skill-value-trials-1';
+  const mode = legacy ? 'catalog' : input?.mode;
+  const hard = mode === 'hard';
+  if ((!legacy && input?.schema !== trialSchema) || !['catalog', 'hard'].includes(mode) || !Array.isArray(trials) || !summary ||
       !Number.isSafeInteger(summary.count) || summary.count !== trials.length ||
-      !['hit1', 'hit3', 'invalid'].every(key => Number.isFinite(summary[key]) && summary[key] >= 0 && summary[key] <= 1) ||
-      !Number.isFinite(summary.avgLatencyMs) || summary.avgLatencyMs < 0) throw new Error('试验文件 schema 或摘要无效');
+      !(hard ? ['hit1', 'invalid'] : ['hit1', 'hit3', 'invalid']).every(key => Number.isFinite(summary[key]) && summary[key] >= 0 && summary[key] <= 1) ||
+      !Number.isFinite(summary.avgLatencyMs) || summary.avgLatencyMs < 0 ||
+      (!legacy && (!Number.isSafeInteger(input.candidates) || input.candidates < (hard ? 2 : 0) ||
+        !trials.every(row => typeof row?.category === 'string' && typeof row.skill === 'string' &&
+          typeof row.hit1 === 'boolean' && typeof row.invalid === 'boolean' && (hard || typeof row.hit3 === 'boolean'))))) {
+    throw new Error('试验文件 schema、样本或摘要无效，请用 trials 重新生成');
+  }
+  const legacyCategories = new Map();
+  if (legacy) for (const skill of skills) {
+    const name = redactPaths(skill.name);
+    legacyCategories.set(name, legacyCategories.has(name) ? '未知分类' : redactPaths(skill.category));
+  }
+  const rows = trials.filter(row => typeof row?.skill === 'string' && typeof row.hit1 === 'boolean' && (hard || typeof row.hit3 === 'boolean'));
+  const byCategory = summarizeByCategory(rows.map(row => ({ ...row, invalid: row.invalid === true,
+    category: legacy ? legacyCategories.get(row.skill) ?? '未知分类' : redactPaths(row.category) })));
   return {
-    summary: { count: summary.count, hit1: summary.hit1, hit3: summary.hit3, invalid: summary.invalid, avgLatencyMs: summary.avgLatencyMs },
-    byName: new Map(trials.filter(row => typeof row?.skill === 'string' && typeof row.hit1 === 'boolean' && typeof row.hit3 === 'boolean')
-      .map(row => [row.skill, { hit1: row.hit1, hit3: row.hit3 }])),
+    summary: { mode, candidates: legacy ? null : input.candidates, byCategory, count: summary.count, hit1: summary.hit1,
+      ...(!hard ? { hit3: summary.hit3 } : {}), invalid: summary.invalid, avgLatencyMs: summary.avgLatencyMs },
+    byName: new Map(rows.map(row => [row.skill, hard ? { hit1: row.hit1, invalid: row.invalid } : { hit1: row.hit1, hit3: row.hit3 }])),
   };
 }

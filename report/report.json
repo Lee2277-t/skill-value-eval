@@ -1,8 +1,8 @@
 {
   "schema": "skill-value-1",
   "tool": "skill-value-eval",
-  "version": "1.0.0",
-  "generatedAt": "2026-12-08T18:50:39.603Z",
+  "version": "1.1.0",
+  "generatedAt": "2026-12-09T04:46:06.337Z",
   "date": "2026-12-09",
   "root": ".",
   "counts": {
@@ -31,6 +31,10 @@
       {
         "name": "plain-language",
         "total": 97.7
+      },
+      {
+        "name": "ai-native-dev-habits",
+        "total": 97.5
       },
       {
         "name": "html-review",
@@ -99,17 +103,9 @@
       {
         "name": "js-module-split-verification",
         "total": 95.2
-      },
-      {
-        "name": "receiving-code-review",
-        "total": 95.2
       }
     ],
     "bottom": [
-      {
-        "name": "video-shotcraft",
-        "total": 79.5
-      },
       {
         "name": "security-audit",
         "total": 79.7
@@ -153,6 +149,10 @@
       {
         "name": "seo-images",
         "total": 82.2
+      },
+      {
+        "name": "video-shotcraft",
+        "total": 82.5
       },
       {
         "name": "break",
@@ -236,7 +236,7 @@
       {
         "category": "09-设计与创意",
         "skills": 32,
-        "average": 88.1
+        "average": 88.2
       },
       {
         "category": "10-网站与部署",
@@ -246,7 +246,7 @@
       {
         "category": "11-开发辅助",
         "skills": 9,
-        "average": 89.4
+        "average": 90.1
       },
       {
         "category": "12-平台集成",
@@ -586,7 +586,7 @@
           "未发现本机绝对路径，20/20 分"
         ],
         "maintainability": [
-          "Git 最近提交 2026-11-22，距评测日期 17 天，时效 100 分",
+          "Git 最近提交 2026-12-09，距评测日期 0 天，时效 100 分",
           "目录 88 个文件",
           "非空 _来源.md，出处加 5 分"
         ],
@@ -1098,8 +1098,12 @@
         }
       },
       "trial": {
-        "hit1": true,
+        "hit1": false,
         "hit3": true
+      },
+      "trialHard": {
+        "hit1": true,
+        "invalid": false
       }
     },
     {
@@ -1638,7 +1642,7 @@
           "未发现本机绝对路径，20/20 分"
         ],
         "maintainability": [
-          "Git 最近提交 2026-11-22，距评测日期 17 天，时效 100 分",
+          "Git 最近提交 2026-12-09，距评测日期 0 天，时效 100 分",
           "目录 10 个文件",
           "第三方声明提及目录，出处加 5 分"
         ],
@@ -1704,7 +1708,7 @@
           "本机路径卫生，0/20 分"
         ],
         "maintainability": [
-          "Git 最近提交 2026-12-06，距评测日期 3 天，时效 100 分",
+          "Git 最近提交 2026-12-08，距评测日期 1 天，时效 100 分",
           "目录 1 个文件"
         ],
         "uniqueness": [
@@ -1911,7 +1915,7 @@
           "本机路径卫生，0/20 分"
         ],
         "maintainability": [
-          "Git 最近提交 2026-12-06，距评测日期 3 天，时效 100 分",
+          "Git 最近提交 2026-12-08，距评测日期 1 天，时效 100 分",
           "目录 1 个文件"
         ],
         "uniqueness": [
@@ -1980,7 +1984,7 @@
           "未发现本机绝对路径，20/20 分"
         ],
         "maintainability": [
-          "Git 最近提交 2026-12-06，距评测日期 3 天，时效 100 分",
+          "Git 最近提交 2026-12-08，距评测日期 1 天，时效 100 分",
           "目录 5 个文件",
           "非空 _来源.md，出处加 5 分"
         ],
@@ -2053,7 +2057,7 @@
           "未发现本机绝对路径，20/20 分"
         ],
         "maintainability": [
-          "Git 最近提交 2026-12-06，距评测日期 3 天，时效 100 分",
+          "Git 最近提交 2026-12-08，距评测日期 1 天，时效 100 分",
           "目录 5 个文件",
           "非空 _来源.md，出处加 5 分"
         ],
@@ -2192,7 +2196,7 @@
           "未发现本机绝对路径，20/20 分"
         ],
         "maintainability": [
-          "Git 最近提交 2026-11-22，距评测日期 17 天，时效 100 分",
+          "Git 最近提交 2026-12-08，距评测日期 1 天，时效 100 分",
           "目录 3 个文件",
           "非空 _来源.md，出处加 5 分"
         ],
@@ -2410,7 +2414,7 @@
           "本机路径卫生，0/20 分"
         ],
         "maintainability": [
-          "Git 最近提交 2026-11-22，距评测日期 17 天，时效 100 分",
+          "Git 最近提交 2026-12-08，距评测日期 1 天，时效 100 分",
           "目录 5 个文件",
           "非空 _来源.md，出处加 5 分"
         ],
@@ -2553,7 +2557,7 @@
           "未发现本机绝对路径，20/20 分"
         ],
         "maintainability": [
-          "Git 最近提交 2026-11-22，距评测日期 17 天，时效 100 分",
+          "Git 最近提交 2026-12-08，距评测日期 1 天，时效 100 分",
           "目录 8 个文件",
           "非空 _来源.md，出处加 5 分"
         ],
@@ -2659,6 +2663,10 @@
       "trial": {
         "hit1": true,
         "hit3": true
+      },
+      "trialHard": {
+        "hit1": true,
+        "invalid": false
       }
     },
     {
@@ -2770,7 +2778,7 @@
           "未发现本机绝对路径，20/20 分"
         ],
         "maintainability": [
-          "Git 最近提交 2026-11-22，距评测日期 17 天，时效 100 分",
+          "Git 最近提交 2026-12-08，距评测日期 1 天，时效 100 分",
           "目录 1 个文件"
         ],
         "uniqueness": [
@@ -2841,7 +2849,7 @@
           "未发现本机绝对路径，20/20 分"
         ],
         "maintainability": [
-          "Git 最近提交 2026-12-06，距评测日期 3 天，时效 100 分",
+          "Git 最近提交 2026-12-08，距评测日期 1 天，时效 100 分",
           "目录 6 个文件",
           "非空 _来源.md，出处加 5 分"
         ],
@@ -2912,7 +2920,7 @@
           "未发现本机绝对路径，20/20 分"
         ],
         "maintainability": [
-          "Git 最近提交 2026-12-06，距评测日期 3 天，时效 100 分",
+          "Git 最近提交 2026-12-08，距评测日期 1 天，时效 100 分",
           "目录 5 个文件",
           "非空 _来源.md，出处加 5 分"
         ],
@@ -3160,6 +3168,10 @@
       "trial": {
         "hit1": true,
         "hit3": true
+      },
+      "trialHard": {
+        "hit1": true,
+        "invalid": false
       }
     },
     {
@@ -3278,7 +3290,7 @@
           "本机路径卫生，0/20 分"
         ],
         "maintainability": [
-          "Git 最近提交 2026-11-22，距评测日期 17 天，时效 100 分",
+          "Git 最近提交 2026-12-08，距评测日期 1 天，时效 100 分",
           "目录 7 个文件",
           "非空 _来源.md，出处加 5 分"
         ],
@@ -3422,7 +3434,7 @@
           "未发现本机绝对路径，20/20 分"
         ],
         "maintainability": [
-          "Git 最近提交 2026-11-22，距评测日期 17 天，时效 100 分",
+          "Git 最近提交 2026-12-08，距评测日期 1 天，时效 100 分",
           "目录 3 个文件",
           "非空 _来源.md，出处加 5 分"
         ],
@@ -3565,7 +3577,7 @@
           "未发现本机绝对路径，20/20 分"
         ],
         "maintainability": [
-          "Git 最近提交 2026-11-22，距评测日期 17 天，时效 100 分",
+          "Git 最近提交 2026-12-08，距评测日期 1 天，时效 100 分",
           "目录 3 个文件",
           "非空 _来源.md，出处加 5 分"
         ],
@@ -3633,7 +3645,7 @@
           "未发现本机绝对路径，20/20 分"
         ],
         "maintainability": [
-          "Git 最近提交 2026-11-22，距评测日期 17 天，时效 100 分",
+          "Git 最近提交 2026-12-08，距评测日期 1 天，时效 100 分",
           "目录 3 个文件",
           "非空 _来源.md，出处加 5 分"
         ],
@@ -3663,6 +3675,10 @@
       "trial": {
         "hit1": true,
         "hit3": true
+      },
+      "trialHard": {
+        "hit1": true,
+        "invalid": false
       }
     },
     {
@@ -3821,7 +3837,7 @@
           "本机路径卫生，0/20 分"
         ],
         "maintainability": [
-          "Git 最近提交 2026-12-06，距评测日期 3 天，时效 100 分",
+          "Git 最近提交 2026-12-08，距评测日期 1 天，时效 100 分",
           "目录 62 个文件",
           "非空 _来源.md，出处加 5 分"
         ],
@@ -3892,7 +3908,7 @@
           "未发现本机绝对路径，20/20 分"
         ],
         "maintainability": [
-          "Git 最近提交 2026-11-22，距评测日期 17 天，时效 100 分",
+          "Git 最近提交 2026-12-08，距评测日期 1 天，时效 100 分",
           "目录 6 个文件",
           "非空 _来源.md，出处加 5 分"
         ],
@@ -4027,7 +4043,7 @@
           "未发现本机绝对路径，20/20 分"
         ],
         "maintainability": [
-          "Git 最近提交 2026-11-22，距评测日期 17 天，时效 100 分",
+          "Git 最近提交 2026-12-08，距评测日期 1 天，时效 100 分",
           "目录 3 个文件",
           "非空 _来源.md，出处加 5 分"
         ],
@@ -4093,7 +4109,7 @@
           "未发现本机绝对路径，20/20 分"
         ],
         "maintainability": [
-          "Git 最近提交 2026-11-22，距评测日期 17 天，时效 100 分",
+          "Git 最近提交 2026-12-08，距评测日期 1 天，时效 100 分",
           "目录 4 个文件",
           "非空 _来源.md，出处加 5 分"
         ],
@@ -4166,7 +4182,7 @@
           "未发现本机绝对路径，20/20 分"
         ],
         "maintainability": [
-          "Git 最近提交 2026-11-22，距评测日期 17 天，时效 100 分",
+          "Git 最近提交 2026-12-08，距评测日期 1 天，时效 100 分",
           "目录 6 个文件"
         ],
         "uniqueness": [
@@ -4195,6 +4211,10 @@
       "trial": {
         "hit1": true,
         "hit3": true
+      },
+      "trialHard": {
+        "hit1": true,
+        "invalid": false
       }
     },
     {
@@ -4239,7 +4259,7 @@
           "本机路径卫生，0/20 分"
         ],
         "maintainability": [
-          "Git 最近提交 2026-11-22，距评测日期 17 天，时效 100 分",
+          "Git 最近提交 2026-12-08，距评测日期 1 天，时效 100 分",
           "目录 2 个文件",
           "非空 _来源.md，出处加 5 分"
         ],
@@ -4492,6 +4512,10 @@
       "trial": {
         "hit1": true,
         "hit3": true
+      },
+      "trialHard": {
+        "hit1": true,
+        "invalid": false
       }
     },
     {
@@ -4536,7 +4560,7 @@
           "本机路径卫生，0/20 分"
         ],
         "maintainability": [
-          "Git 最近提交 2026-11-22，距评测日期 17 天，时效 100 分",
+          "Git 最近提交 2026-12-08，距评测日期 1 天，时效 100 分",
           "目录 6 个文件",
           "非空 _来源.md，出处加 5 分"
         ],
@@ -4607,7 +4631,7 @@
           "本机路径卫生，0/20 分"
         ],
         "maintainability": [
-          "Git 最近提交 2026-11-22，距评测日期 17 天，时效 100 分",
+          "Git 最近提交 2026-12-08，距评测日期 1 天，时效 100 分",
           "目录 5 个文件",
           "非空 _来源.md，出处加 5 分"
         ],
@@ -4682,7 +4706,7 @@
           "本机路径卫生，0/20 分"
         ],
         "maintainability": [
-          "Git 最近提交 2026-11-22，距评测日期 17 天，时效 100 分",
+          "Git 最近提交 2026-12-08，距评测日期 1 天，时效 100 分",
           "目录 4 个文件",
           "非空 _来源.md，出处加 5 分"
         ],
@@ -4780,6 +4804,10 @@
       "trial": {
         "hit1": true,
         "hit3": true
+      },
+      "trialHard": {
+        "hit1": true,
+        "invalid": false
       }
     },
     {
@@ -4822,7 +4850,7 @@
           "未发现本机绝对路径，20/20 分"
         ],
         "maintainability": [
-          "Git 最近提交 2026-11-22，距评测日期 17 天，时效 100 分",
+          "Git 最近提交 2026-12-08，距评测日期 1 天，时效 100 分",
           "目录 4 个文件",
           "非空 _来源.md，出处加 5 分"
         ],
@@ -4897,7 +4925,7 @@
           "本机路径卫生，0/20 分"
         ],
         "maintainability": [
-          "Git 最近提交 2026-11-22，距评测日期 17 天，时效 100 分",
+          "Git 最近提交 2026-12-08，距评测日期 1 天，时效 100 分",
           "目录 5 个文件",
           "非空 _来源.md，出处加 5 分"
         ],
@@ -4927,6 +4955,10 @@
       "trial": {
         "hit1": true,
         "hit3": true
+      },
+      "trialHard": {
+        "hit1": false,
+        "invalid": true
       }
     },
     {
@@ -4970,7 +5002,7 @@
           "本机路径卫生，0/20 分"
         ],
         "maintainability": [
-          "Git 最近提交 2026-11-22，距评测日期 17 天，时效 100 分",
+          "Git 最近提交 2026-12-08，距评测日期 1 天，时效 100 分",
           "目录 3 个文件",
           "非空 _来源.md，出处加 5 分"
         ],
@@ -5041,7 +5073,7 @@
           "本机路径卫生，0/20 分"
         ],
         "maintainability": [
-          "Git 最近提交 2026-11-22，距评测日期 17 天，时效 100 分",
+          "Git 最近提交 2026-12-08，距评测日期 1 天，时效 100 分",
           "目录 3 个文件",
           "非空 _来源.md，出处加 5 分"
         ],
@@ -5142,7 +5174,7 @@
           "未发现本机绝对路径，20/20 分"
         ],
         "maintainability": [
-          "Git 最近提交 2026-11-22，距评测日期 17 天，时效 100 分",
+          "Git 最近提交 2026-12-09，距评测日期 0 天，时效 100 分",
           "目录 35 个文件",
           "大文件 07-游戏开发/游戏全流程制作工作流/assets/showcase/bonus-hoops/gameplay.mp4（18977056 字节）",
           "大文件 07-游戏开发/游戏全流程制作工作流/assets/showcase/taiwan-justice-street/gameplay.mp4（18017073 字节）",
@@ -5175,6 +5207,10 @@
       "trial": {
         "hit1": true,
         "hit3": true
+      },
+      "trialHard": {
+        "hit1": true,
+        "invalid": false
       }
     },
     {
@@ -5285,11 +5321,11 @@
           "跳过 08-办公文档/PPT原生生成与改稿/agents/openai.yaml（后缀无语法检查器）",
           "跳过 08-办公文档/PPT原生生成与改稿/references/方案选择.md（后缀无语法检查器）",
           "跳过 08-办公文档/PPT原生生成与改稿/scripts/install-upstream.ps1（后缀无语法检查器）",
-          "引用存在 3/3，35/35 分",
+          "引用存在 2/2，35/35 分",
           "未发现本机绝对路径，20/20 分"
         ],
         "maintainability": [
-          "Git 最近提交 2026-11-22，距评测日期 17 天，时效 100 分",
+          "Git 最近提交 2026-12-08，距评测日期 1 天，时效 100 分",
           "目录 5 个文件",
           "非空 _来源.md，出处加 5 分"
         ],
@@ -5310,7 +5346,7 @@
           "skipped": 5
         },
         "refs": {
-          "total": 3,
+          "total": 2,
           "missing": 0
         }
       }
@@ -5894,6 +5930,10 @@
       "trial": {
         "hit1": true,
         "hit3": true
+      },
+      "trialHard": {
+        "hit1": true,
+        "invalid": false
       }
     },
     {
@@ -6838,7 +6878,7 @@
           "未发现本机绝对路径，20/20 分"
         ],
         "maintainability": [
-          "Git 最近提交 2026-11-22，距评测日期 17 天，时效 100 分",
+          "Git 最近提交 2026-12-08，距评测日期 1 天，时效 100 分",
           "目录 3 个文件"
         ],
         "uniqueness": [
@@ -6984,7 +7024,7 @@
           "未发现本机绝对路径，20/20 分"
         ],
         "maintainability": [
-          "Git 最近提交 2026-11-22，距评测日期 17 天，时效 100 分",
+          "Git 最近提交 2026-12-08，距评测日期 1 天，时效 100 分",
           "目录 5 个文件"
         ],
         "uniqueness": [
@@ -7010,6 +7050,10 @@
       "trial": {
         "hit1": true,
         "hit3": true
+      },
+      "trialHard": {
+        "hit1": true,
+        "invalid": false
       }
     },
     {
@@ -7056,7 +7100,7 @@
           "未发现本机绝对路径，20/20 分"
         ],
         "maintainability": [
-          "Git 最近提交 2026-11-22，距评测日期 17 天，时效 100 分",
+          "Git 最近提交 2026-12-08，距评测日期 1 天，时效 100 分",
           "目录 6 个文件"
         ],
         "uniqueness": [
@@ -7160,6 +7204,10 @@
       "trial": {
         "hit1": true,
         "hit3": true
+      },
+      "trialHard": {
+        "hit1": false,
+        "invalid": true
       }
     },
     {
@@ -7543,107 +7591,107 @@
           "跳过 09-设计与创意/Hallmark 页面设计/references/scroll-choreography.md（后缀无语法检查器）",
           "跳过 09-设计与创意/Hallmark 页面设计/references/texture.md（后缀无语法检查器）",
           "跳过 09-设计与创意/Hallmark 页面设计/references/themes/README.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/Hallmark 页面设计/references/themes/almanac.jpg（后缀无语法检查器）",
           "跳过 09-设计与创意/Hallmark 页面设计/references/themes/almanac.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/Hallmark 页面设计/references/themes/arcade.jpg（后缀无语法检查器）",
+          "跳过 09-设计与创意/Hallmark 页面设计/references/themes/almanac.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/Hallmark 页面设计/references/themes/arcade.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/Hallmark 页面设计/references/themes/atelier.jpg（后缀无语法检查器）",
+          "跳过 09-设计与创意/Hallmark 页面设计/references/themes/arcade.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/Hallmark 页面设计/references/themes/atelier.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/Hallmark 页面设计/references/themes/bloom.jpg（后缀无语法检查器）",
+          "跳过 09-设计与创意/Hallmark 页面设计/references/themes/atelier.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/Hallmark 页面设计/references/themes/bloom.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/Hallmark 页面设计/references/themes/blueprint.jpg（后缀无语法检查器）",
+          "跳过 09-设计与创意/Hallmark 页面设计/references/themes/bloom.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/Hallmark 页面设计/references/themes/blueprint.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/Hallmark 页面设计/references/themes/broadside.jpg（后缀无语法检查器）",
+          "跳过 09-设计与创意/Hallmark 页面设计/references/themes/blueprint.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/Hallmark 页面设计/references/themes/broadside.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/Hallmark 页面设计/references/themes/brutal.jpg（后缀无语法检查器）",
+          "跳过 09-设计与创意/Hallmark 页面设计/references/themes/broadside.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/Hallmark 页面设计/references/themes/brutal.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/Hallmark 页面设计/references/themes/carnival.jpg（后缀无语法检查器）",
+          "跳过 09-设计与创意/Hallmark 页面设计/references/themes/brutal.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/Hallmark 页面设计/references/themes/carnival.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/Hallmark 页面设计/references/themes/cobalt.jpg（后缀无语法检查器）",
+          "跳过 09-设计与创意/Hallmark 页面设计/references/themes/carnival.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/Hallmark 页面设计/references/themes/cobalt.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/Hallmark 页面设计/references/themes/console.jpg（后缀无语法检查器）",
+          "跳过 09-设计与创意/Hallmark 页面设计/references/themes/cobalt.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/Hallmark 页面设计/references/themes/console.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/Hallmark 页面设计/references/themes/coral.jpg（后缀无语法检查器）",
+          "跳过 09-设计与创意/Hallmark 页面设计/references/themes/console.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/Hallmark 页面设计/references/themes/coral.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/Hallmark 页面设计/references/themes/darkroom.jpg（后缀无语法检查器）",
+          "跳过 09-设计与创意/Hallmark 页面设计/references/themes/coral.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/Hallmark 页面设计/references/themes/darkroom.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/Hallmark 页面设计/references/themes/dose.jpg（后缀无语法检查器）",
+          "跳过 09-设计与创意/Hallmark 页面设计/references/themes/darkroom.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/Hallmark 页面设计/references/themes/dose.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/Hallmark 页面设计/references/themes/dusk.jpg（后缀无语法检查器）",
+          "跳过 09-设计与创意/Hallmark 页面设计/references/themes/dose.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/Hallmark 页面设计/references/themes/dusk.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/Hallmark 页面设计/references/themes/editorial.jpg（后缀无语法检查器）",
+          "跳过 09-设计与创意/Hallmark 页面设计/references/themes/dusk.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/Hallmark 页面设计/references/themes/editorial.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/Hallmark 页面设计/references/themes/formwork.jpg（后缀无语法检查器）",
+          "跳过 09-设计与创意/Hallmark 页面设计/references/themes/editorial.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/Hallmark 页面设计/references/themes/formwork.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/Hallmark 页面设计/references/themes/furrow.jpg（后缀无语法检查器）",
+          "跳过 09-设计与创意/Hallmark 页面设计/references/themes/formwork.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/Hallmark 页面设计/references/themes/furrow.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/Hallmark 页面设计/references/themes/garden.jpg（后缀无语法检查器）",
+          "跳过 09-设计与创意/Hallmark 页面设计/references/themes/furrow.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/Hallmark 页面设计/references/themes/garden.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/Hallmark 页面设计/references/themes/grid.jpg（后缀无语法检查器）",
+          "跳过 09-设计与创意/Hallmark 页面设计/references/themes/garden.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/Hallmark 页面设计/references/themes/grid.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/Hallmark 页面设计/references/themes/halftone.jpg（后缀无语法检查器）",
+          "跳过 09-设计与创意/Hallmark 页面设计/references/themes/grid.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/Hallmark 页面设计/references/themes/halftone.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/Hallmark 页面设计/references/themes/hedgerow.jpg（后缀无语法检查器）",
+          "跳过 09-设计与创意/Hallmark 页面设计/references/themes/halftone.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/Hallmark 页面设计/references/themes/hedgerow.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/Hallmark 页面设计/references/themes/hum.jpg（后缀无语法检查器）",
+          "跳过 09-设计与创意/Hallmark 页面设计/references/themes/hedgerow.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/Hallmark 页面设计/references/themes/hum.md（后缀无语法检查器）",
+          "跳过 09-设计与创意/Hallmark 页面设计/references/themes/hum.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/Hallmark 页面设计/references/themes/index.json（后缀无语法检查器）",
-          "跳过 09-设计与创意/Hallmark 页面设计/references/themes/ink.jpg（后缀无语法检查器）",
           "跳过 09-设计与创意/Hallmark 页面设计/references/themes/ink.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/Hallmark 页面设计/references/themes/kiln.jpg（后缀无语法检查器）",
+          "跳过 09-设计与创意/Hallmark 页面设计/references/themes/ink.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/Hallmark 页面设计/references/themes/kiln.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/Hallmark 页面设计/references/themes/loom.jpg（后缀无语法检查器）",
+          "跳过 09-设计与创意/Hallmark 页面设计/references/themes/kiln.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/Hallmark 页面设计/references/themes/loom.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/Hallmark 页面设计/references/themes/lumen.jpg（后缀无语法检查器）",
+          "跳过 09-设计与创意/Hallmark 页面设计/references/themes/loom.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/Hallmark 页面设计/references/themes/lumen.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/Hallmark 页面设计/references/themes/manifesto.jpg（后缀无语法检查器）",
+          "跳过 09-设计与创意/Hallmark 页面设计/references/themes/lumen.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/Hallmark 页面设计/references/themes/manifesto.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/Hallmark 页面设计/references/themes/midnight.jpg（后缀无语法检查器）",
+          "跳过 09-设计与创意/Hallmark 页面设计/references/themes/manifesto.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/Hallmark 页面设计/references/themes/midnight.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/Hallmark 页面设计/references/themes/newsprint.jpg（后缀无语法检查器）",
+          "跳过 09-设计与创意/Hallmark 页面设计/references/themes/midnight.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/Hallmark 页面设计/references/themes/newsprint.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/Hallmark 页面设计/references/themes/overprint.jpg（后缀无语法检查器）",
+          "跳过 09-设计与创意/Hallmark 页面设计/references/themes/newsprint.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/Hallmark 页面设计/references/themes/overprint.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/Hallmark 页面设计/references/themes/pasteup.jpg（后缀无语法检查器）",
+          "跳过 09-设计与创意/Hallmark 页面设计/references/themes/overprint.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/Hallmark 页面设计/references/themes/pasteup.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/Hallmark 页面设计/references/themes/piste.jpg（后缀无语法检查器）",
+          "跳过 09-设计与创意/Hallmark 页面设计/references/themes/pasteup.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/Hallmark 页面设计/references/themes/piste.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/Hallmark 页面设计/references/themes/refract.jpg（后缀无语法检查器）",
+          "跳过 09-设计与创意/Hallmark 页面设计/references/themes/piste.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/Hallmark 页面设计/references/themes/refract.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/Hallmark 页面设计/references/themes/ribbon.jpg（后缀无语法检查器）",
+          "跳过 09-设计与创意/Hallmark 页面设计/references/themes/refract.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/Hallmark 页面设计/references/themes/ribbon.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/Hallmark 页面设计/references/themes/rim.jpg（后缀无语法检查器）",
+          "跳过 09-设计与创意/Hallmark 页面设计/references/themes/ribbon.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/Hallmark 页面设计/references/themes/rim.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/Hallmark 页面设计/references/themes/riso.jpg（后缀无语法检查器）",
+          "跳过 09-设计与创意/Hallmark 页面设计/references/themes/rim.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/Hallmark 页面设计/references/themes/riso.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/Hallmark 页面设计/references/themes/solstice.jpg（后缀无语法检查器）",
+          "跳过 09-设计与创意/Hallmark 页面设计/references/themes/riso.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/Hallmark 页面设计/references/themes/solstice.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/Hallmark 页面设计/references/themes/specimen.jpg（后缀无语法检查器）",
+          "跳过 09-设计与创意/Hallmark 页面设计/references/themes/solstice.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/Hallmark 页面设计/references/themes/specimen.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/Hallmark 页面设计/references/themes/spore.jpg（后缀无语法检查器）",
+          "跳过 09-设计与创意/Hallmark 页面设计/references/themes/specimen.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/Hallmark 页面设计/references/themes/spore.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/Hallmark 页面设计/references/themes/sport.jpg（后缀无语法检查器）",
+          "跳过 09-设计与创意/Hallmark 页面设计/references/themes/spore.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/Hallmark 页面设计/references/themes/sport.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/Hallmark 页面设计/references/themes/squeeze.jpg（后缀无语法检查器）",
+          "跳过 09-设计与创意/Hallmark 页面设计/references/themes/sport.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/Hallmark 页面设计/references/themes/squeeze.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/Hallmark 页面设计/references/themes/sticker.jpg（后缀无语法检查器）",
+          "跳过 09-设计与创意/Hallmark 页面设计/references/themes/squeeze.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/Hallmark 页面设计/references/themes/sticker.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/Hallmark 页面设计/references/themes/studio.jpg（后缀无语法检查器）",
+          "跳过 09-设计与创意/Hallmark 页面设计/references/themes/sticker.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/Hallmark 页面设计/references/themes/studio.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/Hallmark 页面设计/references/themes/terminal.jpg（后缀无语法检查器）",
+          "跳过 09-设计与创意/Hallmark 页面设计/references/themes/studio.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/Hallmark 页面设计/references/themes/terminal.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/Hallmark 页面设计/references/themes/terrazzo.jpg（后缀无语法检查器）",
+          "跳过 09-设计与创意/Hallmark 页面设计/references/themes/terminal.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/Hallmark 页面设计/references/themes/terrazzo.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/Hallmark 页面设计/references/themes/ultraviolet.jpg（后缀无语法检查器）",
+          "跳过 09-设计与创意/Hallmark 页面设计/references/themes/terrazzo.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/Hallmark 页面设计/references/themes/ultraviolet.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/Hallmark 页面设计/references/themes/vantage.jpg（后缀无语法检查器）",
+          "跳过 09-设计与创意/Hallmark 页面设计/references/themes/ultraviolet.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/Hallmark 页面设计/references/themes/vantage.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/Hallmark 页面设计/references/themes/vellum.jpg（后缀无语法检查器）",
+          "跳过 09-设计与创意/Hallmark 页面设计/references/themes/vantage.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/Hallmark 页面设计/references/themes/vellum.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/Hallmark 页面设计/references/themes/wayfind.jpg（后缀无语法检查器）",
+          "跳过 09-设计与创意/Hallmark 页面设计/references/themes/vellum.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/Hallmark 页面设计/references/themes/wayfind.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/Hallmark 页面设计/references/themes/werkstatt.jpg（后缀无语法检查器）",
+          "跳过 09-设计与创意/Hallmark 页面设计/references/themes/wayfind.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/Hallmark 页面设计/references/themes/werkstatt.md（后缀无语法检查器）",
+          "跳过 09-设计与创意/Hallmark 页面设计/references/themes/werkstatt.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/Hallmark 页面设计/scripts/fixtures/exemplars/atmospheric.html（后缀无语法检查器）",
           "跳过 09-设计与创意/Hallmark 页面设计/scripts/fixtures/exemplars/editorial.html（后缀无语法检查器）",
           "跳过 09-设计与创意/Hallmark 页面设计/scripts/fixtures/exemplars/modern-minimal.html（后缀无语法检查器）",
@@ -7668,7 +7716,7 @@
           "未发现本机绝对路径，20/20 分"
         ],
         "maintainability": [
-          "Git 最近提交 2026-11-22，距评测日期 17 天，时效 100 分",
+          "Git 最近提交 2026-12-09，距评测日期 0 天，时效 100 分",
           "目录 189 个文件，超过 120 个扣 20 分",
           "非空 _来源.md，出处加 5 分"
         ],
@@ -7794,7 +7842,7 @@
           "未发现本机绝对路径，20/20 分"
         ],
         "maintainability": [
-          "Git 最近提交 2026-11-22，距评测日期 17 天，时效 100 分",
+          "Git 最近提交 2026-12-09，距评测日期 0 天，时效 100 分",
           "目录 66 个文件",
           "非空 _来源.md，出处加 5 分"
         ],
@@ -7896,6 +7944,10 @@
       "trial": {
         "hit1": true,
         "hit3": true
+      },
+      "trialHard": {
+        "hit1": true,
+        "invalid": false
       }
     },
     {
@@ -8110,7 +8162,7 @@
           "未发现本机绝对路径，20/20 分"
         ],
         "maintainability": [
-          "Git 最近提交 2026-12-06，距评测日期 3 天，时效 100 分",
+          "Git 最近提交 2026-12-08，距评测日期 1 天，时效 100 分",
           "目录 44 个文件",
           "非空 _来源.md，出处加 5 分"
         ],
@@ -8182,7 +8234,7 @@
           "未发现本机绝对路径，20/20 分"
         ],
         "maintainability": [
-          "Git 最近提交 2026-12-06，距评测日期 3 天，时效 100 分",
+          "Git 最近提交 2026-12-08，距评测日期 1 天，时效 100 分",
           "目录 7 个文件"
         ],
         "uniqueness": [
@@ -8255,7 +8307,7 @@
           "未发现本机绝对路径，20/20 分"
         ],
         "maintainability": [
-          "Git 最近提交 2026-12-06，距评测日期 3 天，时效 100 分",
+          "Git 最近提交 2026-12-08，距评测日期 1 天，时效 100 分",
           "目录 11 个文件"
         ],
         "uniqueness": [
@@ -8325,7 +8377,7 @@
           "未发现本机绝对路径，20/20 分"
         ],
         "maintainability": [
-          "Git 最近提交 2026-11-22，距评测日期 17 天，时效 100 分",
+          "Git 最近提交 2026-12-08，距评测日期 1 天，时效 100 分",
           "目录 7 个文件"
         ],
         "uniqueness": [
@@ -8411,7 +8463,7 @@
           "未发现本机绝对路径，20/20 分"
         ],
         "maintainability": [
-          "Git 最近提交 2026-11-22，距评测日期 17 天，时效 100 分",
+          "Git 最近提交 2026-12-09，距评测日期 0 天，时效 100 分",
           "目录 31 个文件"
         ],
         "uniqueness": [
@@ -8445,10 +8497,10 @@
         "discoverability": 60,
         "documentation": 90,
         "executability": 100,
-        "maintainability": 65,
+        "maintainability": 85,
         "uniqueness": 78.35294117647058
       },
-      "total": 79.5,
+      "total": 82.5,
       "grade": "B",
       "evidence": {
         "discoverability": [
@@ -8466,10 +8518,10 @@
           "有使用章节，10/10 分",
           "缺少排除场景，0/10 分",
           "有许可证声明，5/5 分",
-          "正文 21075 字节，15/15 分"
+          "正文 21157 字节，15/15 分"
         ],
         "executability": [
-          "脚本通过 35、失败 0、跳过 1194，45/45 分",
+          "脚本通过 35、失败 0、跳过 1190，45/45 分",
           "跳过 09-设计与创意/video-shotcraft/.github/FUNDING.yml（后缀无语法检查器）",
           "跳过 09-设计与创意/video-shotcraft/.github/ISSUE_TEMPLATE/showcase.yml（后缀无语法检查器）",
           "跳过 09-设计与创意/video-shotcraft/.github/workflows/contact-sheet-tests.yml（后缀无语法检查器）",
@@ -8488,11 +8540,7 @@
           "跳过 09-设计与创意/video-shotcraft/_来源.md（后缀无语法检查器）",
           "跳过 09-设计与创意/video-shotcraft/agents/openai.yaml（后缀无语法检查器）",
           "跳过 09-设计与创意/video-shotcraft/assets/audio/ATTRIBUTION.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/video-shotcraft/assets/audio/bgm/bgm-tech-house.mp3（后缀无语法检查器）",
-          "跳过 09-设计与创意/video-shotcraft/assets/audio/bgm/cat-walk.mp3（后缀无语法检查器）",
-          "跳过 09-设计与创意/video-shotcraft/assets/audio/bgm/g-eazy-nba-type.mp3（后缀无语法检查器）",
-          "跳过 09-设计与创意/video-shotcraft/assets/audio/bgm/house-vibez.mp3（后缀无语法检查器）",
-          "跳过 09-设计与创意/video-shotcraft/assets/audio/bgm/tonight-hiphop.mp3（后缀无语法检查器）",
+          "跳过 09-设计与创意/video-shotcraft/assets/audio/bgm/README.md（后缀无语法检查器）",
           "跳过 09-设计与创意/video-shotcraft/assets/brand/BRAND.md（后缀无语法检查器）",
           "跳过 09-设计与创意/video-shotcraft/assets/brand/brand-board.svg（后缀无语法检查器）",
           "跳过 09-设计与创意/video-shotcraft/assets/brand/logo-lockup-reverse.svg（后缀无语法检查器）",
@@ -8524,14 +8572,14 @@
           "跳过 09-设计与创意/video-shotcraft/assets/readme/examples/typography.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/video-shotcraft/assets/readme/examples/ui-entrance.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/video-shotcraft/assets/readme/sponsors/ATTRIBUTION.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/video-shotcraft/assets/readme/sponsors/apimart.png（后缀无语法检查器）",
-          "跳过 09-设计与创意/video-shotcraft/assets/readme/sponsors/apinebula.png（后缀无语法检查器）",
+          "跳过 09-设计与创意/video-shotcraft/assets/readme/sponsors/apimart.webp（后缀无语法检查器）",
+          "跳过 09-设计与创意/video-shotcraft/assets/readme/sponsors/apinebula.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/video-shotcraft/assets/readme/sponsors/aws.svg（后缀无语法检查器）",
-          "跳过 09-设计与创意/video-shotcraft/assets/readme/sponsors/openlux.png（后缀无语法检查器）",
-          "跳过 09-设计与创意/video-shotcraft/assets/readme/sponsors/packycode.png（后缀无语法检查器）",
+          "跳过 09-设计与创意/video-shotcraft/assets/readme/sponsors/openlux.webp（后缀无语法检查器）",
+          "跳过 09-设计与创意/video-shotcraft/assets/readme/sponsors/packycode.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/video-shotcraft/assets/readme/workflow.gif（后缀无语法检查器）",
-          "跳过 09-设计与创意/video-shotcraft/assets/wechat-group.png（后缀无语法检查器）",
-          "跳过 09-设计与创意/video-shotcraft/assets/wechat-sponsor.jpg（后缀无语法检查器）",
+          "跳过 09-设计与创意/video-shotcraft/assets/wechat-group.webp（后缀无语法检查器）",
+          "跳过 09-设计与创意/video-shotcraft/assets/wechat-sponsor.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/video-shotcraft/demos/README.md（后缀无语法检查器）",
           "跳过 09-设计与创意/video-shotcraft/demos/_fixtures/Brand.tsx（后缀无语法检查器）",
           "跳过 09-设计与创意/video-shotcraft/demos/_fixtures/Fixtures.tsx（后缀无语法检查器）",
@@ -8542,32 +8590,32 @@
           "跳过 09-设计与创意/video-shotcraft/demos/_legacy/README.md（后缀无语法检查器）",
           "跳过 09-设计与创意/video-shotcraft/demos/_legacy/_fixtures/Fixtures.tsx（后缀无语法检查器）",
           "跳过 09-设计与创意/video-shotcraft/demos/_legacy/_fixtures/Motion.tsx（后缀无语法检查器）",
-          "跳过 09-设计与创意/video-shotcraft/demos/_legacy/_textures/agent-stream.jpg（后缀无语法检查器）",
+          "跳过 09-设计与创意/video-shotcraft/demos/_legacy/_textures/agent-stream.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/video-shotcraft/demos/_legacy/_textures/card1.png（后缀无语法检查器）",
-          "跳过 09-设计与创意/video-shotcraft/demos/_legacy/_textures/card10.png（后缀无语法检查器）",
-          "跳过 09-设计与创意/video-shotcraft/demos/_legacy/_textures/card2.png（后缀无语法检查器）",
-          "跳过 09-设计与创意/video-shotcraft/demos/_legacy/_textures/card3.png（后缀无语法检查器）",
-          "跳过 09-设计与创意/video-shotcraft/demos/_legacy/_textures/card4-hires.png（后缀无语法检查器）",
-          "跳过 09-设计与创意/video-shotcraft/demos/_legacy/_textures/card4.png（后缀无语法检查器）",
-          "跳过 09-设计与创意/video-shotcraft/demos/_legacy/_textures/card5.png（后缀无语法检查器）",
-          "跳过 09-设计与创意/video-shotcraft/demos/_legacy/_textures/card6.png（后缀无语法检查器）",
-          "跳过 09-设计与创意/video-shotcraft/demos/_legacy/_textures/card7.png（后缀无语法检查器）",
-          "跳过 09-设计与创意/video-shotcraft/demos/_legacy/_textures/card8.png（后缀无语法检查器）",
-          "跳过 09-设计与创意/video-shotcraft/demos/_legacy/_textures/card9.png（后缀无语法检查器）",
-          "跳过 09-设计与创意/video-shotcraft/demos/_legacy/_textures/detail-full.png（后缀无语法检查器）",
+          "跳过 09-设计与创意/video-shotcraft/demos/_legacy/_textures/card10.webp（后缀无语法检查器）",
+          "跳过 09-设计与创意/video-shotcraft/demos/_legacy/_textures/card2.webp（后缀无语法检查器）",
+          "跳过 09-设计与创意/video-shotcraft/demos/_legacy/_textures/card3.webp（后缀无语法检查器）",
+          "跳过 09-设计与创意/video-shotcraft/demos/_legacy/_textures/card4-hires.webp（后缀无语法检查器）",
+          "跳过 09-设计与创意/video-shotcraft/demos/_legacy/_textures/card4.webp（后缀无语法检查器）",
+          "跳过 09-设计与创意/video-shotcraft/demos/_legacy/_textures/card5.webp（后缀无语法检查器）",
+          "跳过 09-设计与创意/video-shotcraft/demos/_legacy/_textures/card6.webp（后缀无语法检查器）",
+          "跳过 09-设计与创意/video-shotcraft/demos/_legacy/_textures/card7.webp（后缀无语法检查器）",
+          "跳过 09-设计与创意/video-shotcraft/demos/_legacy/_textures/card8.webp（后缀无语法检查器）",
+          "跳过 09-设计与创意/video-shotcraft/demos/_legacy/_textures/card9.webp（后缀无语法检查器）",
+          "跳过 09-设计与创意/video-shotcraft/demos/_legacy/_textures/detail-full.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/video-shotcraft/demos/_legacy/_textures/float-search.png（后缀无语法检查器）",
           "跳过 09-设计与创意/video-shotcraft/demos/_legacy/_textures/float-stats.png（后缀无语法检查器）",
           "跳过 09-设计与创意/video-shotcraft/demos/_legacy/_textures/live-layout.json（后缀无语法检查器）",
           "跳过 09-设计与创意/video-shotcraft/demos/_legacy/_textures/nav.png（后缀无语法检查器）",
-          "跳过 09-设计与创意/video-shotcraft/demos/_legacy/_textures/paper1.png（后缀无语法检查器）",
-          "跳过 09-设计与创意/video-shotcraft/demos/_legacy/_textures/paper2.png（后缀无语法检查器）",
-          "跳过 09-设计与创意/video-shotcraft/demos/_legacy/_textures/paper3.png（后缀无语法检查器）",
-          "跳过 09-设计与创意/video-shotcraft/demos/_legacy/_textures/paper4.png（后缀无语法检查器）",
-          "跳过 09-设计与创意/video-shotcraft/demos/_legacy/_textures/paper5.png（后缀无语法检查器）",
-          "跳过 09-设计与创意/video-shotcraft/demos/_legacy/_textures/papers-full.png（后缀无语法检查器）",
-          "跳过 09-设计与创意/video-shotcraft/demos/_legacy/_textures/projects-empty.png（后缀无语法检查器）",
-          "跳过 09-设计与创意/video-shotcraft/demos/_legacy/_textures/projects-full.png（后缀无语法检查器）",
-          "跳过 09-设计与创意/video-shotcraft/demos/_legacy/_textures/wbr-full.png（后缀无语法检查器）",
+          "跳过 09-设计与创意/video-shotcraft/demos/_legacy/_textures/paper1.webp（后缀无语法检查器）",
+          "跳过 09-设计与创意/video-shotcraft/demos/_legacy/_textures/paper2.webp（后缀无语法检查器）",
+          "跳过 09-设计与创意/video-shotcraft/demos/_legacy/_textures/paper3.webp（后缀无语法检查器）",
+          "跳过 09-设计与创意/video-shotcraft/demos/_legacy/_textures/paper4.webp（后缀无语法检查器）",
+          "跳过 09-设计与创意/video-shotcraft/demos/_legacy/_textures/paper5.webp（后缀无语法检查器）",
+          "跳过 09-设计与创意/video-shotcraft/demos/_legacy/_textures/papers-full.webp（后缀无语法检查器）",
+          "跳过 09-设计与创意/video-shotcraft/demos/_legacy/_textures/projects-empty.webp（后缀无语法检查器）",
+          "跳过 09-设计与创意/video-shotcraft/demos/_legacy/_textures/projects-full.webp（后缀无语法检查器）",
+          "跳过 09-设计与创意/video-shotcraft/demos/_legacy/_textures/wbr-full.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/video-shotcraft/demos/_legacy/camera/depth-layer-moves/DollyZoomReal.tsx（后缀无语法检查器）",
           "跳过 09-设计与创意/video-shotcraft/demos/_legacy/camera/tension-camera-moves/DutchRollToLevel.tsx（后缀无语法检查器）",
           "跳过 09-设计与创意/video-shotcraft/demos/_legacy/camera/tension-camera-moves/SlowPushIn.tsx（后缀无语法检查器）",
@@ -8636,30 +8684,30 @@
           "跳过 09-设计与创意/video-shotcraft/demos/_legacy/ui-entrance/svg-shape-morph/SvgShapeMorph.tsx（后缀无语法检查器）",
           "跳过 09-设计与创意/video-shotcraft/demos/_legacy/ui-entrance/wall-reveal-moves/GridWaveFlip.tsx（后缀无语法检查器）",
           "跳过 09-设计与创意/video-shotcraft/demos/_textures/card1.png（后缀无语法检查器）",
-          "跳过 09-设计与创意/video-shotcraft/demos/_textures/card10.png（后缀无语法检查器）",
-          "跳过 09-设计与创意/video-shotcraft/demos/_textures/card2.png（后缀无语法检查器）",
-          "跳过 09-设计与创意/video-shotcraft/demos/_textures/card3.png（后缀无语法检查器）",
-          "跳过 09-设计与创意/video-shotcraft/demos/_textures/card4-hires.png（后缀无语法检查器）",
-          "跳过 09-设计与创意/video-shotcraft/demos/_textures/card4.png（后缀无语法检查器）",
-          "跳过 09-设计与创意/video-shotcraft/demos/_textures/card5.png（后缀无语法检查器）",
-          "跳过 09-设计与创意/video-shotcraft/demos/_textures/card6.png（后缀无语法检查器）",
-          "跳过 09-设计与创意/video-shotcraft/demos/_textures/card7.png（后缀无语法检查器）",
-          "跳过 09-设计与创意/video-shotcraft/demos/_textures/card8.png（后缀无语法检查器）",
-          "跳过 09-设计与创意/video-shotcraft/demos/_textures/card9.png（后缀无语法检查器）",
-          "跳过 09-设计与创意/video-shotcraft/demos/_textures/detail-full.png（后缀无语法检查器）",
+          "跳过 09-设计与创意/video-shotcraft/demos/_textures/card10.webp（后缀无语法检查器）",
+          "跳过 09-设计与创意/video-shotcraft/demos/_textures/card2.webp（后缀无语法检查器）",
+          "跳过 09-设计与创意/video-shotcraft/demos/_textures/card3.webp（后缀无语法检查器）",
+          "跳过 09-设计与创意/video-shotcraft/demos/_textures/card4-hires.webp（后缀无语法检查器）",
+          "跳过 09-设计与创意/video-shotcraft/demos/_textures/card4.webp（后缀无语法检查器）",
+          "跳过 09-设计与创意/video-shotcraft/demos/_textures/card5.webp（后缀无语法检查器）",
+          "跳过 09-设计与创意/video-shotcraft/demos/_textures/card6.webp（后缀无语法检查器）",
+          "跳过 09-设计与创意/video-shotcraft/demos/_textures/card7.webp（后缀无语法检查器）",
+          "跳过 09-设计与创意/video-shotcraft/demos/_textures/card8.webp（后缀无语法检查器）",
+          "跳过 09-设计与创意/video-shotcraft/demos/_textures/card9.webp（后缀无语法检查器）",
+          "跳过 09-设计与创意/video-shotcraft/demos/_textures/detail-full.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/video-shotcraft/demos/_textures/float-search.png（后缀无语法检查器）",
           "跳过 09-设计与创意/video-shotcraft/demos/_textures/float-stats.png（后缀无语法检查器）",
           "跳过 09-设计与创意/video-shotcraft/demos/_textures/live-layout.json（后缀无语法检查器）",
           "跳过 09-设计与创意/video-shotcraft/demos/_textures/nav.png（后缀无语法检查器）",
-          "跳过 09-设计与创意/video-shotcraft/demos/_textures/paper1.png（后缀无语法检查器）",
-          "跳过 09-设计与创意/video-shotcraft/demos/_textures/paper2.png（后缀无语法检查器）",
-          "跳过 09-设计与创意/video-shotcraft/demos/_textures/paper3.png（后缀无语法检查器）",
-          "跳过 09-设计与创意/video-shotcraft/demos/_textures/paper4.png（后缀无语法检查器）",
-          "跳过 09-设计与创意/video-shotcraft/demos/_textures/paper5.png（后缀无语法检查器）",
-          "跳过 09-设计与创意/video-shotcraft/demos/_textures/papers-full.png（后缀无语法检查器）",
-          "跳过 09-设计与创意/video-shotcraft/demos/_textures/projects-empty.png（后缀无语法检查器）",
-          "跳过 09-设计与创意/video-shotcraft/demos/_textures/projects-full.png（后缀无语法检查器）",
-          "跳过 09-设计与创意/video-shotcraft/demos/_textures/wbr-full.png（后缀无语法检查器）",
+          "跳过 09-设计与创意/video-shotcraft/demos/_textures/paper1.webp（后缀无语法检查器）",
+          "跳过 09-设计与创意/video-shotcraft/demos/_textures/paper2.webp（后缀无语法检查器）",
+          "跳过 09-设计与创意/video-shotcraft/demos/_textures/paper3.webp（后缀无语法检查器）",
+          "跳过 09-设计与创意/video-shotcraft/demos/_textures/paper4.webp（后缀无语法检查器）",
+          "跳过 09-设计与创意/video-shotcraft/demos/_textures/paper5.webp（后缀无语法检查器）",
+          "跳过 09-设计与创意/video-shotcraft/demos/_textures/papers-full.webp（后缀无语法检查器）",
+          "跳过 09-设计与创意/video-shotcraft/demos/_textures/projects-empty.webp（后缀无语法检查器）",
+          "跳过 09-设计与创意/video-shotcraft/demos/_textures/projects-full.webp（后缀无语法检查器）",
+          "跳过 09-设计与创意/video-shotcraft/demos/_textures/wbr-full.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/video-shotcraft/demos/camera/basic-3d-scene/Basic3DScene.tsx（后缀无语法检查器）",
           "跳过 09-设计与创意/video-shotcraft/demos/camera/crash-zoom-punch/CrashImpactReal.tsx（后缀无语法检查器）",
           "跳过 09-设计与创意/video-shotcraft/demos/camera/crash-zoom-punch/CrashZoomReal.tsx（后缀无语法检查器）",
@@ -8873,7 +8921,7 @@
           "跳过 09-设计与创意/video-shotcraft/gallery/media/poster/white-flash-logo-simplify-cut.jpg（后缀无语法检查器）",
           "跳过 09-设计与创意/video-shotcraft/gallery/media/poster/word-relay-filmstrip.jpg（后缀无语法检查器）",
           "跳过 09-设计与创意/video-shotcraft/gallery/media/poster/word-relay-geometry.jpg（后缀无语法检查器）",
-          "跳过 09-设计与创意/video-shotcraft/gallery/og-image.jpg（后缀无语法检查器）",
+          "跳过 09-设计与创意/video-shotcraft/gallery/og-image.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/video-shotcraft/gallery/robots.txt（后缀无语法检查器）",
           "跳过 09-设计与创意/video-shotcraft/gallery/showcase.html（后缀无语法检查器）",
           "跳过 09-设计与创意/video-shotcraft/gallery/sitemap.xml（后缀无语法检查器）",
@@ -9532,32 +9580,32 @@
           "跳过 09-设计与创意/video-shotcraft/template/public/audio/whoosh-big.mp3（后缀无语法检查器）",
           "跳过 09-设计与创意/video-shotcraft/template/public/audio/whoosh-fast.mp3（后缀无语法检查器）",
           "跳过 09-设计与创意/video-shotcraft/template/public/textures/live/card1.png（后缀无语法检查器）",
-          "跳过 09-设计与创意/video-shotcraft/template/public/textures/live/card10.png（后缀无语法检查器）",
-          "跳过 09-设计与创意/video-shotcraft/template/public/textures/live/card2.png（后缀无语法检查器）",
-          "跳过 09-设计与创意/video-shotcraft/template/public/textures/live/card3.png（后缀无语法检查器）",
-          "跳过 09-设计与创意/video-shotcraft/template/public/textures/live/card4-hires.png（后缀无语法检查器）",
-          "跳过 09-设计与创意/video-shotcraft/template/public/textures/live/card4.png（后缀无语法检查器）",
-          "跳过 09-设计与创意/video-shotcraft/template/public/textures/live/card5.png（后缀无语法检查器）",
-          "跳过 09-设计与创意/video-shotcraft/template/public/textures/live/card6.png（后缀无语法检查器）",
-          "跳过 09-设计与创意/video-shotcraft/template/public/textures/live/card7.png（后缀无语法检查器）",
-          "跳过 09-设计与创意/video-shotcraft/template/public/textures/live/card8.png（后缀无语法检查器）",
-          "跳过 09-设计与创意/video-shotcraft/template/public/textures/live/card9.png（后缀无语法检查器）",
-          "跳过 09-设计与创意/video-shotcraft/template/public/textures/live/detail-experiments.png（后缀无语法检查器）",
-          "跳过 09-设计与创意/video-shotcraft/template/public/textures/live/detail-full.png（后缀无语法检查器）",
+          "跳过 09-设计与创意/video-shotcraft/template/public/textures/live/card10.webp（后缀无语法检查器）",
+          "跳过 09-设计与创意/video-shotcraft/template/public/textures/live/card2.webp（后缀无语法检查器）",
+          "跳过 09-设计与创意/video-shotcraft/template/public/textures/live/card3.webp（后缀无语法检查器）",
+          "跳过 09-设计与创意/video-shotcraft/template/public/textures/live/card4-hires.webp（后缀无语法检查器）",
+          "跳过 09-设计与创意/video-shotcraft/template/public/textures/live/card4.webp（后缀无语法检查器）",
+          "跳过 09-设计与创意/video-shotcraft/template/public/textures/live/card5.webp（后缀无语法检查器）",
+          "跳过 09-设计与创意/video-shotcraft/template/public/textures/live/card6.webp（后缀无语法检查器）",
+          "跳过 09-设计与创意/video-shotcraft/template/public/textures/live/card7.webp（后缀无语法检查器）",
+          "跳过 09-设计与创意/video-shotcraft/template/public/textures/live/card8.webp（后缀无语法检查器）",
+          "跳过 09-设计与创意/video-shotcraft/template/public/textures/live/card9.webp（后缀无语法检查器）",
+          "跳过 09-设计与创意/video-shotcraft/template/public/textures/live/detail-experiments.webp（后缀无语法检查器）",
+          "跳过 09-设计与创意/video-shotcraft/template/public/textures/live/detail-full.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/video-shotcraft/template/public/textures/live/float-filter.png（后缀无语法检查器）",
           "跳过 09-设计与创意/video-shotcraft/template/public/textures/live/float-search.png（后缀无语法检查器）",
           "跳过 09-设计与创意/video-shotcraft/template/public/textures/live/float-section.png（后缀无语法检查器）",
           "跳过 09-设计与创意/video-shotcraft/template/public/textures/live/float-stats.png（后缀无语法检查器）",
           "跳过 09-设计与创意/video-shotcraft/template/public/textures/live/nav.png（后缀无语法检查器）",
-          "跳过 09-设计与创意/video-shotcraft/template/public/textures/live/paper1.png（后缀无语法检查器）",
-          "跳过 09-设计与创意/video-shotcraft/template/public/textures/live/paper2.png（后缀无语法检查器）",
-          "跳过 09-设计与创意/video-shotcraft/template/public/textures/live/paper3.png（后缀无语法检查器）",
-          "跳过 09-设计与创意/video-shotcraft/template/public/textures/live/paper4.png（后缀无语法检查器）",
-          "跳过 09-设计与创意/video-shotcraft/template/public/textures/live/paper5.png（后缀无语法检查器）",
-          "跳过 09-设计与创意/video-shotcraft/template/public/textures/live/papers-full.png（后缀无语法检查器）",
-          "跳过 09-设计与创意/video-shotcraft/template/public/textures/live/projects-empty.png（后缀无语法检查器）",
-          "跳过 09-设计与创意/video-shotcraft/template/public/textures/live/projects-full.png（后缀无语法检查器）",
-          "跳过 09-设计与创意/video-shotcraft/template/public/textures/live/wbr-full.png（后缀无语法检查器）",
+          "跳过 09-设计与创意/video-shotcraft/template/public/textures/live/paper1.webp（后缀无语法检查器）",
+          "跳过 09-设计与创意/video-shotcraft/template/public/textures/live/paper2.webp（后缀无语法检查器）",
+          "跳过 09-设计与创意/video-shotcraft/template/public/textures/live/paper3.webp（后缀无语法检查器）",
+          "跳过 09-设计与创意/video-shotcraft/template/public/textures/live/paper4.webp（后缀无语法检查器）",
+          "跳过 09-设计与创意/video-shotcraft/template/public/textures/live/paper5.webp（后缀无语法检查器）",
+          "跳过 09-设计与创意/video-shotcraft/template/public/textures/live/papers-full.webp（后缀无语法检查器）",
+          "跳过 09-设计与创意/video-shotcraft/template/public/textures/live/projects-empty.webp（后缀无语法检查器）",
+          "跳过 09-设计与创意/video-shotcraft/template/public/textures/live/projects-full.webp（后缀无语法检查器）",
+          "跳过 09-设计与创意/video-shotcraft/template/public/textures/live/wbr-full.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/video-shotcraft/template/remotion.config.ts（后缀无语法检查器）",
           "跳过 09-设计与创意/video-shotcraft/template/src/Root.tsx（后缀无语法检查器）",
           "跳过 09-设计与创意/video-shotcraft/template/src/aifl/Caption.tsx（后缀无语法检查器）",
@@ -9599,14 +9647,14 @@
           "跳过 09-设计与创意/video-shotcraft/workbench/GUIDE.md（后缀无语法检查器）",
           "跳过 09-设计与创意/video-shotcraft/workbench/README.md（后缀无语法检查器）",
           "跳过 09-设计与创意/video-shotcraft/workbench/demosrc（后缀无语法检查器）",
-          "跳过 09-设计与创意/video-shotcraft/workbench/docs/card-preview.png（后缀无语法检查器）",
+          "跳过 09-设计与创意/video-shotcraft/workbench/docs/card-preview.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/video-shotcraft/workbench/docs/inspector.png（后缀无语法检查器）",
-          "跳过 09-设计与创意/video-shotcraft/workbench/docs/library-cards.png（后缀无语法检查器）",
-          "跳过 09-设计与创意/video-shotcraft/workbench/docs/library-media.png（后缀无语法检查器）",
+          "跳过 09-设计与创意/video-shotcraft/workbench/docs/library-cards.webp（后缀无语法检查器）",
+          "跳过 09-设计与创意/video-shotcraft/workbench/docs/library-media.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/video-shotcraft/workbench/docs/library-sfx.png（后缀无语法检查器）",
-          "跳过 09-设计与创意/video-shotcraft/workbench/docs/overview.png（后缀无语法检查器）",
-          "跳过 09-设计与创意/video-shotcraft/workbench/docs/preview.png（后缀无语法检查器）",
-          "跳过 09-设计与创意/video-shotcraft/workbench/docs/timeline.png（后缀无语法检查器）",
+          "跳过 09-设计与创意/video-shotcraft/workbench/docs/overview.webp（后缀无语法检查器）",
+          "跳过 09-设计与创意/video-shotcraft/workbench/docs/preview.webp（后缀无语法检查器）",
+          "跳过 09-设计与创意/video-shotcraft/workbench/docs/timeline.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/video-shotcraft/workbench/docs/topbar.png（后缀无语法检查器）",
           "跳过 09-设计与创意/video-shotcraft/workbench/i18n/ru/categories.json（后缀无语法检查器）",
           "跳过 09-设计与创意/video-shotcraft/workbench/i18n/ru/names.json（后缀无语法检查器）",
@@ -9668,10 +9716,8 @@
           "未发现本机绝对路径，20/20 分"
         ],
         "maintainability": [
-          "Git 最近提交 2026-12-06，距评测日期 3 天，时效 100 分",
-          "目录 1229 个文件，超过 120 个扣 20 分",
-          "大文件 09-设计与创意/video-shotcraft/assets/audio/bgm/bgm-tech-house.mp3（9240540 字节）",
-          "单文件超过 8 MiB，扣 20 分",
+          "Git 最近提交 2026-12-09，距评测日期 0 天，时效 100 分",
+          "目录 1225 个文件，超过 120 个扣 20 分",
           "非空 _来源.md，出处加 5 分"
         ],
         "uniqueness": [
@@ -9683,15 +9729,14 @@
         "缺少 when-not-to-use",
         "缺少排除场景",
         "目录文件过多",
-        "单文件超过 8 MiB",
         "描述相似度扣分"
       ],
       "checks": {
         "scripts": {
-          "total": 1229,
+          "total": 1225,
           "passed": 35,
           "failed": 0,
-          "skipped": 1194
+          "skipped": 1190
         },
         "refs": {
           "total": 17,
@@ -9812,14 +9857,14 @@
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/示例/B6_光速穿梭·爆炸·重聚_同一份提示词/DeepSeek-V4.1-Flash_High.mp4（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/示例/B6_光速穿梭·爆炸·重聚_同一份提示词/Opus5.5_High.html（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/示例/B6_光速穿梭·爆炸·重聚_同一份提示词/Opus5.5_High.mp4（后缀无语法检查器）",
-          "跳过 09-设计与创意/代码动画风格提示词/assets/library/示例/B6_光速穿梭·爆炸·重聚_同一份提示词/截图_DeepSeek做出的B6.png（后缀无语法检查器）",
-          "跳过 09-设计与创意/代码动画风格提示词/assets/library/示例/B6_光速穿梭·爆炸·重聚_同一份提示词/截图_Opus5.5的出图文件夹.png（后缀无语法检查器）",
+          "跳过 09-设计与创意/代码动画风格提示词/assets/library/示例/B6_光速穿梭·爆炸·重聚_同一份提示词/截图_DeepSeek做出的B6.webp（后缀无语法检查器）",
+          "跳过 09-设计与创意/代码动画风格提示词/assets/library/示例/B6_光速穿梭·爆炸·重聚_同一份提示词/截图_Opus5.5的出图文件夹.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/示例/B6_光速穿梭·爆炸·重聚_同一份提示词/提示词.md（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/示例/X7_英雄漫画_只给一句话/DeepSeek写的说明.md（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/示例/X7_英雄漫画_只给一句话/hero-pd.svg（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/示例/X7_英雄漫画_只给一句话/index.html（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/示例/X7_英雄漫画_只给一句话/ink-and-thunder.mp4（后缀无语法检查器）",
-          "跳过 09-设计与创意/代码动画风格提示词/assets/library/示例/X7_英雄漫画_只给一句话/截图_DeepSeek做漫画的对话.png（后缀无语法检查器）",
+          "跳过 09-设计与创意/代码动画风格提示词/assets/library/示例/X7_英雄漫画_只给一句话/截图_DeepSeek做漫画的对话.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/示例/X7_英雄漫画_只给一句话/提示词.md（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/第三方许可/Lemo-Opuscar_LICENSE.txt（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/第三方许可/code-video_LICENSE.txt（后缀无语法检查器）",
@@ -9827,22 +9872,22 @@
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/许可与来源.md（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/说明.md（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格挑选.html（后缀无语法检查器）",
-          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/A-G_代码样片/A1_字雨.jpg（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/A-G_代码样片/A1_字雨.md（后缀无语法检查器）",
+          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/A-G_代码样片/A1_字雨.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/A-G_代码样片/A2_光标打字.jpg（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/A-G_代码样片/A2_光标打字.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/A-G_代码样片/A3_大字冲击.jpg（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/A-G_代码样片/A3_大字冲击.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/A-G_代码样片/A4_字的隧道.jpg（后缀无语法检查器）",
+          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/A-G_代码样片/A3_大字冲击.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/A-G_代码样片/A4_字的隧道.md（后缀无语法检查器）",
+          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/A-G_代码样片/A4_字的隧道.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/A-G_代码样片/A5_字散了再聚.jpg（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/A-G_代码样片/A5_字散了再聚.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/A-G_代码样片/B1_流动的丝线.jpg（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/A-G_代码样片/B1_流动的丝线.md（后缀无语法检查器）",
+          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/A-G_代码样片/B1_流动的丝线.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/A-G_代码样片/B2_萤火光尘.jpg（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/A-G_代码样片/B2_萤火光尘.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/A-G_代码样片/B3_粒子聚形.jpg（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/A-G_代码样片/B3_粒子聚形.md（后缀无语法检查器）",
+          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/A-G_代码样片/B3_粒子聚形.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/A-G_代码样片/B4_星空连线.jpg（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/A-G_代码样片/B4_星空连线.md（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/A-G_代码样片/B5_呼吸的圆.jpg（后缀无语法检查器）",
@@ -9851,12 +9896,12 @@
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/A-G_代码样片/C1_水墨晕开.md（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/A-G_代码样片/C2_一笔画.jpg（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/A-G_代码样片/C2_一笔画.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/A-G_代码样片/C3_心里的等高线.jpg（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/A-G_代码样片/C3_心里的等高线.md（后缀无语法检查器）",
+          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/A-G_代码样片/C3_心里的等高线.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/A-G_代码样片/C4_涟漪.jpg（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/A-G_代码样片/C4_涟漪.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/A-G_代码样片/D1_雨窗.jpg（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/A-G_代码样片/D1_雨窗.md（后缀无语法检查器）",
+          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/A-G_代码样片/D1_雨窗.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/A-G_代码样片/D2_窗光与尘.jpg（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/A-G_代码样片/D2_窗光与尘.md（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/A-G_代码样片/D3_雪与火星.jpg（后缀无语法检查器）",
@@ -9867,23 +9912,23 @@
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/A-G_代码样片/E1_极简几何.md（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/A-G_代码样片/E2_剪纸层叠.jpg（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/A-G_代码样片/E2_剪纸层叠.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/A-G_代码样片/E3_字符画.jpg（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/A-G_代码样片/E3_字符画.md（后缀无语法检查器）",
+          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/A-G_代码样片/E3_字符画.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/A-G_代码样片/F1_图表生长.jpg（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/A-G_代码样片/F1_图表生长.md（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/A-G_代码样片/F2_关系图.jpg（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/A-G_代码样片/F2_关系图.md（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/A-G_代码样片/F3_分屏对比.jpg（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/A-G_代码样片/F3_分屏对比.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/A-G_代码样片/G1_老胶片.jpg（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/A-G_代码样片/G1_老胶片.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/A-G_代码样片/G2_信号故障.jpg（后缀无语法检查器）",
+          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/A-G_代码样片/G1_老胶片.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/A-G_代码样片/G2_信号故障.md（后缀无语法检查器）",
+          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/A-G_代码样片/G2_信号故障.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/H_现成版式/H10_Creative Mode.md（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/H_现成版式/H11_Daisy Days.md（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/H_现成版式/H12_Editorial Forest.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/H_现成版式/H1_Biennale Yellow.jpg（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/H_现成版式/H1_Biennale Yellow.md（后缀无语法检查器）",
+          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/H_现成版式/H1_Biennale Yellow.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/H_现成版式/H2_BlockFrame.md（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/H_现成版式/H3_Blue Professional.md（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/H_现成版式/H4_Bold Poster.md（后缀无语法检查器）",
@@ -9935,28 +9980,28 @@
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/K_卡通画风/K9_涂鸦.md（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/L_Lemo-Opuscar/L10_工程方案比较墙.jpg（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/L_Lemo-Opuscar/L10_工程方案比较墙.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/L_Lemo-Opuscar/L11_激光点云扫描.jpg（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/L_Lemo-Opuscar/L11_激光点云扫描.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/L_Lemo-Opuscar/L12_白模投影.jpg（后缀无语法检查器）",
+          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/L_Lemo-Opuscar/L11_激光点云扫描.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/L_Lemo-Opuscar/L12_白模投影.md（后缀无语法检查器）",
+          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/L_Lemo-Opuscar/L12_白模投影.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/L_Lemo-Opuscar/L13_数据实体化.jpg（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/L_Lemo-Opuscar/L13_数据实体化.md（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/L_Lemo-Opuscar/L14_爆炸图拆解.jpg（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/L_Lemo-Opuscar/L14_爆炸图拆解.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/L_Lemo-Opuscar/L15_显微镜故事.jpg（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/L_Lemo-Opuscar/L15_显微镜故事.md（后缀无语法检查器）",
+          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/L_Lemo-Opuscar/L15_显微镜故事.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/L_Lemo-Opuscar/L16_档案灯箱.jpg（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/L_Lemo-Opuscar/L16_档案灯箱.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/L_Lemo-Opuscar/L17_蜡笔儿童绘本.jpg（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/L_Lemo-Opuscar/L17_蜡笔儿童绘本.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/L_Lemo-Opuscar/L18_水彩笔刷.jpg（后缀无语法检查器）",
+          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/L_Lemo-Opuscar/L17_蜡笔儿童绘本.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/L_Lemo-Opuscar/L18_水彩笔刷.md（后缀无语法检查器）",
+          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/L_Lemo-Opuscar/L18_水彩笔刷.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/L_Lemo-Opuscar/L19_中国水墨.jpg（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/L_Lemo-Opuscar/L19_中国水墨.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/L_Lemo-Opuscar/L1_字幕新闻.jpg（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/L_Lemo-Opuscar/L1_字幕新闻.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/L_Lemo-Opuscar/L20_油画厚涂.jpg（后缀无语法检查器）",
+          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/L_Lemo-Opuscar/L1_字幕新闻.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/L_Lemo-Opuscar/L20_油画厚涂.md（后缀无语法检查器）",
+          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/L_Lemo-Opuscar/L20_油画厚涂.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/L_Lemo-Opuscar/L21_一笔画.jpg（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/L_Lemo-Opuscar/L21_一笔画.md（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/L_Lemo-Opuscar/L22_白板讲解.jpg（后缀无语法检查器）",
@@ -9967,22 +10012,22 @@
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/L_Lemo-Opuscar/L24_皮影戏.md（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/L_Lemo-Opuscar/L25_浮世绘.jpg（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/L_Lemo-Opuscar/L25_浮世绘.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/L_Lemo-Opuscar/L26_红色窗花剪纸.jpg（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/L_Lemo-Opuscar/L26_红色窗花剪纸.md（后缀无语法检查器）",
+          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/L_Lemo-Opuscar/L26_红色窗花剪纸.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/L_Lemo-Opuscar/L27_纸雕灯影.jpg（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/L_Lemo-Opuscar/L27_纸雕灯影.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/L_Lemo-Opuscar/L28_Risograph 丝网印刷.jpg（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/L_Lemo-Opuscar/L28_Risograph 丝网印刷.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/L_Lemo-Opuscar/L29_复古半调案卷.jpg（后缀无语法检查器）",
+          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/L_Lemo-Opuscar/L28_Risograph 丝网印刷.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/L_Lemo-Opuscar/L29_复古半调案卷.md（后缀无语法检查器）",
+          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/L_Lemo-Opuscar/L29_复古半调案卷.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/L_Lemo-Opuscar/L2_1920 年代新闻片.jpg（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/L_Lemo-Opuscar/L2_1920 年代新闻片.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/L_Lemo-Opuscar/L30_木刻版画.jpg（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/L_Lemo-Opuscar/L30_木刻版画.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/L_Lemo-Opuscar/L31_铜版画.jpg（后缀无语法检查器）",
+          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/L_Lemo-Opuscar/L30_木刻版画.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/L_Lemo-Opuscar/L31_铜版画.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/L_Lemo-Opuscar/L32_丝印旅行海报.jpg（后缀无语法检查器）",
+          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/L_Lemo-Opuscar/L31_铜版画.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/L_Lemo-Opuscar/L32_丝印旅行海报.md（后缀无语法检查器）",
+          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/L_Lemo-Opuscar/L32_丝印旅行海报.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/L_Lemo-Opuscar/L33_瑞士动态排版.jpg（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/L_Lemo-Opuscar/L33_瑞士动态排版.md（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/L_Lemo-Opuscar/L34_60s 间谍片头.jpg（后缀无语法检查器）",
@@ -9991,14 +10036,14 @@
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/L_Lemo-Opuscar/L35_装饰艺术.md（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/L_Lemo-Opuscar/L36_蓝图 · 工程制图.jpg（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/L_Lemo-Opuscar/L36_蓝图 · 工程制图.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/L_Lemo-Opuscar/L37_彩色玻璃窗.jpg（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/L_Lemo-Opuscar/L37_彩色玻璃窗.md（后缀无语法检查器）",
+          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/L_Lemo-Opuscar/L37_彩色玻璃窗.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/L_Lemo-Opuscar/L38_象形运动图形.jpg（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/L_Lemo-Opuscar/L38_象形运动图形.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/L_Lemo-Opuscar/L39_ASCII · CRT 终端.jpg（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/L_Lemo-Opuscar/L39_ASCII · CRT 终端.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/L_Lemo-Opuscar/L3_倒计时分屏.jpg（后缀无语法检查器）",
+          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/L_Lemo-Opuscar/L39_ASCII · CRT 终端.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/L_Lemo-Opuscar/L3_倒计时分屏.md（后缀无语法检查器）",
+          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/L_Lemo-Opuscar/L3_倒计时分屏.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/L_Lemo-Opuscar/L40_数据叙事.jpg（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/L_Lemo-Opuscar/L40_数据叙事.md（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/L_Lemo-Opuscar/L41_等距信息图.jpg（后缀无语法检查器）",
@@ -10013,44 +10058,44 @@
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/L_Lemo-Opuscar/L45_1930s 橡皮管卡通.md（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/L_Lemo-Opuscar/L46_80 年代赛璐璐动画.jpg（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/L_Lemo-Opuscar/L46_80 年代赛璐璐动画.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/L_Lemo-Opuscar/L47_科幻情景喜剧卡通.jpg（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/L_Lemo-Opuscar/L47_科幻情景喜剧卡通.md（后缀无语法检查器）",
+          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/L_Lemo-Opuscar/L47_科幻情景喜剧卡通.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/L_Lemo-Opuscar/L48_50s 扁平卡通.jpg（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/L_Lemo-Opuscar/L48_50s 扁平卡通.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/L_Lemo-Opuscar/L49_16-bit 像素 RPG.jpg（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/L_Lemo-Opuscar/L49_16-bit 像素 RPG.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/L_Lemo-Opuscar/L4_延时摄影交响.jpg（后缀无语法检查器）",
+          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/L_Lemo-Opuscar/L49_16-bit 像素 RPG.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/L_Lemo-Opuscar/L4_延时摄影交响.md（后缀无语法检查器）",
+          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/L_Lemo-Opuscar/L4_延时摄影交响.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/L_Lemo-Opuscar/L50_HD-2D.jpg（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/L_Lemo-Opuscar/L50_HD-2D.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/L_Lemo-Opuscar/L51_微游戏快闪.jpg（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/L_Lemo-Opuscar/L51_微游戏快闪.md（后缀无语法检查器）",
+          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/L_Lemo-Opuscar/L51_微游戏快闪.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/L_Lemo-Opuscar/L52_综艺节奏扁平.jpg（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/L_Lemo-Opuscar/L52_综艺节奏扁平.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/L_Lemo-Opuscar/L53_1920s 默片.jpg（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/L_Lemo-Opuscar/L53_1920s 默片.md（后缀无语法检查器）",
+          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/L_Lemo-Opuscar/L53_1920s 默片.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/L_Lemo-Opuscar/L54_后室 · 新怪谈.jpg（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/L_Lemo-Opuscar/L54_后室 · 新怪谈.md（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/L_Lemo-Opuscar/L55_积木玩具.jpg（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/L_Lemo-Opuscar/L55_积木玩具.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/L_Lemo-Opuscar/L56_纸片立体书.jpg（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/L_Lemo-Opuscar/L56_纸片立体书.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/L_Lemo-Opuscar/L57_移轴微缩.jpg（后缀无语法检查器）",
+          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/L_Lemo-Opuscar/L56_纸片立体书.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/L_Lemo-Opuscar/L57_移轴微缩.md（后缀无语法检查器）",
+          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/L_Lemo-Opuscar/L57_移轴微缩.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/L_Lemo-Opuscar/L58_低多边形等距.jpg（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/L_Lemo-Opuscar/L58_低多边形等距.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/L_Lemo-Opuscar/L59_玻璃质感产品.jpg（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/L_Lemo-Opuscar/L59_玻璃质感产品.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/L_Lemo-Opuscar/L5_视觉调查.jpg（后缀无语法检查器）",
+          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/L_Lemo-Opuscar/L59_玻璃质感产品.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/L_Lemo-Opuscar/L5_视觉调查.md（后缀无语法检查器）",
+          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/L_Lemo-Opuscar/L5_视觉调查.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/L_Lemo-Opuscar/L6_构成主义蒙太奇.jpg（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/L_Lemo-Opuscar/L6_构成主义蒙太奇.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/L_Lemo-Opuscar/L7_体育战术板.jpg（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/L_Lemo-Opuscar/L7_体育战术板.md（后缀无语法检查器）",
+          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/L_Lemo-Opuscar/L7_体育战术板.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/L_Lemo-Opuscar/L8_电视新闻包装.jpg（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/L_Lemo-Opuscar/L8_电视新闻包装.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/L_Lemo-Opuscar/L9_卫星地图简报.jpg（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/L_Lemo-Opuscar/L9_卫星地图简报.md（后缀无语法检查器）",
+          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/L_Lemo-Opuscar/L9_卫星地图简报.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/M_动态风格/M10_把一个抽象概念、一种情绪做成画面.md（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/M_动态风格/M11_人生循环.md（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/M_动态风格/M12_剪纸皮影.md（后缀无语法检查器）",
@@ -10061,8 +10106,8 @@
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/M_动态风格/M17_.md（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/M_动态风格/M18_数学·科学讲解（3Blue1Brown 那种）.md（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/M_动态风格/M19_零基础科普.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/M_动态风格/M1_白板手绘讲解.jpg（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/M_动态风格/M1_白板手绘讲解.md（后缀无语法检查器）",
+          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/M_动态风格/M1_白板手绘讲解.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/M_动态风格/M20_时间线·历史.md（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/M_动态风格/M21_原理拆解（它是怎么工作的）.md（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/M_动态风格/M22_配方式步骤.md（后缀无语法检查器）",
@@ -10092,216 +10137,216 @@
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/M_动态风格/M7_极简卡点.md（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/M_动态风格/M8_口播 + 逐字字幕.md（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/M_动态风格/M9_情绪弧线：混乱、掌控、清晰.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O10_左拉传.jpg（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O10_左拉传.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O11_浮生若梦.jpg（后缀无语法检查器）",
+          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O10_左拉传.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O11_浮生若梦.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O12_乱世佳人.jpg（后缀无语法检查器）",
+          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O11_浮生若梦.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O12_乱世佳人.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O13_蝴蝶梦.jpg（后缀无语法检查器）",
+          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O12_乱世佳人.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O13_蝴蝶梦.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O14_青山翠谷.jpg（后缀无语法检查器）",
+          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O13_蝴蝶梦.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O14_青山翠谷.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O15_忠勇之家.jpg（后缀无语法检查器）",
+          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O14_青山翠谷.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O15_忠勇之家.md（后缀无语法检查器）",
+          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O15_忠勇之家.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O16_卡萨布兰卡.jpg（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O16_卡萨布兰卡.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O17_与我同行.jpg（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O17_与我同行.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O18_失去的周末.jpg（后缀无语法检查器）",
+          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O17_与我同行.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O18_失去的周末.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O19_黄金时代.jpg（后缀无语法检查器）",
+          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O18_失去的周末.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O19_黄金时代.md（后缀无语法检查器）",
+          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O19_黄金时代.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O1_翼.jpg（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O1_翼.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O20_君子协定.jpg（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O20_君子协定.md（后缀无语法检查器）",
+          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O20_君子协定.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O21_王子复仇记.jpg（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O21_王子复仇记.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O22_国王班底.jpg（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O22_国王班底.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O23_彗星美人.jpg（后缀无语法检查器）",
+          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O22_国王班底.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O23_彗星美人.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O24_一个美国人在巴黎.jpg（后缀无语法检查器）",
+          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O23_彗星美人.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O24_一个美国人在巴黎.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O25_戏王之王.jpg（后缀无语法检查器）",
+          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O24_一个美国人在巴黎.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O25_戏王之王.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O26_乱世忠魂.jpg（后缀无语法检查器）",
+          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O25_戏王之王.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O26_乱世忠魂.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O27_码头风云.jpg（后缀无语法检查器）",
+          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O26_乱世忠魂.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O27_码头风云.md（后缀无语法检查器）",
+          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O27_码头风云.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O28_君子好逑.jpg（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O28_君子好逑.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O29_环游地球八十天.jpg（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O29_环游地球八十天.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O2_百老汇旋律.jpg（后缀无语法检查器）",
+          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O29_环游地球八十天.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O2_百老汇旋律.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O30_桂河大桥.jpg（后缀无语法检查器）",
+          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O2_百老汇旋律.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O30_桂河大桥.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O31_金粉世界.jpg（后缀无语法检查器）",
+          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O30_桂河大桥.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O31_金粉世界.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O32_宾虚.jpg（后缀无语法检查器）",
+          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O31_金粉世界.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O32_宾虚.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O33_桃色公寓.jpg（后缀无语法检查器）",
+          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O32_宾虚.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O33_桃色公寓.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O34_西区故事.jpg（后缀无语法检查器）",
+          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O33_桃色公寓.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O34_西区故事.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O35_阿拉伯的劳伦斯.jpg（后缀无语法检查器）",
+          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O34_西区故事.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O35_阿拉伯的劳伦斯.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O36_汤姆·琼斯.jpg（后缀无语法检查器）",
+          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O35_阿拉伯的劳伦斯.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O36_汤姆·琼斯.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O37_窈窕淑女.jpg（后缀无语法检查器）",
+          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O36_汤姆·琼斯.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O37_窈窕淑女.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O38_音乐之声.jpg（后缀无语法检查器）",
+          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O37_窈窕淑女.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O38_音乐之声.md（后缀无语法检查器）",
+          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O38_音乐之声.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O39_日月精忠.jpg（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O39_日月精忠.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O3_西线无战事.jpg（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O3_西线无战事.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O40_炎热的夜晚.jpg（后缀无语法检查器）",
+          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O3_西线无战事.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O40_炎热的夜晚.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O41_雾都孤儿.jpg（后缀无语法检查器）",
+          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O40_炎热的夜晚.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O41_雾都孤儿.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O42_午夜牛郎.jpg（后缀无语法检查器）",
+          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O41_雾都孤儿.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O42_午夜牛郎.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O43_巴顿将军.jpg（后缀无语法检查器）",
+          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O42_午夜牛郎.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O43_巴顿将军.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O44_法国贩毒网.jpg（后缀无语法检查器）",
+          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O43_巴顿将军.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O44_法国贩毒网.md（后缀无语法检查器）",
+          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O44_法国贩毒网.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O45_教父.jpg（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O45_教父.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O46_骗中骗.jpg（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O46_骗中骗.md（后缀无语法检查器）",
+          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O46_骗中骗.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O47_教父2.jpg（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O47_教父2.md（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O48_飞越疯人院.jpg（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O48_飞越疯人院.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O49_洛奇.jpg（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O49_洛奇.md（后缀无语法检查器）",
+          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O49_洛奇.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O4_壮志千秋.jpg（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O4_壮志千秋.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O50_安妮·霍尔.jpg（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O50_安妮·霍尔.md（后缀无语法检查器）",
+          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O50_安妮·霍尔.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O51_猎鹿人.jpg（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O51_猎鹿人.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O52_克莱默夫妇.jpg（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O52_克莱默夫妇.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O53_普通人.jpg（后缀无语法检查器）",
+          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O52_克莱默夫妇.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O53_普通人.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O54_烈火战车.jpg（后缀无语法检查器）",
+          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O53_普通人.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O54_烈火战车.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O55_甘地传.jpg（后缀无语法检查器）",
+          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O54_烈火战车.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O55_甘地传.md（后缀无语法检查器）",
+          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O55_甘地传.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O56_母女情深.jpg（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O56_母女情深.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O57_莫扎特传.jpg（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O57_莫扎特传.md（后缀无语法检查器）",
+          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O57_莫扎特传.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O58_走出非洲.jpg（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O58_走出非洲.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O59_野战排.jpg（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O59_野战排.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O5_大饭店.jpg（后缀无语法检查器）",
+          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O59_野战排.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O5_大饭店.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O60_末代皇帝.jpg（后缀无语法检查器）",
+          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O5_大饭店.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O60_末代皇帝.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O61_雨人.jpg（后缀无语法检查器）",
+          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O60_末代皇帝.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O61_雨人.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O62_为黛西小姐开车.jpg（后缀无语法检查器）",
+          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O61_雨人.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O62_为黛西小姐开车.md（后缀无语法检查器）",
+          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O62_为黛西小姐开车.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O63_与狼共舞.jpg（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O63_与狼共舞.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O64_沉默的羔羊.jpg（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O64_沉默的羔羊.md（后缀无语法检查器）",
+          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O64_沉默的羔羊.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O65_不可饶恕.jpg（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O65_不可饶恕.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O66_辛德勒的名单.jpg（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O66_辛德勒的名单.md（后缀无语法检查器）",
+          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O66_辛德勒的名单.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O67_阿甘正传.jpg（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O67_阿甘正传.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O68_勇敢的心.jpg（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O68_勇敢的心.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O69_英国病人.jpg（后缀无语法检查器）",
+          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O68_勇敢的心.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O69_英国病人.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O6_乱世春秋.jpg（后缀无语法检查器）",
+          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O69_英国病人.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O6_乱世春秋.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O70_泰坦尼克号.jpg（后缀无语法检查器）",
+          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O6_乱世春秋.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O70_泰坦尼克号.md（后缀无语法检查器）",
+          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O70_泰坦尼克号.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O71_莎翁情史.jpg（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O71_莎翁情史.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O72_美国丽人.jpg（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O72_美国丽人.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O73_角斗士.jpg（后缀无语法检查器）",
+          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O72_美国丽人.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O73_角斗士.md（后缀无语法检查器）",
+          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O73_角斗士.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O74_美丽心灵.jpg（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O74_美丽心灵.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O75_芝加哥.jpg（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O75_芝加哥.md（后缀无语法检查器）",
+          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O75_芝加哥.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O76_指环王：王者无敌.jpg（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O76_指环王：王者无敌.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O77_百万美元宝贝.jpg（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O77_百万美元宝贝.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O78_撞车.jpg（后缀无语法检查器）",
+          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O77_百万美元宝贝.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O78_撞车.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O79_无间行者.jpg（后缀无语法检查器）",
+          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O78_撞车.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O79_无间行者.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O7_一夜风流.jpg（后缀无语法检查器）",
+          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O79_无间行者.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O7_一夜风流.md（后缀无语法检查器）",
+          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O7_一夜风流.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O80_老无所依.jpg（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O80_老无所依.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O81_贫民窟的百万富翁.jpg（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O81_贫民窟的百万富翁.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O82_拆弹部队.jpg（后缀无语法检查器）",
+          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O81_贫民窟的百万富翁.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O82_拆弹部队.md（后缀无语法检查器）",
+          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O82_拆弹部队.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O83_国王的演讲.jpg（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O83_国王的演讲.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O84_艺术家.jpg（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O84_艺术家.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O85_逃离德黑兰.jpg（后缀无语法检查器）",
+          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O84_艺术家.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O85_逃离德黑兰.md（后缀无语法检查器）",
+          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O85_逃离德黑兰.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O86_为奴十二年.jpg（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O86_为奴十二年.md（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O87_鸟人.jpg（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O87_鸟人.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O88_聚焦.jpg（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O88_聚焦.md（后缀无语法检查器）",
+          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O88_聚焦.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O89_月光男孩.jpg（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O89_月光男孩.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O8_叛舰喋血记.jpg（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O8_叛舰喋血记.md（后缀无语法检查器）",
+          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O8_叛舰喋血记.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O90_水形物语.jpg（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O90_水形物语.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O91_绿皮书.jpg（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O91_绿皮书.md（后缀无语法检查器）",
+          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O91_绿皮书.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O92_寄生虫.jpg（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O92_寄生虫.md（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O93_无依之地.jpg（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O93_无依之地.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O94_健听女孩.jpg（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O94_健听女孩.md（后缀无语法检查器）",
+          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O94_健听女孩.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O95_瞬息全宇宙.jpg（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O95_瞬息全宇宙.md（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O96_奥本海默.jpg（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O96_奥本海默.md（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O97_阿诺拉.jpg（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O97_阿诺拉.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O98_一战再战.jpg（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O98_一战再战.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O9_歌舞大王齐格飞.jpg（后缀无语法检查器）",
+          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O98_一战再战.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O9_歌舞大王齐格飞.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/R_照参考学来的/R1_霓虹雨夜 · 电影感.jpg（后缀无语法检查器）",
+          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/O_奥斯卡98部/O9_歌舞大王齐格飞.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/R_照参考学来的/R1_霓虹雨夜 · 电影感.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/R_照参考学来的/R2_80–90 年代复古日漫.jpg（后缀无语法检查器）",
+          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/R_照参考学来的/R1_霓虹雨夜 · 电影感.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/R_照参考学来的/R2_80–90 年代复古日漫.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/R_照参考学来的/R3_美式漫画 · 潮流涂鸦.jpg（后缀无语法检查器）",
+          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/R_照参考学来的/R2_80–90 年代复古日漫.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/R_照参考学来的/R3_美式漫画 · 潮流涂鸦.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/R_照参考学来的/R4_末日工业 · 暗黑科幻.jpg（后缀无语法检查器）",
+          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/R_照参考学来的/R3_美式漫画 · 潮流涂鸦.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/R_照参考学来的/R4_末日工业 · 暗黑科幻.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/R_照参考学来的/R5_像素赛博 · 复古游戏.jpg（后缀无语法检查器）",
+          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/R_照参考学来的/R4_末日工业 · 暗黑科幻.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/R_照参考学来的/R5_像素赛博 · 复古游戏.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/R_照参考学来的/R6_东方赛博 · 国风幻想.jpg（后缀无语法检查器）",
+          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/R_照参考学来的/R5_像素赛博 · 复古游戏.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/R_照参考学来的/R6_东方赛博 · 国风幻想.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/R_照参考学来的/R7_扁平插画 · 黄昏屋顶.jpg（后缀无语法检查器）",
+          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/R_照参考学来的/R6_东方赛博 · 国风幻想.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/R_照参考学来的/R7_扁平插画 · 黄昏屋顶.md（后缀无语法检查器）",
+          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/R_照参考学来的/R7_扁平插画 · 黄昏屋顶.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/V_mg-styles-15/V10_极光与毛玻璃.md（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/V_mg-styles-15/V11_包豪斯几何.md（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/V_mg-styles-15/V12_80 年代合成波 · VHS.md（后缀无语法检查器）",
@@ -10358,8 +10403,8 @@
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/Z_中国风/Z2_工笔.md（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/Z_中国风/Z3_写意.md（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/Z_中国风/Z4_山水.md（后缀无语法检查器）",
-          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/Z_中国风/Z5_剪纸.jpg（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/Z_中国风/Z5_剪纸.md（后缀无语法检查器）",
+          "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/Z_中国风/Z5_剪纸.webp（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/Z_中国风/Z6_年画.md（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/Z_中国风/Z7_皮影.md（后缀无语法检查器）",
           "跳过 09-设计与创意/代码动画风格提示词/assets/library/风格提示词/Z_中国风/Z8_敦煌.md（后缀无语法检查器）",
@@ -10375,7 +10420,7 @@
           "未发现本机绝对路径，20/20 分"
         ],
         "maintainability": [
-          "Git 最近提交 2026-11-22，距评测日期 17 天，时效 100 分",
+          "Git 最近提交 2026-12-09，距评测日期 0 天，时效 100 分",
           "目录 570 个文件，超过 120 个扣 20 分",
           "大文件 09-设计与创意/代码动画风格提示词/assets/library/示例/B6_光速穿梭·爆炸·重聚_同一份提示词/DeepSeek-V4.1-Flash_High.mp4（22684106 字节）",
           "大文件 09-设计与创意/代码动画风格提示词/assets/library/示例/B6_光速穿梭·爆炸·重聚_同一份提示词/Opus5.5_High.mp4（22644006 字节）",
@@ -10442,7 +10487,7 @@
           "正文 3690 字节，15/15 分"
         ],
         "executability": [
-          "脚本通过 2、失败 0、跳过 13，45/45 分",
+          "脚本通过 2、失败 0、跳过 15，45/45 分",
           "跳过 09-设计与创意/前端视觉打磨/SKILL.md（后缀无语法检查器）",
           "跳过 09-设计与创意/前端视觉打磨/_来源.md（后缀无语法检查器）",
           "跳过 09-设计与创意/前端视觉打磨/agents/openai.yaml（后缀无语法检查器）",
@@ -10456,12 +10501,14 @@
           "跳过 09-设计与创意/前端视觉打磨/references/sources.md（后缀无语法检查器）",
           "跳过 09-设计与创意/前端视觉打磨/references/typography-cn.md（后缀无语法检查器）",
           "跳过 09-设计与创意/前端视觉打磨/references/workflow.md（后缀无语法检查器）",
+          "跳过 09-设计与创意/前端视觉打磨/scripts/__pycache__/audit_ui.cpython-311.pyc（后缀无语法检查器）",
+          "跳过 09-设计与创意/前端视觉打磨/scripts/__pycache__/shot.cpython-311.pyc（后缀无语法检查器）",
           "引用存在 10/10，35/35 分",
           "未发现本机绝对路径，20/20 分"
         ],
         "maintainability": [
-          "Git 最近提交 2026-11-22，距评测日期 17 天，时效 100 分",
-          "目录 15 个文件",
+          "Git 最近提交 2026-12-07，距评测日期 2 天，时效 100 分",
+          "目录 17 个文件",
           "非空 _来源.md，出处加 5 分"
         ],
         "uniqueness": [
@@ -10476,10 +10523,10 @@
       ],
       "checks": {
         "scripts": {
-          "total": 15,
+          "total": 17,
           "passed": 2,
           "failed": 0,
-          "skipped": 13
+          "skipped": 15
         },
         "refs": {
           "total": 10,
@@ -12947,6 +12994,10 @@
       "trial": {
         "hit1": true,
         "hit3": true
+      },
+      "trialHard": {
+        "hit1": true,
+        "invalid": false
       }
     },
     {
@@ -13437,6 +13488,10 @@
       "trial": {
         "hit1": true,
         "hit3": true
+      },
+      "trialHard": {
+        "hit1": true,
+        "invalid": false
       }
     },
     {
@@ -14292,10 +14347,10 @@
         "discoverability": 97,
         "documentation": 95,
         "executability": 100,
-        "maintainability": 60,
+        "maintainability": 100,
         "uniqueness": 94.91166077738515
       },
-      "total": 91.5,
+      "total": 97.5,
       "grade": "A",
       "evidence": {
         "discoverability": [
@@ -14322,7 +14377,7 @@
           "未发现本机绝对路径，20/20 分"
         ],
         "maintainability": [
-          "Git 不可用或无提交记录，维护时效记中性 60 分",
+          "Git 最近提交 2026-12-08，距评测日期 1 天，时效 100 分",
           "目录 1 个文件"
         ],
         "uniqueness": [
@@ -14332,7 +14387,6 @@
       "issues": [
         "名称与目录映射扣分",
         "缺少许可证声明",
-        "Git 无维护记录",
         "描述相似度扣分"
       ],
       "checks": {
@@ -14400,7 +14454,7 @@
           "未发现本机绝对路径，20/20 分"
         ],
         "maintainability": [
-          "Git 最近提交 2026-11-22，距评测日期 17 天，时效 100 分",
+          "Git 最近提交 2026-12-08，距评测日期 1 天，时效 100 分",
           "目录 16 个文件",
           "非空 _来源.md，出处加 5 分"
         ],
@@ -14548,7 +14602,7 @@
           "未发现本机绝对路径，20/20 分"
         ],
         "maintainability": [
-          "Git 最近提交 2026-11-22，距评测日期 17 天，时效 100 分",
+          "Git 最近提交 2026-12-08，距评测日期 1 天，时效 100 分",
           "目录 2 个文件",
           "非空 _来源.md，出处加 5 分"
         ],
@@ -14621,7 +14675,7 @@
           "本机路径卫生，0/20 分"
         ],
         "maintainability": [
-          "Git 最近提交 2026-11-22，距评测日期 17 天，时效 100 分",
+          "Git 最近提交 2026-12-08，距评测日期 1 天，时效 100 分",
           "目录 6 个文件"
         ],
         "uniqueness": [
@@ -14778,7 +14832,7 @@
           "未发现本机绝对路径，20/20 分"
         ],
         "maintainability": [
-          "Git 最近提交 2026-12-06，距评测日期 3 天，时效 100 分",
+          "Git 最近提交 2026-12-08，距评测日期 1 天，时效 100 分",
           "目录 5 个文件",
           "非空 _来源.md，出处加 5 分"
         ],
@@ -14951,6 +15005,10 @@
       "trial": {
         "hit1": true,
         "hit3": true
+      },
+      "trialHard": {
+        "hit1": true,
+        "invalid": false
       }
     },
     {
@@ -15339,7 +15397,7 @@
           "未发现本机绝对路径，20/20 分"
         ],
         "maintainability": [
-          "Git 最近提交 2026-11-22，距评测日期 17 天，时效 100 分",
+          "Git 最近提交 2026-12-08，距评测日期 1 天，时效 100 分",
           "目录 3 个文件",
           "非空 _来源.md，出处加 5 分"
         ],
@@ -15621,6 +15679,10 @@
       "trial": {
         "hit1": true,
         "hit3": true
+      },
+      "trialHard": {
+        "hit1": true,
+        "invalid": false
       }
     },
     {
@@ -15835,7 +15897,7 @@
           "未发现本机绝对路径，20/20 分"
         ],
         "maintainability": [
-          "Git 最近提交 2026-11-22，距评测日期 17 天，时效 100 分",
+          "Git 最近提交 2026-12-08，距评测日期 1 天，时效 100 分",
           "目录 35 个文件"
         ],
         "uniqueness": [
@@ -15863,14 +15925,492 @@
       "trial": {
         "hit1": true,
         "hit3": true
+      },
+      "trialHard": {
+        "hit1": true,
+        "invalid": false
       }
     }
   ],
   "trials": {
+    "mode": "catalog",
+    "candidates": 179,
+    "byCategory": [
+      {
+        "category": "00-通用技能",
+        "count": 2,
+        "hit1": 0.5,
+        "invalid": 0
+      },
+      {
+        "category": "01-图片与游戏素材",
+        "count": 1,
+        "hit1": 1,
+        "invalid": 0
+      },
+      {
+        "category": "02-微信小程序",
+        "count": 1,
+        "hit1": 1,
+        "invalid": 0
+      },
+      {
+        "category": "03-桌面应用与桌宠",
+        "count": 1,
+        "hit1": 1,
+        "invalid": 0
+      },
+      {
+        "category": "04-本地网页工具交付",
+        "count": 1,
+        "hit1": 1,
+        "invalid": 0
+      },
+      {
+        "category": "05-Windows桌面工具",
+        "count": 1,
+        "hit1": 1,
+        "invalid": 0
+      },
+      {
+        "category": "06-翻译与双语文档",
+        "count": 1,
+        "hit1": 1,
+        "invalid": 0
+      },
+      {
+        "category": "07-游戏开发",
+        "count": 1,
+        "hit1": 1,
+        "invalid": 0
+      },
+      {
+        "category": "08-办公文档",
+        "count": 3,
+        "hit1": 1,
+        "invalid": 0
+      },
+      {
+        "category": "09-设计与创意",
+        "count": 1,
+        "hit1": 1,
+        "invalid": 0
+      },
+      {
+        "category": "10-网站与部署",
+        "count": 2,
+        "hit1": 1,
+        "invalid": 0
+      },
+      {
+        "category": "11-开发辅助",
+        "count": 1,
+        "hit1": 1,
+        "invalid": 0
+      },
+      {
+        "category": "12-平台集成",
+        "count": 1,
+        "hit1": 1,
+        "invalid": 0
+      },
+      {
+        "category": "13-外部开源资源",
+        "count": 1,
+        "hit1": 1,
+        "invalid": 0
+      }
+    ],
     "count": 18,
-    "hit1": 1,
+    "hit1": 0.9444444444444444,
     "hit3": 1,
     "invalid": 0,
-    "avgLatencyMs": 20347
+    "avgLatencyMs": 24492,
+    "hard": {
+      "mode": "hard",
+      "candidates": 8,
+      "byCategory": [
+        {
+          "category": "00-通用技能",
+          "count": 2,
+          "hit1": 1,
+          "invalid": 0
+        },
+        {
+          "category": "01-图片与游戏素材",
+          "count": 1,
+          "hit1": 1,
+          "invalid": 0
+        },
+        {
+          "category": "02-微信小程序",
+          "count": 1,
+          "hit1": 1,
+          "invalid": 0
+        },
+        {
+          "category": "03-桌面应用与桌宠",
+          "count": 1,
+          "hit1": 1,
+          "invalid": 0
+        },
+        {
+          "category": "04-本地网页工具交付",
+          "count": 1,
+          "hit1": 1,
+          "invalid": 0
+        },
+        {
+          "category": "05-Windows桌面工具",
+          "count": 1,
+          "hit1": 1,
+          "invalid": 0
+        },
+        {
+          "category": "06-翻译与双语文档",
+          "count": 1,
+          "hit1": 0,
+          "invalid": 1
+        },
+        {
+          "category": "07-游戏开发",
+          "count": 1,
+          "hit1": 1,
+          "invalid": 0
+        },
+        {
+          "category": "08-办公文档",
+          "count": 3,
+          "hit1": 0.6666666666666666,
+          "invalid": 0.3333333333333333
+        },
+        {
+          "category": "09-设计与创意",
+          "count": 1,
+          "hit1": 1,
+          "invalid": 0
+        },
+        {
+          "category": "10-网站与部署",
+          "count": 2,
+          "hit1": 1,
+          "invalid": 0
+        },
+        {
+          "category": "11-开发辅助",
+          "count": 1,
+          "hit1": 1,
+          "invalid": 0
+        },
+        {
+          "category": "12-平台集成",
+          "count": 1,
+          "hit1": 1,
+          "invalid": 0
+        },
+        {
+          "category": "13-外部开源资源",
+          "count": 1,
+          "hit1": 1,
+          "invalid": 0
+        }
+      ],
+      "count": 18,
+      "hit1": 0.8888888888888888,
+      "invalid": 0.1111111111111111,
+      "avgLatencyMs": 17534
+    }
+  },
+  "compare": {
+    "average": {
+      "before": 89.7,
+      "after": 89.7,
+      "delta": 0
+    },
+    "grades": [
+      {
+        "grade": "A",
+        "before": 150,
+        "after": 150,
+        "delta": 0
+      },
+      {
+        "grade": "B",
+        "before": 29,
+        "after": 29,
+        "delta": 0
+      },
+      {
+        "grade": "C",
+        "before": 0,
+        "after": 0,
+        "delta": 0
+      },
+      {
+        "grade": "D",
+        "before": 0,
+        "after": 0,
+        "delta": 0
+      }
+    ],
+    "categories": [
+      {
+        "category": "00-通用技能",
+        "before": 90.5,
+        "after": 90.5,
+        "delta": 0
+      },
+      {
+        "category": "01-图片与游戏素材",
+        "before": 89.6,
+        "after": 89.6,
+        "delta": 0
+      },
+      {
+        "category": "02-微信小程序",
+        "before": 90.6,
+        "after": 90.6,
+        "delta": 0
+      },
+      {
+        "category": "03-桌面应用与桌宠",
+        "before": 92.6,
+        "after": 92.6,
+        "delta": 0
+      },
+      {
+        "category": "04-本地网页工具交付",
+        "before": 86.2,
+        "after": 86.2,
+        "delta": 0
+      },
+      {
+        "category": "05-Windows桌面工具",
+        "before": 87.4,
+        "after": 87.4,
+        "delta": 0
+      },
+      {
+        "category": "06-翻译与双语文档",
+        "before": 89.4,
+        "after": 89.4,
+        "delta": 0
+      },
+      {
+        "category": "07-游戏开发",
+        "before": 87.2,
+        "after": 87.2,
+        "delta": 0
+      },
+      {
+        "category": "08-办公文档",
+        "before": 90.7,
+        "after": 90.7,
+        "delta": 0
+      },
+      {
+        "category": "09-设计与创意",
+        "before": 88.1,
+        "after": 88.2,
+        "delta": 0.1
+      },
+      {
+        "category": "10-网站与部署",
+        "before": 90.1,
+        "after": 90.1,
+        "delta": 0
+      },
+      {
+        "category": "11-开发辅助",
+        "before": 89.4,
+        "after": 90.1,
+        "delta": 0.7
+      },
+      {
+        "category": "12-平台集成",
+        "before": 87.8,
+        "after": 87.8,
+        "delta": 0
+      },
+      {
+        "category": "13-外部开源资源",
+        "before": 93.3,
+        "after": 93.3,
+        "delta": 0
+      }
+    ],
+    "top": {
+      "count": 20,
+      "entered": [
+        {
+          "name": "ai-native-dev-habits",
+          "dir": "11-开发辅助/AI原生开发习惯",
+          "before": null,
+          "after": 3,
+          "delta": null
+        }
+      ],
+      "left": [
+        {
+          "name": "receiving-code-review",
+          "dir": "00-通用技能/Superpowers 开发流程/skills/receiving-code-review",
+          "before": 20,
+          "after": null,
+          "delta": null
+        }
+      ],
+      "retained": [
+        {
+          "name": "electron-web-preview-qa",
+          "dir": "03-桌面应用与桌宠/Electron网页预览截图质检",
+          "before": 1,
+          "after": 1,
+          "delta": 0
+        },
+        {
+          "name": "plain-language",
+          "dir": "08-办公文档/plain-language",
+          "before": 2,
+          "after": 2,
+          "delta": 0
+        },
+        {
+          "name": "html-review",
+          "dir": "08-办公文档/Word文档生成与排版/skills/html-review",
+          "before": 3,
+          "after": 4,
+          "delta": 1
+        },
+        {
+          "name": "ppt-master",
+          "dir": "08-办公文档/PPT原生生成与改稿",
+          "before": 4,
+          "after": 5,
+          "delta": 1
+        },
+        {
+          "name": "cover-mv-subtitles",
+          "dir": "09-设计与创意/cover-mv-subtitles",
+          "before": 5,
+          "after": 6,
+          "delta": 1
+        },
+        {
+          "name": "skill-router",
+          "dir": "00-通用技能/按任务选择技能",
+          "before": 6,
+          "after": 7,
+          "delta": 1
+        },
+        {
+          "name": "round-based-hardening",
+          "dir": "00-通用技能/逐轮加固流水线",
+          "before": 7,
+          "after": 8,
+          "delta": 1
+        },
+        {
+          "name": "doc-typeset",
+          "dir": "08-办公文档/Word文档生成与排版/skills/doc-typeset",
+          "before": 8,
+          "after": 9,
+          "delta": 1
+        },
+        {
+          "name": "frontend-craft",
+          "dir": "09-设计与创意/前端视觉打磨",
+          "before": 9,
+          "after": 10,
+          "delta": 1
+        },
+        {
+          "name": "academic-paper-expert",
+          "dir": "08-办公文档/Word文档生成与排版/experts/academic-paper-expert",
+          "before": 10,
+          "after": 11,
+          "delta": 1
+        },
+        {
+          "name": "poetry-prose-expert",
+          "dir": "08-办公文档/Word文档生成与排版/experts/poetry-prose-expert",
+          "before": 11,
+          "after": 12,
+          "delta": 1
+        },
+        {
+          "name": "science-writing-expert",
+          "dir": "08-办公文档/Word文档生成与排版/experts/science-writing-expert",
+          "before": 12,
+          "after": 13,
+          "delta": 1
+        },
+        {
+          "name": "work-report-expert",
+          "dir": "08-办公文档/Word文档生成与排版/experts/work-report-expert",
+          "before": 13,
+          "after": 14,
+          "delta": 1
+        },
+        {
+          "name": "format-extract",
+          "dir": "08-办公文档/Word文档生成与排版/skills/format-extract",
+          "before": 14,
+          "after": 15,
+          "delta": 1
+        },
+        {
+          "name": "repo-publish",
+          "dir": "11-开发辅助/GitHub发布前审计",
+          "before": 15,
+          "after": 16,
+          "delta": 1
+        },
+        {
+          "name": "qmind",
+          "dir": "12-平台集成/QMind知识库检索",
+          "before": 16,
+          "after": 17,
+          "delta": 1
+        },
+        {
+          "name": "workbuddy-token-usage",
+          "dir": "12-平台集成/WorkBuddy Token用量统计",
+          "before": 17,
+          "after": 18,
+          "delta": 1
+        },
+        {
+          "name": "change-impact-verification",
+          "dir": "00-通用技能/增量验证",
+          "before": 18,
+          "after": 19,
+          "delta": 1
+        },
+        {
+          "name": "js-module-split-verification",
+          "dir": "00-通用技能/JS单文件拆模块验证",
+          "before": 19,
+          "after": 20,
+          "delta": 1
+        }
+      ]
+    },
+    "risers": [
+      {
+        "name": "ai-native-dev-habits",
+        "dir": "11-开发辅助/AI原生开发习惯",
+        "before": 91.5,
+        "after": 97.5,
+        "delta": 6
+      },
+      {
+        "name": "video-shotcraft",
+        "dir": "09-设计与创意/video-shotcraft",
+        "before": 79.5,
+        "after": 82.5,
+        "delta": 3
+      }
+    ],
+    "fallers": []
   }
 }

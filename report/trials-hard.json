@@ -1,0 +1,811 @@
+{
+  "schema": "skill-value-trials-2",
+  "tool": "skill-value-eval",
+  "version": "1.1.0",
+  "generatedAt": "2026-12-09T04:39:21.909Z",
+  "date": "2026-12-09",
+  "model": "opencode-go/deepseek-v4.1-flash",
+  "seed": 1,
+  "sample": 18,
+  "mode": "hard",
+  "candidates": 8,
+  "byCategory": [
+    {
+      "category": "00-通用技能",
+      "count": 2,
+      "hit1": 1,
+      "invalid": 0
+    },
+    {
+      "category": "01-图片与游戏素材",
+      "count": 1,
+      "hit1": 1,
+      "invalid": 0
+    },
+    {
+      "category": "02-微信小程序",
+      "count": 1,
+      "hit1": 1,
+      "invalid": 0
+    },
+    {
+      "category": "03-桌面应用与桌宠",
+      "count": 1,
+      "hit1": 1,
+      "invalid": 0
+    },
+    {
+      "category": "04-本地网页工具交付",
+      "count": 1,
+      "hit1": 1,
+      "invalid": 0
+    },
+    {
+      "category": "05-Windows桌面工具",
+      "count": 1,
+      "hit1": 1,
+      "invalid": 0
+    },
+    {
+      "category": "06-翻译与双语文档",
+      "count": 1,
+      "hit1": 0,
+      "invalid": 1
+    },
+    {
+      "category": "07-游戏开发",
+      "count": 1,
+      "hit1": 1,
+      "invalid": 0
+    },
+    {
+      "category": "08-办公文档",
+      "count": 3,
+      "hit1": 0.6666666666666666,
+      "invalid": 0.3333333333333333
+    },
+    {
+      "category": "09-设计与创意",
+      "count": 1,
+      "hit1": 1,
+      "invalid": 0
+    },
+    {
+      "category": "10-网站与部署",
+      "count": 2,
+      "hit1": 1,
+      "invalid": 0
+    },
+    {
+      "category": "11-开发辅助",
+      "count": 1,
+      "hit1": 1,
+      "invalid": 0
+    },
+    {
+      "category": "12-平台集成",
+      "count": 1,
+      "hit1": 1,
+      "invalid": 0
+    },
+    {
+      "category": "13-外部开源资源",
+      "count": 1,
+      "hit1": 1,
+      "invalid": 0
+    }
+  ],
+  "agentCmd": "\"[本机路径已隐藏]\" run --auto --format json -m opencode-go/deepseek-v4.1-flash --file \"{promptFile}\" \"{message}\"",
+  "trials": [
+    {
+      "skill": "tidy",
+      "category": "11-开发辅助",
+      "paraphrase": "项目用了半年，规则文件越堆越多，agent 老是读错改错，帮我做一次彻底的整理瘦身。",
+      "pick": "tidy",
+      "distractors": [
+        {
+          "name": "agent-storage-cleanup",
+          "similarity": 0.017699115044247787
+        },
+        {
+          "name": "ai-native-dev-habits",
+          "similarity": 0.038135593220338986
+        },
+        {
+          "name": "qoder-skill-authoring-gate",
+          "similarity": 0
+        },
+        {
+          "name": "architect",
+          "similarity": 0
+        },
+        {
+          "name": "security-audit",
+          "similarity": 0.003115264797507788
+        },
+        {
+          "name": "openai-docs",
+          "similarity": 0.015706806282722512
+        },
+        {
+          "name": "repo-publish",
+          "similarity": 0
+        }
+      ],
+      "hit1": true,
+      "invalid": false,
+      "latencyMs": 22887
+    },
+    {
+      "skill": "wecom-unified",
+      "category": "12-平台集成",
+      "paraphrase": "帮我在企业微信里找到联系人张伟，把这份会议纪要发给他，并同步更新到项目在线文档里。",
+      "pick": "wecom-unified",
+      "distractors": [
+        {
+          "name": "knowledge-edit",
+          "similarity": 0
+        },
+        {
+          "name": "petdex-pets",
+          "similarity": 0
+        },
+        {
+          "name": "qoder-helper",
+          "similarity": 0
+        },
+        {
+          "name": "workbuddy-token-usage",
+          "similarity": 0
+        },
+        {
+          "name": "qmind",
+          "similarity": 0
+        },
+        {
+          "name": "collaboration",
+          "similarity": 0
+        },
+        {
+          "name": "knowledge-plan",
+          "similarity": 0
+        }
+      ],
+      "hit1": true,
+      "invalid": false,
+      "latencyMs": 16827
+    },
+    {
+      "skill": "companion-memory-perception",
+      "category": "03-桌面应用与桌宠",
+      "paraphrase": "我想给桌宠加一套记忆系统，让它记得之前聊过的事，还能听懂我在放什么歌、认出里面的乐器，顺便能陪我看屏幕上的内容，帮我做个方案对比。",
+      "pick": "companion-memory-perception",
+      "distractors": [
+        {
+          "name": "round-based-hardening",
+          "similarity": 0.010309278350515464
+        },
+        {
+          "name": "electron-web-preview-qa",
+          "similarity": 0
+        },
+        {
+          "name": "desktop-pet-character-design",
+          "similarity": 0.007462686567164179
+        },
+        {
+          "name": "electron-desktop-pet-mvp",
+          "similarity": 0
+        },
+        {
+          "name": "architect",
+          "similarity": 0.013071895424836602
+        },
+        {
+          "name": "electron-windows-bootstrap",
+          "similarity": 0
+        },
+        {
+          "name": "de-slop",
+          "similarity": 0.014388489208633094
+        }
+      ],
+      "hit1": true,
+      "invalid": false,
+      "latencyMs": 29005
+    },
+    {
+      "skill": "ai-image-watermark-removal",
+      "category": "01-图片与游戏素材",
+      "paraphrase": "帮我把这几张扫描页上的水印清干净，文字和纸纹别糊掉，弄完给我看前后对比确认一下。",
+      "pick": "ai-image-watermark-removal",
+      "distractors": [
+        {
+          "name": "character-sprite-maker",
+          "similarity": 0
+        },
+        {
+          "name": "game-icon-sheet-cutout",
+          "similarity": 0
+        },
+        {
+          "name": "assetelier",
+          "similarity": 0
+        },
+        {
+          "name": "game-bg-series-generation",
+          "similarity": 0
+        },
+        {
+          "name": "watercolor-icon-cutout",
+          "similarity": 0.007874015748031496
+        },
+        {
+          "name": "imagegen",
+          "similarity": 0
+        },
+        {
+          "name": "wechat-miniprogram-asset-audit",
+          "similarity": 0.029411764705882353
+        }
+      ],
+      "hit1": true,
+      "invalid": false,
+      "latencyMs": 12314
+    },
+    {
+      "skill": "gamestudio",
+      "category": "07-游戏开发",
+      "paraphrase": "想让你把手上这个 Unity 小游戏从原型一路做到能上线，包含数值平衡、测试和存档，另外帮我把那个反复出现的卡死 bug 查清楚。",
+      "pick": "gamestudio",
+      "distractors": [
+        {
+          "name": "ctranslate2-offline-mt-integration",
+          "similarity": 0.1997533908754624
+        },
+        {
+          "name": "seo",
+          "similarity": 0.20600272851296045
+        },
+        {
+          "name": "wechat-miniapp-engineering-skill",
+          "similarity": 0.19305555555555556
+        },
+        {
+          "name": "qoder-helper",
+          "similarity": 0.2047872340425532
+        },
+        {
+          "name": "design-taste-frontend",
+          "similarity": 0.21364653243847875
+        },
+        {
+          "name": "template-creator",
+          "similarity": 0.1781021897810219
+        },
+        {
+          "name": "impeccable",
+          "similarity": 0.19872611464968154
+        }
+      ],
+      "hit1": true,
+      "invalid": false,
+      "latencyMs": 13767
+    },
+    {
+      "skill": "external-project-toolkit",
+      "category": "13-外部开源资源",
+      "paraphrase": "我攒了一些不错的开源项目，现在要做一个实用的小工具，想看看哪些现成的流程和验收方案能直接用上，帮我筛一筛。",
+      "pick": "external-project-toolkit",
+      "distractors": [
+        {
+          "name": "offline-web-tool-fixture-regression",
+          "similarity": 0.007142857142857143
+        },
+        {
+          "name": "desktop-pet-character-design",
+          "similarity": 0.007874015748031496
+        },
+        {
+          "name": "game-icon-sheet-cutout",
+          "similarity": 0.007194244604316547
+        },
+        {
+          "name": "superpowers-开发流程",
+          "similarity": 0.013513513513513514
+        },
+        {
+          "name": "skill-router",
+          "similarity": 0.013888888888888888
+        },
+        {
+          "name": "offline-single-file-benchmark-loop",
+          "similarity": 0.011695906432748537
+        },
+        {
+          "name": "qoder-inapp-browser-ui-qa",
+          "similarity": 0.007978723404255319
+        }
+      ],
+      "hit1": true,
+      "invalid": false,
+      "latencyMs": 15856
+    },
+    {
+      "skill": "windows-tkinter-desktop-tool",
+      "category": "05-Windows桌面工具",
+      "paraphrase": "帮我把这个 tkinter 小工具收拾成能直接发给同事的版本：高分屏上别糊，点按钮时界面别卡住，启动时也给点反馈。",
+      "pick": "windows-tkinter-desktop-tool",
+      "distractors": [
+        {
+          "name": "win-offline-web-tool-regression-package",
+          "similarity": 0.04929577464788732
+        },
+        {
+          "name": "agent-browser",
+          "similarity": 0.04059040590405904
+        },
+        {
+          "name": "tkinter-gui-headless-e2e-qa",
+          "similarity": 0.11724137931034483
+        },
+        {
+          "name": "windows-local-web-tool-delivery",
+          "similarity": 0.06293706293706294
+        },
+        {
+          "name": "computer-use",
+          "similarity": 0.05806451612903226
+        },
+        {
+          "name": "electron-windows-bootstrap",
+          "similarity": 0.0472972972972973
+        },
+        {
+          "name": "agent-storage-cleanup",
+          "similarity": 0.03164556962025317
+        }
+      ],
+      "hit1": true,
+      "invalid": false,
+      "latencyMs": 22012
+    },
+    {
+      "skill": "offline-single-file-benchmark-loop",
+      "category": "04-本地网页工具交付",
+      "paraphrase": "我想做一个双击就能打开的单文件网页版图片压缩工具，功能尽量追上 TinyPNG，每轮改完都要给我可复现的对比数据和差距清单。",
+      "pick": "offline-single-file-benchmark-loop",
+      "distractors": [
+        {
+          "name": "webfont-subsetting",
+          "similarity": 0.017543859649122806
+        },
+        {
+          "name": "windows-local-web-tool-delivery",
+          "similarity": 0.0056179775280898875
+        },
+        {
+          "name": "qoder-inapp-browser-ui-qa",
+          "similarity": 0.014778325123152709
+        },
+        {
+          "name": "offline-web-tool-fixture-regression",
+          "similarity": 0.011627906976744186
+        },
+        {
+          "name": "build-design",
+          "similarity": 0.014778325123152709
+        },
+        {
+          "name": "win-offline-web-tool-regression-package",
+          "similarity": 0.011494252873563218
+        },
+        {
+          "name": "audit-recon-tool-production",
+          "similarity": 0.030555555555555555
+        }
+      ],
+      "hit1": true,
+      "invalid": false,
+      "latencyMs": 19737
+    },
+    {
+      "skill": "wechat-miniprogram-privacy-audit",
+      "category": "02-微信小程序",
+      "paraphrase": "小程序审核前帮我过一遍代码，把可能涉及用户隐私的接口和没处理好的授权失败都找出来，标清文件和行号。",
+      "pick": "wechat-miniprogram-privacy-audit",
+      "distractors": [
+        {
+          "name": "superpowers-开发流程",
+          "similarity": 0
+        },
+        {
+          "name": "karpathy-guidelines",
+          "similarity": 0
+        },
+        {
+          "name": "wechat-miniapp-engineering-skill",
+          "similarity": 0
+        },
+        {
+          "name": "wechat-miniprogram-asset-audit",
+          "similarity": 0.006993006993006993
+        },
+        {
+          "name": "watch",
+          "similarity": 0
+        },
+        {
+          "name": "js-module-split-verification",
+          "similarity": 0
+        },
+        {
+          "name": "wechat-miniprogram-silent-failure",
+          "similarity": 0.007142857142857143
+        }
+      ],
+      "hit1": true,
+      "invalid": false,
+      "latencyMs": 15747
+    },
+    {
+      "skill": "miora-creative-core",
+      "category": "09-设计与创意",
+      "paraphrase": "想在 Miora 上做一条15秒的产品短视频，帮我看下有哪些模型能选、怎么设置，大概花多少钱，做好后把文件发我",
+      "pick": "miora-creative-core",
+      "distractors": [
+        {
+          "name": "design-router",
+          "similarity": 0.014749262536873156
+        },
+        {
+          "name": "code-animation-prompts",
+          "similarity": 0.007633587786259542
+        },
+        {
+          "name": "miora-image-generation",
+          "similarity": 0.05511811023622047
+        },
+        {
+          "name": "better-accessibility",
+          "similarity": 0.0053475935828877
+        },
+        {
+          "name": "jian-character-mv-director",
+          "similarity": 0.0029069767441860465
+        },
+        {
+          "name": "better-layout",
+          "similarity": 0.005076142131979695
+        },
+        {
+          "name": "break",
+          "similarity": 0.005952380952380952
+        }
+      ],
+      "hit1": true,
+      "invalid": false,
+      "latencyMs": 29324
+    },
+    {
+      "skill": "seo-geo",
+      "category": "10-网站与部署",
+      "paraphrase": "我们品牌在 ChatGPT 和 Perplexity 的回答里几乎不被引用，帮我看下现有页面的段落结构和品牌实体信息要怎么改，才能更容易被 AI 搜索引用。",
+      "pick": "seo-geo",
+      "distractors": [
+        {
+          "name": "seo-content",
+          "similarity": 0.17699115044247787
+        },
+        {
+          "name": "seo-local",
+          "similarity": 0.2838283828382838
+        },
+        {
+          "name": "seo-dataforseo",
+          "similarity": 0.18393782383419688
+        },
+        {
+          "name": "seo-technical",
+          "similarity": 0.26517571884984026
+        },
+        {
+          "name": "sites-build-agent-app",
+          "similarity": 0.18210862619808307
+        },
+        {
+          "name": "seo-agentic",
+          "similarity": 0.2425
+        },
+        {
+          "name": "seo",
+          "similarity": 0.21748400852878466
+        }
+      ],
+      "hit1": true,
+      "invalid": false,
+      "latencyMs": 22620
+    },
+    {
+      "skill": "bilingual-word-pdf-layout",
+      "category": "06-翻译与双语文档",
+      "paraphrase": "",
+      "pick": null,
+      "distractors": [
+        {
+          "name": "writing-skills",
+          "similarity": 0.014084507042253521
+        },
+        {
+          "name": "ctranslate2-offline-mt-integration",
+          "similarity": 0.005703422053231939
+        },
+        {
+          "name": "workbuddy-pptx",
+          "similarity": 0.015151515151515152
+        },
+        {
+          "name": "workbuddy-sheet-generation",
+          "similarity": 0.014388489208633094
+        },
+        {
+          "name": "tencent-docx",
+          "similarity": 0.02054794520547945
+        },
+        {
+          "name": "offline-mt-language-routing-tuning",
+          "similarity": 0
+        },
+        {
+          "name": "free-bing-translation-pipeline",
+          "similarity": 0
+        }
+      ],
+      "hit1": false,
+      "invalid": true,
+      "latencyMs": 9796,
+      "error": "生成任务：任务描述未满足 20–80 字的单行格式"
+    },
+    {
+      "skill": "agent-browser",
+      "category": "00-通用技能",
+      "paraphrase": "帮我把公司内网后台的登录流程自动点一遍，每步截图存下来，最后把订单列表页面上的表格数据导出来。",
+      "pick": "agent-browser",
+      "distractors": [
+        {
+          "name": "context-compression",
+          "similarity": 0.1798780487804878
+        },
+        {
+          "name": "diagnosing-superpowers",
+          "similarity": 0.1375921375921376
+        },
+        {
+          "name": "executing-plans",
+          "similarity": 0.14726027397260275
+        },
+        {
+          "name": "receiving-code-review",
+          "similarity": 0.1373134328358209
+        },
+        {
+          "name": "visualize",
+          "similarity": 0.13984168865435356
+        },
+        {
+          "name": "memory-systems",
+          "similarity": 0.14878048780487804
+        },
+        {
+          "name": "using-superpowers",
+          "similarity": 0.14385964912280702
+        }
+      ],
+      "hit1": true,
+      "invalid": false,
+      "latencyMs": 15519
+    },
+    {
+      "skill": "plain-language",
+      "category": "08-办公文档",
+      "paraphrase": "这篇讲区块链的文章我看了三遍还是懵，你能不能用大白话给我讲明白，让我能自己复述出来？",
+      "pick": "plain-language",
+      "distractors": [
+        {
+          "name": "work-report-expert",
+          "similarity": 0.009259259259259259
+        },
+        {
+          "name": "guizang-ppt-skill",
+          "similarity": 0.006644518272425249
+        },
+        {
+          "name": "academic-paper-expert",
+          "similarity": 0.009345794392523364
+        },
+        {
+          "name": "plain-language-rewrite",
+          "similarity": 0.011627906976744186
+        },
+        {
+          "name": "generate-fillable-contract-html",
+          "similarity": 0.005235602094240838
+        },
+        {
+          "name": "poetry-prose-expert",
+          "similarity": 0.009950248756218905
+        },
+        {
+          "name": "science-writing-expert",
+          "similarity": 0.009950248756218905
+        }
+      ],
+      "hit1": true,
+      "invalid": false,
+      "latencyMs": 17095
+    },
+    {
+      "skill": "template-creator",
+      "category": "08-办公文档",
+      "paraphrase": "",
+      "pick": null,
+      "distractors": [
+        {
+          "name": "design-token",
+          "similarity": 0.05
+        },
+        {
+          "name": "tdoc-orchestrator",
+          "similarity": 0.04811715481171548
+        },
+        {
+          "name": "tech-blog-expert",
+          "similarity": 0.031007751937984496
+        },
+        {
+          "name": "doc-typeset",
+          "similarity": 0.046357615894039736
+        },
+        {
+          "name": "html-review",
+          "similarity": 0.04149377593360996
+        },
+        {
+          "name": "pdf",
+          "similarity": 0.11961722488038277
+        },
+        {
+          "name": "plain-language-rewrite",
+          "similarity": 0.19672131147540983
+        }
+      ],
+      "hit1": false,
+      "invalid": true,
+      "latencyMs": 6521,
+      "error": "生成任务：任务描述未满足 20–80 字的单行格式"
+    },
+    {
+      "skill": "legal-contract-expert",
+      "category": "08-办公文档",
+      "paraphrase": "帮我审一下这份房屋租赁合同，看看必备条款有没有漏，违约金和争议解决这两块风险大不大，逐条给我修改意见。",
+      "pick": "legal-contract-expert",
+      "distractors": [
+        {
+          "name": "pdf",
+          "similarity": 0.022364217252396165
+        },
+        {
+          "name": "template-creator",
+          "similarity": 0.018779342723004695
+        },
+        {
+          "name": "html-to-docx",
+          "similarity": 0.0033222591362126247
+        },
+        {
+          "name": "tech-blog-expert",
+          "similarity": 0.004
+        },
+        {
+          "name": "stock-research-report-expert",
+          "similarity": 0.01680672268907563
+        },
+        {
+          "name": "plain-language-rewrite",
+          "similarity": 0.022535211267605635
+        },
+        {
+          "name": "general-writer",
+          "similarity": 0.011904761904761904
+        }
+      ],
+      "hit1": true,
+      "invalid": false,
+      "latencyMs": 16024
+    },
+    {
+      "skill": "seo-page",
+      "category": "10-网站与部署",
+      "paraphrase": "帮我审一下 https://example.com/landing 这个页面的 SEO，标题、正文、图片、结构化数据都看看，性能方面也给我点线索。",
+      "pick": "seo-page",
+      "distractors": [
+        {
+          "name": "seo-content",
+          "similarity": 0.16356877323420074
+        },
+        {
+          "name": "seo",
+          "similarity": 0.16028708133971292
+        },
+        {
+          "name": "seo-ecommerce",
+          "similarity": 0.21226415094339623
+        },
+        {
+          "name": "seo-schema",
+          "similarity": 0.18719211822660098
+        },
+        {
+          "name": "seo-images",
+          "similarity": 0.19217081850533807
+        },
+        {
+          "name": "seo-audit",
+          "similarity": 0.25263157894736843
+        },
+        {
+          "name": "seo-technical",
+          "similarity": 0.17424242424242425
+        }
+      ],
+      "hit1": true,
+      "invalid": false,
+      "latencyMs": 15765
+    },
+    {
+      "skill": "requesting-code-review",
+      "category": "00-通用技能",
+      "paraphrase": "刚把这个模块写完，打算合进主干，你帮我发起一轮代码评审，看看实现跟需求对不对得上。",
+      "pick": "requesting-code-review",
+      "distractors": [
+        {
+          "name": "receiving-code-review",
+          "similarity": 0.18834080717488788
+        },
+        {
+          "name": "writing-plans",
+          "similarity": 0.2556390977443609
+        },
+        {
+          "name": "test-driven-development",
+          "similarity": 0.3076923076923077
+        },
+        {
+          "name": "using-git-worktrees",
+          "similarity": 0.21287128712871287
+        },
+        {
+          "name": "subagent-driven-development",
+          "similarity": 0.16783216783216784
+        },
+        {
+          "name": "verification-before-completion",
+          "similarity": 0.22065727699530516
+        },
+        {
+          "name": "writing-skills",
+          "similarity": 0.24615384615384617
+        }
+      ],
+      "hit1": true,
+      "invalid": false,
+      "latencyMs": 14790
+    }
+  ],
+  "summary": {
+    "count": 18,
+    "hit1": 0.8888888888888888,
+    "invalid": 0.1111111111111111,
+    "avgLatencyMs": 17534
+  }
+}

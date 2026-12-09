@@ -1,4 +1,4 @@
-function trigrams(description) {
+export function trigrams(description) {
   const text = description.toLowerCase().replace(/\p{P}+/gu, '').replace(/\s+/gu, ' ').trim();
   const characters = [...text];
   const grams = new Set();
@@ -6,7 +6,7 @@ function trigrams(description) {
   return grams;
 }
 
-function jaccard(left, right) {
+export function jaccard(left, right) {
   if (left.size > right.size) return jaccard(right, left);
   if (!left.size) return 0;
   let common = 0;
