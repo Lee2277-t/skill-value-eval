@@ -3,10 +3,18 @@
   "version": "1.1.0",
   "type": "module",
   "license": "MIT",
-  "engines": { "node": ">=20" },
-  "bin": { "skill-value": "./bin/skill-value.mjs" },
+  "engines": {
+    "node": ">=20"
+  },
+  "bin": {
+    "skill-value": "./bin/skill-value.mjs"
+  },
   "scripts": {
     "test": "node --test tests/*.test.mjs",
     "eval": "node bin/skill-value.mjs eval"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Lee2277-t/skill-value-eval.git"
   }
 }
