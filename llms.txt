@@ -1,0 +1,9 @@
+# skill-value-eval
+
+> Evaluate an agent-skill library with five weighted static quality metrics plus real recall trials (`catalog` and `hard` modes). Outputs JSON, Markdown, and a single-file dashboard.
+
+## CLI
+
+- Static + report: `node bin/skill-value.mjs eval --root <skills-dir> --index <index.json> [--out report] [--site docs/index.html] [--trials <trials.json>] [--trials-hard <hard.json>] [--baseline <old-report.json>] [--json]`
+- Recall trials: `node bin/skill-value.mjs trials --root <skills-dir> --index <index.json> --out <trials.json> [--mode catalog|hard] [--sample 18] [--seed 1] [--agent-cmd <cmd>]`
+- Tests: `node --test`
