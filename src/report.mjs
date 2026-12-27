@@ -1,4 +1,5 @@
-import { mkdirSync, writeFileSync } from 'node:fs';
+import { mkdirSync, renameSync, rmSync, writeFileSync } from 'node:fs';
+import { randomUUID } from 'node:crypto';
 import path from 'node:path';
 import { compareText } from './load.mjs';
 import { compareReports } from './compare.mjs';
@@ -181,8 +182,16 @@ export function writeJson(file, value) {
 }
 
 function writeFile(file, content) {
-  mkdirSync(path.dirname(file), { recursive: true });
-  writeFileSync(file, content, 'utf8');
+  const directory = path.dirname(file);
+  mkdirSync(directory, { recursive: true });
+  const temp = path.join(directory, '.skill-value-' + randomUUID() + '.tmp');
+  // Atomic replacement also prevents truncation through a hard link to an input.
+  try {
+    writeFileSync(temp, content, { encoding: 'utf8', flag: 'wx' });
+    renameSync(temp, file);
+  } finally {
+    rmSync(temp, { force: true });
+  }
 }
 
 export function writeReport(report, directory, site) {

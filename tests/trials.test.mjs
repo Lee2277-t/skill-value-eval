@@ -293,3 +293,21 @@ test('eval 读取没有分类字段的 v1 试验文件并保留旧 hit@3 和技�
   assert.deepEqual(report.trials.byCategory, [{ category: 'A', count: 1, hit1: 0, invalid: 1 }]);
   assert.deepEqual(report.skills[0].trial, { hit1: false, hit3: true });
 });
+
+test('hard 单一名称不能制造成功的难召回试验', t => {
+  const f = fixture(t);
+  f.add({ name: 'first' });
+  const result = f.run('trials', '--mode', 'hard', '--out', 'trials.json', '--agent-cmd', command('hard'));
+  assert.equal(result.status, 2);
+  assert.match(result.stderr, /至少需要两个不同技能名称/);
+});
+
+test('eval 拒绝 v2 试验中与逐行结果矛盾的 headline 摘要', t => {
+  const f = rankedFixture(t);
+  const result = trials(f, command());
+  result.summary.hit1 = 1;
+  write(join(f.cwd, 'tampered.json'), JSON.stringify(result));
+  const evaluation = f.run('eval', '--trials', 'tampered.json');
+  assert.equal(evaluation.status, 2);
+  assert.match(evaluation.stderr, /摘要与逐行结果不一致/);
+});

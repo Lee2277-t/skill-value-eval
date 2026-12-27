@@ -17,7 +17,7 @@
 | `--mode catalog`（默认） | 完整 `catalog`，每项为 `name — description` | `{"picks":["name1","name2","name3"]}`，按相关性排序，最多三个 |
 | `--mode hard` | `candidates` 数组，每项只含 `name` 和 `description` | `{"pick":"name"}`，单选，精确匹配名称 |
 
-hard 用 [独特性评分中的字符 trigram Jaccard](rubric.md#独特性15) 比较索引描述。先按相似度从目标所在分类挑干扰项，分类不足时从其他分类按同样方法补足。相似度相同按相对目录排序。每个名称只占一席，目标始终入选。`--candidates`（别名 `--hard-candidates`）默认 8，包含目标。库中不同名称少于配置值时使用所有可用名称。每题用 `seed + 样本位置`（位置从 0 开始，按 32 位无符号整数取值）打乱候选顺序，避免固定选项位置透露答案。
+hard 用 [独特性评分中的字符 trigram Jaccard](rubric.md#独特性15) 比较索引描述。先按相似度从目标所在分类挑干扰项，分类不足时从其他分类按同样方法补足。相似度相同按相对目录排序。每个名称只占一席，目标始终入选。`--candidates`（别名 `--hard-candidates`）默认 8，包含目标。库中不同名称少于配置值时使用所有可用名称；少于两个不同名称时不会启动 hard 试验。每题用 `seed + 样本位置`（位置从 0 开始，按 32 位无符号整数取值）打乱候选顺序，避免固定选项位置透露答案。
 
 ## 为什么这样计分
 
@@ -36,7 +36,7 @@ catalog 衡量完整目录中的排序能力。hard 让模型在相近描述间�
 
 `summary.count` 是实际样本数，`summary.avgLatencyMs` 是全样本平均耗时。试验输出的 `schema` 为 `skill-value-trials-2`，包含模型标识、种子、脱敏后的命令模板、明细和摘要。`mode` 标识档位。`candidates` 在 catalog 中是全目录大小，在 hard 中是配置的候选数上限。`byCategory` 包含每个已抽样分类的 `count`、`hit1`、`invalid`。
 
-`eval --trials report/trials.json --trials-hard report/trials-hard.json` 在 `report.trials` 保留 catalog 摘要，把 hard 摘要放在 `report.trials.hard`。只提供一种结果时，摘要直接保存在 `report.trials`。逐技能结果在 `skills[].trial` 和 `skills[].trialHard`，仅附加到名称唯一的技能。`eval` 也读取 `skill-value-trials-1`，用当前索引中可唯一匹配的名称恢复分类，其余标为未知分类，候选数为 `null`。
+`eval --trials report/trials.json --trials-hard report/trials-hard.json` 在 `report.trials` 保留 catalog 摘要，把 hard 摘要放在 `report.trials.hard`。只提供一种结果时，摘要直接保存在 `report.trials`。v2 摘要必须与逐行结果一致，不一致时拒绝混合为报告。逐技能结果在 `skills[].trial` 和 `skills[].trialHard`，仅附加到名称唯一的技能。`eval` 也读取 `skill-value-trials-1`，用当前索引中可唯一匹配的名称恢复分类，其余标为未知分类，候选数为 `null`。
 
 `eval --baseline <旧 report.json>` 按相对目录匹配已有技能，以本次减基线计算分差。分类只出现在一侧时，缺少的均分及差值为 `null`。Top 20 用同样的分数及相对目录排序，记录进入、离开及保留技能的名次。分数升降榜各列最多 5 项。试验数据独立于静态评分。
 

@@ -60,8 +60,11 @@ function validateOutputs(files, root, inputs) {
   const sources = inputs.map(file => realpathSync(file));
   const outputs = [];
   for (const file of files) {
-    const output = resolveOutput(path.resolve(file));
-    if (inside(root, output) || sources.some(source => inside(source, output)) ||
+    const absolute = path.resolve(file);
+    const output = resolveOutput(absolute);
+    const existing = lstatSync(absolute, { throwIfNoEntry: false });
+    if (inside(root, absolute) || inside(root, output) || (existing && !existing.isFile()) ||
+        sources.some(source => inside(source, output) || inside(source, absolute)) ||
         outputs.some(other => inside(other, output) || inside(output, other))) {
       throw new Error('输出路径不能覆盖输入、位于技能库内或与另一输出冲突');
     }

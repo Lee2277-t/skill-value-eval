@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import { existsSync, readFileSync } from 'node:fs';
+import { existsSync, linkSync, mkdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { test } from 'node:test';
 import { compareReports } from '../src/compare.mjs';
@@ -247,4 +247,17 @@ test('eval 拒绝用输出覆盖基线报告，已有文件内容完整', t => {
   assert.equal(result.status, 2);
   assert.match(result.stderr, /基线|覆盖/u);
   assert.deepEqual(f.json('report/report.json'), baseline);
+});
+
+test('eval 原子替换硬链接输出，不改被读取的索引', t => {
+  const f = fixture(t);
+  f.add({ name: 'first' });
+  const out = join(f.cwd, 'report');
+  mkdirSync(out);
+  const before = readFileSync(f.indexPath);
+  linkSync(f.indexPath, join(out, 'report.json'));
+  const report = f.evaluate();
+  assert.equal(report.schema, 'skill-value-1');
+  assert.deepEqual(readFileSync(f.indexPath), before);
+  assert.equal(f.json('report/report.json').schema, 'skill-value-1');
 });
